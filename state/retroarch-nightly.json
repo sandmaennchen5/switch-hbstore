@@ -1,6 +1,6 @@
 {
   "id": "retroarch-nightly",
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "changelog": [
     "=== Future ===",
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
@@ -260,12 +260,12 @@
     "--- 17.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON/FILESTREAM: Under a VFS v7 frontend, filestream_get_mapped_ptr hands a core the frontend's mapping of a file it opened with the frequent-access hint, as it does without a frontend VFS; cores that read content in place from the mapping no longer copy it all under RetroArch"
   ],
-  "downloadedAt": "2026-11-28T11:47:34.996Z",
-  "updated": "28/11/2026",
+  "downloadedAt": "2026-11-29T11:58:53.334Z",
+  "updated": "29/11/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-11-28.zip",
-  "size": 198900424,
-  "extractedSize": 467756303,
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-11-29.zip",
+  "size": 199029653,
+  "extractedSize": 468910569,
   "installFiles": [
     "retroarch.jpg",
     "switch/retroarch_switch.nro",
@@ -15000,6 +15000,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "3d870840c8257157e26cbc558118d581",
-  "sha256": "f731c5bd1cd0dd03770c2f2486474efab3e330da676afb8eae964a4faf46e2ef"
+  "md5": "0390d25a74efd4c0e0407e6bd28da8a4",
+  "sha256": "e167cbe5445210a4dbdaa78c036d3ac1bc248bf60cec0fab0793db8d3f652f4b"
 }

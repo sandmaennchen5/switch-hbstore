@@ -1,6 +1,6 @@
 {
   "id": "retroarch-cores-nightly",
-  "version": "2026-11-28",
+  "version": "2026-11-29",
   "changelog": [
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
     "LIBRETRO-COMMON: rjpeg_encode_blocks, the JPEG encoder taking its samples a block at a time from the caller, so a picture in any layout (RGB, packed YUV) is encoded where it lies with no planes made of it; it also writes greyscale as one component and restart markers. rjpeg_encode writes the same bytes as before, through the same coder (for the parallel-ps4 core's libSceJpegEnc)",
@@ -149,12 +149,12 @@
     "VIDEO/VULKAN: VK_EXT_full_screen_exclusive is now optional",
     "VFS: Add Samba share browse and load content (Windows file shares)"
   ],
-  "downloadedAt": "2026-11-28T11:46:58.360Z",
-  "updated": "28/11/2026",
+  "downloadedAt": "2026-11-29T11:58:16.752Z",
+  "updated": "29/11/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-cores-nightly/retroarch-cores-nightly-2026-11-28.zip",
-  "size": 1251893914,
-  "extractedSize": 3345574978,
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-cores-nightly/retroarch-cores-nightly-2026-11-29.zip",
+  "size": 1253411122,
+  "extractedSize": 3348896834,
   "installFiles": [
     "retroarch/info/00_example_libretro.info",
     "retroarch/info/2048_libretro.info",
@@ -1169,6 +1169,6 @@
   ],
   "finalized": true,
   "buildKey": "215c8c4b0d6666ac92dcfb3b5b1f55de9a554ea3e301fd75fb541ad7d8593e97",
-  "md5": "c38fd5c2580c0a9c60ef9655221de135",
-  "sha256": "7a15bc4a756eaa9a06b6f9b9469c41c4701a00ee6b7b5e5cde4b3fdd537b2e2e"
+  "md5": "783d16bddf5578028320c76a6210338a",
+  "sha256": "47d1b098fd09f8245b9c6399ba4d189ad229dda1fe9ce4d9715c5d9b1f1886e2"
 }
