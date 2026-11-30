@@ -1,19 +1,21 @@
 {
   "id": "switchromm",
-  "version": "v0.2.8",
+  "version": "v0.3.5",
   "changelog": [
-    "In-app updater (Platforms: `L`)**: check GitHub for the latest release and download updates from within the app.",
-    "Safe update staging**: updates download to `<DOWNLOAD_DIR>/app_update/` and apply on next launch; keeps a single `.bak` backup for rollback.",
-    "HTTPS + redirect support (switch-curl)**: updater and GitHub asset downloads work over HTTPS with redirects to CDN.",
-    "Stability fixes**: improved shutdown hygiene around updater/network/logging to avoid hbmenu instability after using the updater.",
-    "More robust update validation**: better detection/diagnostics for bad payloads, plus correct NRO magic handling."
+    "What's Changed",
+    "Architecture review steps 2–4: HTTP cleanup, typed errors, tests that run shipped code by @Shalasere in https://github.com/Shalasere/SwitchRomM/pull/8",
+    "Architecture review steps 5–6: DownloadManager owns the queue and progress by @Shalasere in https://github.com/Shalasere/SwitchRomM/pull/9",
+    "Architecture review step 7: yyjson replaces mini/json by @Shalasere in https://github.com/Shalasere/SwitchRomM/pull/10",
+    "Architecture review step 8: system fonts for text, one config.json by @Shalasere in https://github.com/Shalasere/SwitchRomM/pull/11",
+    "0.3.5: finish the architecture review (F1, F8, F10) and bump the version by @Shalasere in https://github.com/Shalasere/SwitchRomM/pull/12",
+    "Full Changelog**: https://github.com/Shalasere/SwitchRomM/compare/v0.3.1...v0.3.5"
   ],
-  "downloadedAt": "2026-08-19T10:37:36.795Z",
-  "updated": "15/02/2026",
-  "sourceUrl": "https://github.com/Shalasere/SwitchRomM/releases/download/v0.2.8/romm-switch-client.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchromm/switchromm-v0.2.8.zip",
-  "size": 3307082,
-  "extractedSize": 8227383,
+  "downloadedAt": "2026-11-30T13:44:07.994Z",
+  "updated": "30/11/2026",
+  "sourceUrl": "https://github.com/Shalasere/SwitchRomM/releases/download/v0.3.5/romm-switch-client.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchromm/switchromm-v0.3.5.zip",
+  "size": 4372117,
+  "extractedSize": 10321115,
   "installFiles": [
     "switch/romm_switch_client/config.json",
     "switch/romm_switch_client/romm-switch-client.nro"
@@ -24,6 +26,6 @@
   ],
   "finalized": true,
   "buildKey": "d1cfe97021c964e6f438c6bccb7a0ce70b6d8ff3fcb3b75ceb1d3f5a16cc9ee6",
-  "md5": "3beb1f6843c0c0cb8e5addb321852e57",
-  "sha256": "9cde179064d3cb08f2f47e0d954a144418f57834e567e4ff99fe92b283606443"
+  "md5": "c7c0371439ad979ffe98a2077c4b9fc3",
+  "sha256": "e013dce581af3dc72f4c2f61e65488bedd311aa527f63ff14021593cc81a5db3"
 }
