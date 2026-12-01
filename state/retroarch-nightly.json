@@ -1,6 +1,6 @@
 {
   "id": "retroarch-nightly",
-  "version": "2026-11-30",
+  "version": "2026-12-01",
   "changelog": [
     "=== Future ===",
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
@@ -100,6 +100,8 @@
     "NETWORK: New network command PRESS, holding RetroPad buttons, running a number of frames and letting them go in one request",
     "NETWORK: New network command RUN_UNTIL, running the content until a byte at a system address meets a condition, instead of running a few frames and reading it again",
     "NETWORK: New network command GET_INPUT, reporting what a player holds without changing it",
+    "NETWORK: MCP server: GET_PLAYLIST takes a search, giving only the entries whose label holds it, so a game is found in one short reply rather than by reading a playlist 200 entries at a time; LIST_PLAYLISTS and GET_PLAYLIST give the history and the favourites as well",
+    "NETWORK: MCP server: STATE rewind <seconds> goes back through the rewind buffer in one request (REWIND_SECONDS on the line interfaces), and OPTION set volume <decibels> sets the volume outright",
     "NETWORK: MCP server offers the menu buttons, the disc hotkeys, the driver restarts, the state slots and the replay controls as five tools, MENU, DISK, REINIT, STATE and REPLAY, rather than nineteen; each is still a command of its own, and SAVE_FILES and LOAD_FILES are commands only",
     "NETWORK: New network command WATCH, so RUN_FRAMES, PRESS and RUN_UNTIL carry the bytes an assistant watches along with their own answer instead of needing a read after every step",
     "NETWORK: LOAD_CORE says why it failed, and neither it nor LOAD_CONTENT unloads the running core for a path that turns out not to be one",
@@ -241,6 +243,9 @@
     "VIDEO/SWITCHRES: Game overrides",
     "VIDEO/VULKAN: Add VK_EXT_full_screen_exclusive extension support for Windows",
     "=== Änderungsverlauf (GitHub) ===",
+    "--- 1.12.2026 ---",
+    "+ Hinzugefügt: NETWORK: MCP server: GET_PLAYLIST takes a search, giving only the entries whose label holds it, so a game is found in one short reply rather than by reading a playlist 200 entries at a time; LIST_PLAYLISTS and GET_PLAYLIST give the history and the favourites as well",
+    "+ Hinzugefügt: NETWORK: MCP server: STATE rewind <seconds> goes back through the rewind buffer in one request (REWIND_SECONDS on the line interfaces), and OPTION set volume <decibels> sets the volume outright",
     "--- 21.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
     "--- 21.11.2026 ---",
@@ -256,16 +261,14 @@
     "--- 17.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON: retro_atomic.h declares its inline helpers with its own RETRO_ATOMIC_INLINE instead of INLINE, so a core that defines INLINE itself (FBNeo, as \"__inline static\") compiles again in C++: since VFS v6 every file that includes file_stream.h reaches retro_atomic.h through vfs.h",
     "--- 17.11.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON: From the parallel-xbox core's copy: retro_spsc pair writes, two-span borrowed reads and reservations; retro_mpsc, an intrusive multi-producer queue; retro_eventcount_init_lock_free; xxh3_64_pair; and RETRO_DISABLE_HOST_CLOCK with fixed spin counts for builds that must not read the host's clock",
-    "--- 17.11.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON/FILESTREAM: Under a VFS v7 frontend, filestream_get_mapped_ptr hands a core the frontend's mapping of a file it opened with the frequent-access hint, as it does without a frontend VFS; cores that read content in place from the mapping no longer copy it all under RetroArch"
+    "+ Hinzugefügt: LIBRETRO-COMMON: From the parallel-xbox core's copy: retro_spsc pair writes, two-span borrowed reads and reservations; retro_mpsc, an intrusive multi-producer queue; retro_eventcount_init_lock_free; xxh3_64_pair; and RETRO_DISABLE_HOST_CLOCK with fixed spin counts for builds that must not read the host's clock"
   ],
-  "downloadedAt": "2026-11-30T13:44:05.973Z",
-  "updated": "30/11/2026",
+  "downloadedAt": "2026-12-01T21:04:55.792Z",
+  "updated": "01/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-11-30.zip",
-  "size": 199053030,
-  "extractedSize": 468951529,
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-01.zip",
+  "size": 199094528,
+  "extractedSize": 469045737,
   "installFiles": [
     "retroarch.jpg",
     "switch/retroarch_switch.nro",
@@ -15000,6 +15003,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "059225ed2c659d869265c982610cf48b",
-  "sha256": "d825d8f561e927248cf3396a47ce651d23eea5dc5fde43898fb6742607e6108d"
+  "md5": "7e4a655a3d6e3183f19a1a7cf79d2c98",
+  "sha256": "4c127925af90d0c0879bc91b2d3e08dc1d9b7841cb484b7bdedf7bd7a9549682"
 }
