@@ -1,6 +1,6 @@
 {
   "id": "retroarch-nightly",
-  "version": "2026-12-03",
+  "version": "2026-12-04",
   "changelog": [
     "=== Future ===",
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
@@ -263,12 +263,12 @@
     "--- 17.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON: From the parallel-xbox core's copy: retro_spsc pair writes, two-span borrowed reads and reservations; retro_mpsc, an intrusive multi-producer queue; retro_eventcount_init_lock_free; xxh3_64_pair; and RETRO_DISABLE_HOST_CLOCK with fixed spin counts for builds that must not read the host's clock"
   ],
-  "downloadedAt": "2026-12-03T03:31:00.039Z",
-  "updated": "03/12/2026",
+  "downloadedAt": "2026-12-04T04:19:36.695Z",
+  "updated": "04/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-03.zip",
-  "size": 199216362,
-  "extractedSize": 469414478,
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-04.zip",
+  "size": 199333130,
+  "extractedSize": 469701198,
   "installFiles": [
     "retroarch.jpg",
     "switch/retroarch_switch.nro",
@@ -15003,6 +15003,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "32a5d3198f34c525e7ef9fbd4709d5f2",
-  "sha256": "a21f5f874625559329b41da9efadf3cc1a17cd7b785c2191776904c7978a3dba"
+  "md5": "e0a5d253aeeb66184862f31a55c5d450",
+  "sha256": "5ba259f5d38b5e88925b4e0429bd77edc54e0e0c5bb9ce4e88db586ef23afff0"
 }
