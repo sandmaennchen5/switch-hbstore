@@ -1,0 +1,15 @@
+{
+  "id": "pkHouseLocalPokeBank",
+  "title": "pkHouse - Local PokeBank",
+  "author": "Insektaure",
+  "description": "A local bank system for Pokemon games",
+  "details": "A local bank system for Pokemon games on Nintendo Switch.\nMove Pokemon between your save files and local bank storage.\n\nFeatures\n- Profile Selection\n- Two-Panel Box Viewer\n- Pick & Place\n- Multi-Select\n- Pokemon Details\n\nBank System\n- Create a new bank (up to 32-character name)\n- Rename an existing bank\n- Delete a bank (with confirmation)\n\nEach bank has the same box capacity as its game family (32 or 40 boxes).\nThe bank list shows the number of occupied slots for each bank.\n\nYou can switch between banks from the main view via the menu, with or without saving first.\n\nBackup System\n- When loading a game save on Switch, an automatic backup is created before any modifications.\n- This is a full copy of the mounted save directory.\n\nSave Integrity\n- SCBlock saves (ZA, SV, SwSh, LA): Decrypted, modified, and re-encrypted. A round-trip verification runs on load to confirm the cycle is lossless.\n- BDSP saves: Flat binary with MD5 checksum, recalculated on every save.\n- All saves are written in-place to preserve ",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Insektaure/pkHouse",
+  "binary": "switch/pkHouse/pkHouse.nro",
+  "appCreated": "14/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "EasyRPGplayer",
+  "title": "EasyRPG player",
+  "author": "Rinnegatamante, EasyRPG team",
+  "description": "Play your own RPG",
+  "details": "EasyRPG Player is a software allowing you to run games built with RPG Maker 2000 and RPG Maker 2003 on your system.\nIt supports several consoles and now Switch support got added.\n\nPlace your games in /switch/easyrpg-player (same folder for RTP files if required, so /switch/easyrpg-player/rtp).",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/EasyRPG/Player/releases",
+  "binary": "switch/easyrpg-player/easyrpg-player.nro",
+  "appCreated": "02/06/2025",
+  "channels": [
+    "4tu"
+  ]
+}

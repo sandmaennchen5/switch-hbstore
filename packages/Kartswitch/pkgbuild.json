@@ -1,0 +1,15 @@
+{
+  "id": "Kartswitch",
+  "title": "Kart switch",
+  "author": "heyjoeway",
+  "description": "SRB2 Kart Public",
+  "details": "SRB2Kart is a kart racing mod based on the 3D Sonic the Hedgehog fangame Sonic Robo Blast 2, based on a modified version of Doom Legacy.\n\nThis fork aims to support the Nintendo Switch.\n\nFeatures\nFull online support\nFull mouse/keyboard support\nFull software keyboard support\nNotes\nI've included a kartconfig.cfg that sets the resolution to 800x450 by default. It doesn't really do anything else so you can leave it out if you'd like.\nThe game takes a bit to boot. A faster SD card may help with this.\nWithout a config file, the game's default resolution is 320x200. I recommend setting it to 800x450 for the best balance of performance and visuals.\nThe game continues to run while on the Switch's home screen when you are unable to pause to prevent lag-switching.\nIf you want to play the game with mouse/keyboard, you'll have to bind most of the buttons yourself.\nAll button bindings are set to match the Xbox controller layout (Xbox A -> Switch B, Xbox X -> Switch Y, etc.)",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/heyjoeway/Kart-Public/releases",
+  "binary": "switch/kartswitch/kartswitch.nro",
+  "appCreated": "09/10/2020",
+  "channels": [
+    "4tu"
+  ]
+}

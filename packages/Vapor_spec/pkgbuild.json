@@ -1,0 +1,15 @@
+{
+  "id": "Vapor_spec",
+  "title": "Vapor Spec",
+  "author": "minkcv",
+  "description": "Vapor Spec for Nintendo Switch",
+  "details": "This App is outdated. Use the retroarch core instead.\n\nVapor Spec is a virtual game platform with capabilities similar to 80s game consoles. It can run on Windows, Linux, and the Switch, which allows you to develop a game once and run it on multiple platforms.\n\nThere are example programs and documentation available in the main repo here:\nhttps://github.com/minkcv/vm",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://github.com/minkcv/vm-switch/releases",
+  "binary": "switch/vm-switch/vm-switch.nro",
+  "appCreated": "16/12/2018",
+  "channels": [
+    "4tu"
+  ]
+}

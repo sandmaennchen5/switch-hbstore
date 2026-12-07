@@ -1,0 +1,15 @@
+{
+  "id": "NXSimpleDownloader",
+  "title": "NX Simple Downloader",
+  "author": "Mayo0x0",
+  "description": "A simple file downloader",
+  "details": "A Nintendo Switch homebrew application that reads a download URL from a `.ini` configuration file, fetches the file over HTTP or HTTPS, and saves it to a predefined directory on the SD card — overwriting any existing file.\n\nFeatures\n\n- HTTP & HTTPS support via libnx BSD sockets and the native Switch SSL service\n- Automatic redirects — follows up to 5 HTTP 3xx redirects\n- Progress bar with KB counter and percentage (when Content-Length is known)\n- Chunked transfer (Transfer-Encoding: chunked) support\n- Self-signed certificate support via `ssl_verify = false`\n- SD card enforcement — the app refuses to write anywhere other than `sdmc:/`, protecting the Switch NAND from accidental or malicious writes\n- Path traversal protection — `..` sequences in `destination` and `filename` are rejected\n\nconfiguration file is created at first launch:\n/switch/NXSimpleDownloader/config.ini",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Mayo0x0/NXSimpleDownloader",
+  "binary": "switch/NXSimpleDownloader/NXSimpleDownloader.nro",
+  "appCreated": "23/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/CamiliaDoesStuff/Blending-in-with-the-Homies-NX/releases/download/homie/blendingIn-switch.zip",
+    "version": "homie"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nx-midi",
+  "title": "nx-midi",
+  "author": "Cyuubi",
+  "description": "Play MIDI files on your Nintendo Switch!",
+  "details": "\nPlay MIDI files on your Nintendo Switch!\n\nUsage\n\nPlace any .sf2 and .mid file on the root of your SD card called default.sf2 and default.mid and enjoy!\n\nCredits\n\nschellingb - TinySoundFont (includes MIDI parser + soundfont engine)",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Cyuubi/nx-midi/releases",
+  "binary": "switch/nx-midi/nx-midi.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "punktfunk",
+    "repo": "client-switch",
+    "asset": "punktfunk.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/Punktfunk/punktfunk.nro"
+    }
+  ]
+}

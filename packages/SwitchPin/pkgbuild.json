@@ -1,0 +1,13 @@
+{
+  "id": "SwitchPin",
+  "title": "SwitchPin",
+  "author": "Capi",
+  "description": "It's a pin for switch",
+  "details": "Code pin for switch is here\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1022",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/CapiYTB/Switch-Code-Pin",
+  "channels": [
+    "4tu"
+  ]
+}

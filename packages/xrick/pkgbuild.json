@@ -1,0 +1,15 @@
+{
+  "id": "xrick",
+  "title": "xrick",
+  "author": "C0Ck3r",
+  "description": "xrick switch port",
+  "details": "Instructions\n\nWalk through the maps, avoid traps, kill the Bad Guys ... and try to stay alive long enough to accomplish your mission!\n\nRick can fire bullets, lay sticks of dynamite, walk, crawl, climb, and also poke walls or Bad Guys with his stick. Poking walls can trigger traps, open doors, etc. although sometime a dynamite stick or a bullet is needed ... go figure. Rick starts with six bullets in his gun, and six sticks of dynamite, as shown by the icons at the top of the screen.\n\nControls\n\nUse the D-Pad to control Rick and use the following action combinations\n\nB+UP = fire a bullet.\nB+DOWN = lay a stick of dynamite\nB+LEFT, B+RIGHT = poke a wall (or anything else) with your stick",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/C0Ck3r/xrick/releases",
+  "binary": "switch/xrick/xrick.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

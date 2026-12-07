@@ -1,0 +1,15 @@
+{
+  "id": "InvadersNX",
+  "title": "InvadersNX",
+  "author": "MaesterRowen",
+  "description": "A space invaders type game.",
+  "details": "This game is a port for a game I created for the Xbox 360 homebrew scene a year or so ago; and wanted to port it over to the Nintendo Switch as a learning project and to get myself familiar with SDL2.",
+  "category": "game",
+  "license": "none listed",
+  "homepage": "https://github.com/MaesterRowen/InvadersNX/releases",
+  "binary": "switch/InvadersNX/InvadersNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

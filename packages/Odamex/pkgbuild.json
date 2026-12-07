@@ -1,0 +1,15 @@
+{
+  "id": "Odamex",
+  "title": "Odamex",
+  "author": "Ch0wW, The Odamex Team",
+  "description": "A Classic Doom multiplayer port",
+  "details": "Odamex is a multiplayer-centric client/server source port originally based on Zdoom 1.22/csDoom. Despite offering many modern features and comforts, the engine is also capable of playing back many vanilla Doom demos. In addition to its strong netcode, other significant modern features include a truecolor software renderer, widescreen, uncapped frame rates, on-the-fly wad loading, and net demos with playback controls.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Ch0wW/odamex/releases",
+  "binary": "switch/odamex/odamex.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

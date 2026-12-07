@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "rjojjr",
+    "repo": "ncloud",
+    "asset": "ncloud.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/nCloud/ncloud.nro"
+    }
+  ]
+}

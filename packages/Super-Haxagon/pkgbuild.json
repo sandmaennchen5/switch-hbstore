@@ -1,0 +1,15 @@
+{
+  "id": "Super-Haxagon",
+  "title": "Super-Haxagon",
+  "author": "RedTopper",
+  "description": "A Super Hexagon Clone",
+  "details": "SuperHaxagon is a cross-platform, open source Super Hexagon clone for the Nintendo 3DS, Nintendo Switch, Windows, Linux, Portmaster, Miyoo Mini, and the TI-Nspire (yes, the calculator). It is developed in C++ and uses no additional libraries for the core logic, making it easy (in theory) to port to new platforms. It also has a GUI based level editor called Haxa Editor.\n\nFeatures\n\nCross-platform with modular drivers\nMusic timed camera and spin effects\nDevice independent 3D effects\nSupports any aspect ratio\nSupports high refresh rates\nCreate custom levels\nSave files for scores\nBuild toolchain with cmake\n",
+  "category": "game",
+  "license": "GPLv3-or-later",
+  "homepage": "https://github.com/RedTopper/Super-Haxagon/releases",
+  "binary": "switch/SuperHaxagon/SuperHaxagon.nro",
+  "appCreated": "22/04/2025",
+  "channels": [
+    "4tu"
+  ]
+}

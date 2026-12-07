@@ -1,0 +1,15 @@
+{
+  "id": "ScreenTester",
+  "title": "ScreenTester-NX",
+  "author": "marice",
+  "description": "Screen Testing App",
+  "details": "This program displays different colors to detect dead/stuck pixels on your Nintendo-Switch screen.It can cycle colors on your Switch screen very rapidly to try and repair stuck/dead pixels.",
+  "category": "tool",
+  "license": ".",
+  "homepage": "https://github.com/Marice/ScreenTester-NX/releases",
+  "binary": "switch/ScreenTester-NX/ScreenTester-NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

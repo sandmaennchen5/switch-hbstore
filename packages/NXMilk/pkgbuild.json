@@ -1,0 +1,15 @@
+{
+  "id": "NXMilk",
+  "title": "NXMilk",
+  "author": "proconsule",
+  "description": "Audio player supporting projectM VIS",
+  "details": "Audio player supporting projectM VIS",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/proconsule/NXMilk",
+  "binary": "switch/NXMilk.nro",
+  "appCreated": "16/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

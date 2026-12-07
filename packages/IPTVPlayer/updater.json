@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "gomprime",
+    "repo": "switchiptv",
+    "asset": "IptvPlayerSwitch.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/IPTVPlayer/IptvPlayerSwitch.nro"
+    }
+  ]
+}

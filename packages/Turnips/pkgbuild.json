@@ -1,0 +1,15 @@
+{
+  "id": "Turnips",
+  "title": "Turnips",
+  "author": "averne",
+  "description": "turnip prices previewer",
+  "details": "Homebrew turnip prices previewer for Animal Crossing: New Horizons\n\nCredits\n\nThe NHSE project for save decrypting/parsing.\nCianuro for the icon.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/averne/Turnips/releases",
+  "binary": "switch/Turnips/Turnips.nro",
+  "appCreated": "16/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

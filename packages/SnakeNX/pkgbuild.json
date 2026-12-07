@@ -1,0 +1,15 @@
+{
+  "id": "SnakeNX",
+  "title": "SnakeNX",
+  "author": "Abdelali221",
+  "description": "The classic Snake game!",
+  "details": "Snake game ported to the Switch, based on SnakeWii/DS.\n\nHow to play :\n\nD-Pad : Move the snake.\n+ : Pause menu.\n- : Exit the game.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/abdelali221/SnakeNX",
+  "binary": "switch/SnakeNX/SnakeNX.nro",
+  "appCreated": "13/05/2025",
+  "channels": [
+    "4tu"
+  ]
+}

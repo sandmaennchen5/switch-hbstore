@@ -1,0 +1,15 @@
+{
+  "id": "NXDucoMiner",
+  "title": "NX-Duco-Miner",
+  "author": "tbwcjw",
+  "description": "A multithreaded DUCO Miner for the Ninte",
+  "details": "NX-Duco-Miner is a SHA1 mining tool for the Duino-coin cryptocurrency \"DUCO\". It features multithreading for mining jobs, automatic node selection, CPU Boosting, Duino-coin wallet IoT integration and a web dashboard.",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/tbwcjw/nxducominer",
+  "binary": "switch/nxducominer/application.nro",
+  "appCreated": "22/07/2025",
+  "channels": [
+    "4tu"
+  ]
+}

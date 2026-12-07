@@ -1,0 +1,15 @@
+{
+  "id": "Calculator_NX",
+  "title": "Calculator_NX",
+  "author": "EmreTech",
+  "description": "A simple calculator program made in C++",
+  "details": "A simple calculator program made in C++, which is also my first Switch Homebrew application! Controls are Up to select Addition, Down to select Subtraction, Left to select Multiplication, and Right to select Division. Once you selected an operator, press L to calculate.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/EmreTech/Calculator_NX/releases",
+  "binary": "switch/Calculator_NX/Calculator_NX.nro",
+  "appCreated": "11/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

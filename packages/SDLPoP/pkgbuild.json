@@ -1,0 +1,15 @@
+{
+  "id": "SDLPoP",
+  "title": "SDLPoP",
+  "author": "usineur, NagyD",
+  "description": "Open-source SDL Prince of Persia clone",
+  "details": "This is an open-source port/conversion of the DOS game Prince of Persia.\nIt is based on the disassembly of the original PoP1 for DOS.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/usineur/SDLPoP",
+  "binary": "switch/SDLPoP/SDLPoP.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

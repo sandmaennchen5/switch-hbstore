@@ -1,0 +1,15 @@
+{
+  "id": "argon-nx",
+  "title": "argon-nx",
+  "author": "Guillem96 / Storm21CH",
+  "description": "GUI payload chainloader",
+  "details": "What Argon is?\nArgon is a noble gas. Argon comes from Greek Argon, neuter of argos meaning lazy , idle or inactive. Argon recieved this name because its chemical inactivity.\n\nArgon NX is an immutable payload which is injected to your Nintendo Switch via Fusee Gelee exploit.\n\nPurpose\nThe purpose of Argon NX is to stay immutable, so you can always inject it, without caring about other payloads getting updated (Always use ArgonNX for TegraSmash, TegraGUI, TrinkedM0 ...).\n\nHow can it be?\nWhen Argon NX is injected it automatically launches the payload.bin loacted at argon directory on your SD Card root.\n\nIf payload.bin is not present or VOOLUME DOWN button is pressed on payload injection, Argon NX will list all payloads located at argon/payloads, and you will be able tp select one of theme to launch it.\n\nIf you want, you can choose a payload logo by adding a 32 argb bmp(200*200) file named as the payload to argon/logos directory.\n\nCompatibility\nWorks with all cfw payloads. Not tested with TeamXecuter SXOS payloat but it should work too.\n\n",
+  "category": "advanced",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Storm21CH/argon-nx/releases/tag/v1.1-SE",
+  "binary": "switch/ArgonRTP/ArgonRTP.nro",
+  "appCreated": "28/12/2024",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "AXChip8",
+  "title": "AXChip8",
+  "author": "darkxex",
+  "description": "Chip 8 emulator",
+  "details": "Simple Chip 8 emulator for Nintendo Switch",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://github.com/darkxex/AXChip8/releases",
+  "binary": "switch/AXChip8/AXChip8.nro",
+  "appCreated": "05/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

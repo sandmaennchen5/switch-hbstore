@@ -1,0 +1,15 @@
+{
+  "id": "switch-time",
+  "title": "switch-time",
+  "author": "3096",
+  "description": "Change NetworkSystemClock",
+  "details": "Change NetworkSystemClock\n\nCredit\n\n@thedax for NX-ntpc, from which this project is forked.\n\nFunctionality\n\nChange time by day/hour\nContact a time server at http://ntp.org to set the time back to normal",
+  "category": "tool",
+  "license": "The Unlicense",
+  "homepage": "https://github.com/3096/switch-time/releases",
+  "binary": "switch/switch-time/switch-time.nro",
+  "appCreated": "05/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

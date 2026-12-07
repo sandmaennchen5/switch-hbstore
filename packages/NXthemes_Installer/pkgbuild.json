@@ -1,0 +1,15 @@
+{
+  "id": "NXthemes_Installer",
+  "title": "NXThemes Installer",
+  "author": "exelix11",
+  "description": "NxThemes Installer",
+  "details": "Manage custom themes directly on the Switch",
+  "category": "theme",
+  "license": "GPLv2",
+  "homepage": "https://github.com/exelix11/SwitchThemeInjector/releases",
+  "binary": "none",
+  "appCreated": "22/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

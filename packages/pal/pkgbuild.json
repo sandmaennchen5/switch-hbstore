@@ -1,0 +1,15 @@
+{
+  "id": "pal",
+  "title": "Legend of Sword and Fairy",
+  "author": "usineur",
+  "description": "Legend of Sword and Fairy port",
+  "details": "Li Xiaoyao, the protagonist of the game, is an orphan who lives with his aunt in a small fishing village near Suzhou, China. When his aunt falls sick, Li travels across the sea to a mystical island in search of a cure for his aunt. He meets a maiden Zhao Ling'er, whom he falls in love with. Although he was forced by Zhao's nanny to marry Zhao and remain on the island forever, he manages to escape with the medicine and succeeds in healing his aunt. However, he loses memory of his encounter on the island because he was tricked into consuming a memory-erasing drug earlier. When he meets Zhao again, he does not remember her but still saves her from a group of enemies, who have destroyed her home and murdered her nanny. He then decides to accompany her to southwestern China in search of her mother, who might still be alive.\n\nFollow the source link for more detailed instruction and controls.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/usineur/sdlpal/releases",
+  "binary": "switch/sdlpal/sdlpal.nro",
+  "appCreated": "20/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

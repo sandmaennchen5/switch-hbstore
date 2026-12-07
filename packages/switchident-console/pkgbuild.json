@@ -1,0 +1,15 @@
+{
+  "id": "switchident-console",
+  "title": "SwitchIdent-console",
+  "author": "Joel16",
+  "description": "Console information",
+  "details": "Notice: The console interface version of SwitchIdent is no longer supported and is now considered legacy on the Homebrew Appstore. For future updates, please use the version titled SwitchIdent!\n\nThis is yet another identity tool that is continuing the series of <device name here>ident. The tool allows users to get various bits of information from your device, hence the name 'ident' as in identifying your device.\n\nPlease see the Source link for further information and usage.",
+  "category": "legacy",
+  "license": "GPLv3",
+  "homepage": "https://github.com/joel16/SwitchIdent/releases",
+  "binary": "switch/switchident-console/SwitchIdent_Console.nro",
+  "appCreated": "25/06/2023",
+  "channels": [
+    "4tu"
+  ]
+}

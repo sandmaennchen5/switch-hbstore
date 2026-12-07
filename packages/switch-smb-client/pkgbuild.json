@@ -1,0 +1,15 @@
+{
+  "id": "switch-smb-client",
+  "title": "Switch SMB Client",
+  "author": "cy33hc",
+  "description": "Simple SMB client for the Switch. Allows you to transfer files between the Switch and your Windows Shares, Linux SMB Shares and NAS SMB shares",
+  "details": "Simple SMB client for the Switch. Allows you to transfer files between the Switch and your Windows Shares, Linux SMB Shares and NAS SMB shares",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/cy33hc/switch-smb-client",
+  "binary": "switch/switch-smb-client.nro",
+  "appCreated": "11/02/2023",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "VoyagerNX",
+  "title": "VoyagerNX",
+  "author": "faithvoid",
+  "description": "Star Trek Voyager: EF Holomatch (Port)",
+  "details": "A port of Star Trek Voyager: Elite Force Holomatch to the Nintendo Switch, using the Lilium Voyager engine.\n\n(You must have a copy of Star Trek Voyager: Elite Forces Holomatch to play this, since you'll need to copy the baseEF folder from an existing installation to the VoyagerNX folder).",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/faithvoid/VoyagerNX",
+  "binary": "switch/VoyagerNX/VoyagerNX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Reset-Parental-Controls-NX",
+  "title": "Reset-Parental-Controls-NX",
+  "author": "ITotalJustice",
+  "description": "Reset the pin for Parental Controls!",
+  "details": "An easy way to change the pin for parental controls for the Nintendo Switch! (cfw required)\n\nFeatures:\n- Pressing (A) will launch the applet for changing the pin for parental controls.\n- This can be used as a way to remove parental controls for those that have forgotten their pin.\n- If you don't have parental controls enabled, then pressing (A) will enable them once you enter a pin.\n\nHow to remove parental controls (after changing the pin in this app):\n\n1. Go to system settings.\n\n2. Parental Controls.\n\n3. Change Settings (it will ask for the pin that you set using my app).\n\n4. Once the pin is entered, press (X) to remove parental controls!",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/ITotalJustice/Reset-Parental-Controls-NX/releases",
+  "binary": "switch/reset_parental_controls/reset_parental_controls.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

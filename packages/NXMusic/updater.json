@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "emirluau",
+    "repo": "NXMusic",
+    "asset": "nxmusic.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

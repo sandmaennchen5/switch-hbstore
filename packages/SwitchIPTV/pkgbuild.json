@@ -1,0 +1,14 @@
+{
+  "id": "SwitchIPTV",
+  "title": "SwitchIPTV",
+  "author": "ComputingVictor",
+  "description": "IPTV player for Switch with M3U and EPG",
+  "details": "SwitchIPTV is a controller-first IPTV player for Nintendo Switch with a clean, TV-friendly interface for handheld and docked mode. Load your own M3U/M3U8 playlist from a URL or the SD card, browse channels by category, search, sort A-Z/Z-A and mark favorites. Supports XMLTV and XMLTV.GZ programme guides with current and next programme info, audio-track and subtitle selection, Auto/16:9/4:3/Fill aspect modes, the Switch software keyboard, and both controller and touch navigation. Settings, playlists and favorites are saved between sessions. SwitchIPTV does not provide channels, playlists or subscriptions. Use only streams you are authorized to access. Open source (MIT).\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1021",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/ComputingVictor/Switch_IPTV",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/SwitchIPTV/SwitchIPTV.nro"
+}

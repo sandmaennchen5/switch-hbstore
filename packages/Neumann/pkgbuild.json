@@ -1,0 +1,15 @@
+{
+  "id": "Neumann",
+  "title": "Neumann",
+  "author": "turtle-insect",
+  "description": "SaveDate Backup & Restore Tool",
+  "details": "Nintendo Switch SaveDate Backup & Restore Tool\n\nSpecial Thanks\n\nEdiZon\nswitch-portlibs-examples",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/turtle-insect/Neumann/releases",
+  "binary": "switch/Neumann/Neumann.nro",
+  "appCreated": "22/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

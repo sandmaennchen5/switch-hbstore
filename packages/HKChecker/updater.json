@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "gasu95",
+    "repo": "HK-Checker",
+    "asset": "HKChecker.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/HKChecker/HKChecker.nro"
+    }
+  ]
+}

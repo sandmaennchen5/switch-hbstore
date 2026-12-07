@@ -1,0 +1,15 @@
+{
+  "id": "Wolf4SDL-Switch",
+  "title": "Wolf4SDL",
+  "author": "keeganatorr",
+  "description": "port of Wolfenstein 3D",
+  "details": "NOTICE: Requires a wolf3d folder from your Wolfenstein 3d install (Activision/GT version) copied to sd:/switch/wolf4sdl/ folder, and will crash without this.\n\n cross-platform port of Wolfenstein 3D with a number of changes and additions.\n\nControls\n\nKeys\t        Controls\nD-Pad Up\tForward\nD-Pad Down\tBack\nD-Pad Left\tTurn Left\nD-Pad Right\tTurn Right\nMinus\t        Return to Menu/ESC\nPlus\t        Pause\nA / ZR\t        Fire/OK\nB\t        Open\nX\t        Strafe/Turn\nY / ZL   \tRun\nL\t        Previous Weapon\nR\t        Next Weapon\n\nINSTALL\n\nwolf3d/audiohed.wl6\nwolf3d/audiot.wl6\nwolf3d/config.wl6\nwolf3d/gamemaps.wl6\nwolf3d/maphead.wl6\nwolf3d/savegam0.wl6\nwolf3d/vgadict.wl6\nwolf3d/vgagraph.wl6\nwolf3d/vgahead.wl6\nwolf3d/vswap.wl6\nTo /switch/wolf4sdl/ on SD Card",
+  "category": "game",
+  "license": "none",
+  "homepage": "https://github.com/keeganatorr/Wolf4SDL-Switch/releases",
+  "binary": "switch/wolf3d/Wolf4SDL.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

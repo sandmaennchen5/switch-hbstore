@@ -1,0 +1,15 @@
+{
+  "id": "FinalFantasyIV",
+  "title": "Final Fantasy IV",
+  "author": "GlitchedDeveloper",
+  "description": "Final Fantasy IV (3D Remake) on Switch",
+  "details": "An unofficial, fan-made wrapper that allows for the AARCH64 Android version of Final Fantasy IV (3D Remake) to run natively on the Nintendo Switch with modern enhancements.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/GlitchedDeveloper/ff4_nx",
+  "binary": "switch/ff4/ff4.nro",
+  "appCreated": "24/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

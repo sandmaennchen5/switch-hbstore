@@ -1,0 +1,15 @@
+{
+  "id": "PepperandCarrot",
+  "title": "Pepper and Carrot",
+  "author": "TheLogicMaster",
+  "description": "Pepper&Carrot themed endless runner game",
+  "details": "This game is a derivative of the Pepper&Carrot web comic created by David Revoy. It's an endless runner where the goal is to collect potion ingredients and avoid obstacles.\n\nPort: TheLogicMaster\nGame: WinterLicht",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/PepperAndCarrotRunningGame",
+  "binary": "switch/PepperAndCarrotRunningGame.nro",
+  "appCreated": "21/06/2022",
+  "channels": [
+    "4tu"
+  ]
+}

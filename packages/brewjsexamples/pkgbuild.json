@@ -1,0 +1,15 @@
+{
+  "id": "brewjsexamples",
+  "title": "Brew.js Examples",
+  "author": "XorTroll",
+  "description": "Javascript examples for Brew.js",
+  "details": "Check the github page for usage info! https://github.com/BrewJS/Switch",
+  "category": "concept",
+  "license": "N/A",
+  "homepage": "https://github.com/BrewJS/Switch/releases",
+  "binary": "none",
+  "appCreated": "02/07/2018",
+  "channels": [
+    "4tu"
+  ]
+}

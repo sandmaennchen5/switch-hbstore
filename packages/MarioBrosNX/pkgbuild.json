@@ -1,0 +1,15 @@
+{
+  "id": "MarioBrosNX",
+  "title": "MarioBrosNX",
+  "author": "KranKRival",
+  "description": "A clone of nes super mario bros for the nintendo switch created in C++ and SDL2",
+  "details": "MarioBrosNX C++/SDL2, Created by Łukasz Jakowski 2014, Ported to the Nintendo Switch By Krank/KuranKu 2019\n\nDisclaimer:\n\nAll ingame images and sound belong to its authors and none other, the right for mario bros title belongs to nintendo. this game created for fun and love of the community\n\nHAVE FUN MARIO!!!",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/KranKRival/MarioBrosNX/releases",
+  "binary": "switch/MarioBrosNX/files/MarioBrosNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

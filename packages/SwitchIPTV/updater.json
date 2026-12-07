@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "ComputingVictor",
+    "repo": "Switch_IPTV",
+    "asset": "SwitchIPTV-v*.zip"
+  },
+  "install": [
+    {
+      "from": "SwitchIPTV/",
+      "to": "switch/SwitchIPTV/"
+    }
+  ]
+}

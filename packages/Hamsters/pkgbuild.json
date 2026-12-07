@@ -1,0 +1,15 @@
+{
+  "id": "Hamsters",
+  "title": "Hamsters NX",
+  "author": "Cid2mizard",
+  "description": "hamster breeding game",
+  "details": "This is a hamster breeding game in text mode , \nmore precisely the remake of an old game that I played in college running originally on Mo5 and TO7 \n\n I don't know the author but you find it here for windows => \nhttp://denouval.chez.com/hamster.htm . \nThe is a port of my 2DS/3DS homebrew => https://gbatemp.net/threads/release-hamsters-2ds.383457/.",
+  "category": "game",
+  "license": "MIT License",
+  "homepage": "https://switchbrew.github.io/nx-hbl/",
+  "binary": "switch/Hamsters_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

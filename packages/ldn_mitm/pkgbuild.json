@@ -1,0 +1,15 @@
+{
+  "id": "ldn_mitm",
+  "title": "ldn_mitm",
+  "author": "spacemeowx2, DefenderOfHyrule",
+  "description": "A mitm kip modified from fs_mitm",
+  "details": "A mitm kip modified from fs_mitm.\n\nldn_mitm implements LAN connectivity by replacing the system's ldn service.\n\nThe original ldn service is only responsible for calling the WiFi service to scan and connect to nearby Switch. ldn_mitm uses the LAN UDP to emulate this scanning process. Therefore ldn_mitm is usually used with switch-lan-play. A configuration tutorial can be found here.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/DefenderOfHyrule/ldn_mitm/",
+  "binary": "switch/ldnmitm_config/ldnmitm_config.nro",
+  "appCreated": "11/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

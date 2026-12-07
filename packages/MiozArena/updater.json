@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "miozwalis-ai",
+    "repo": "mioz-arena-switch",
+    "asset": "mioz-arena-switch.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/MiozArena/mioz-arena-switch.nro"
+    }
+  ]
+}

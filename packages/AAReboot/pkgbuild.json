@@ -1,0 +1,15 @@
+{
+  "id": "AAReboot",
+  "title": "AA-Reboot",
+  "author": "ThatFinn",
+  "description": "Reboot instantly to hekate",
+  "details": "Reboot to a hekate.bin at sdmc://hekate.bin. It instantly reboots to this payload and you don't have to press - like the rebootToPayload nro from the atmosphere cfw. The application name is AA-Reboot because when you star it (mark it) in the hb menu, it will be the first homebrew application",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/ThatFinnDev/AA-Reboot",
+  "binary": "switch/AA-Reboot.nro",
+  "appCreated": "05/11/2023",
+  "channels": [
+    "4tu"
+  ]
+}

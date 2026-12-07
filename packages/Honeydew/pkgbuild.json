@@ -1,0 +1,15 @@
+{
+  "id": "Honeydew",
+  "title": "Honeydew",
+  "author": "FrcJules",
+  "description": "Nintendo DS emulator, based on melonDS",
+  "details": "Honeydew is a Nintendo DS emulator for Switch, based on melonDS (GPL-3.0). Unofficial fork of the latest melonDS core, not made or supported by the melonDS team (formerly named \"melonDS Switch\"). JIT, 2x GPU rendering, no BIOS needed. Auto CPU boost, touch screen via right stick + R3 (TV mode), per-game settings, 4 save state slots. 60 fps in Mario Kart DS, Pokemon, NSMB, Layton, Metroid Prime Hunters. Run hbmenu in app mode (hold R). No games included. Discord: rateur42\n\nAI use: Co-written with AI. AI also used for: description text.",
+  "category": "emu",
+  "license": "GPLv3",
+  "homepage": "https://github.com/FrcJules/honeydew",
+  "binary": "switch/Honeydew/honeydew.nro",
+  "appCreated": "20/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

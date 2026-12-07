@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "nicolay555d-png",
+    "repo": "MangaReaderSwitch",
+    "asset": "Manga.Reader.zip"
+  },
+  "install": [
+    {
+      "from": "Manga Reader/",
+      "to": "switch/MangaReader/"
+    }
+  ]
+}

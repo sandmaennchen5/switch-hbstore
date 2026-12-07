@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Farzin-Abdi",
+    "repo": "SwitchMX",
+    "asset": "SwitchMX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/SwitchMX/SwitchMX.nro"
+    }
+  ]
+}

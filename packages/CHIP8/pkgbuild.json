@@ -1,0 +1,15 @@
+{
+  "id": "CHIP8",
+  "title": "CHIP8-NX",
+  "author": "marice",
+  "description": "Play CHIP8 roms and games!",
+  "details": "A working early stage CHIP8 emulator for the Nintendo Switch.\n\nFeel free to help and improve the code!\n\nExit to HBmenu using PLUS button",
+  "category": "emu",
+  "license": "Copyright",
+  "homepage": "https://github.com/Marice/CHIP8-NX/releases",
+  "binary": "switch/CHIP8-NX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

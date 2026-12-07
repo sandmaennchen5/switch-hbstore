@@ -1,0 +1,14 @@
+{
+  "id": "GameLock",
+  "title": "GameLock",
+  "author": "Kazbonfim",
+  "description": "PIN-protect individual games",
+  "details": "Per-title parental control for Atmosphere. The Switch's built-in parental control works by age rating: you lock a whole tier or nothing. GameLock lets you pick exactly which installed games need a PIN, and leaves the rest untouched.\n\nMark a game and it stops launching from HOME. The PIN is asked once, when GameLock opens. From there the two buttons do different jobs: B opens the selected game right away, blocked or not, and leaves nothing marked behind. Y releases a game so it opens from HOME too, for when the kid plays alone, and it stays released until you lock it back. A master switch turns all protection off and keeps your selections.\n\nHow it works: marking a game writes empty exefs stubs under sdmc:/atmosphere/contents. Atmosphere's loader returns ResultPathNotFound() for stubbed NSOs, so the game process is never created. No IPC, no MITM, no NAND or save edits. Only stubs GameLock created are deleted, so your LayeredFS mods stay intact.\n\nThe PIN is never stored: just a salt and a PBKDF2-HMAC-SHA256 hash. It is asked when GameLock opens, and after that only to change or delete it.\n\nThe interface comes in English and Brazilian Portuguese, switchable in Settings.\n\nOptional sysmodule: opening a blocked game with B has to take its stubs off, and the app cannot put them back, since the system takes the foreground and the app's process is gone. GameLock ships a small sysmodule that does it instead, installable from Settings (Immediate relock: A installs, Y removes) and needing a console reboot to load. With it, the stub returns about a second after the game starts, with the game already running. Without it, the stub returns the next time you open GameLock, and until then that one title does launch from HOME. The sysmodule only ever reapplies stubs GameLock already owns, never writes to the config, and never blocks a launch on its own.\n\nTwo things to know: there is no session expiry, so GameLock left open is GameLock unlocked; and anyone who can pull the SD card bypasses all of this. It stops casual access, not a technical user.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1037",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Kazbonfim2/gamelock-nx",
+  "binary": "switch/GameLock/GameLock.nro",
+  "channels": [
+    "4tu"
+  ]
+}

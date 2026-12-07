@@ -1,0 +1,15 @@
+{
+  "id": "A-Square-Astray",
+  "title": " A Square Astray",
+  "author": "TheLogicMaster",
+  "description": "A Square Astray - Ported to Switch",
+  "details": "A square is astray!\n\nCorrect its path and guide it to the finish line by drawing lines. When you place a line, it becomes a collidable object in the game. Avoid obstacles and wisely place lines to alter the square's path.\n\nCreated using LibGDX and ported with SwitchGDX\n\nDeveloped by Alex Schimpf\nPorted by Justin Marentette",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/A-Square-Astray-SwitchGDX/releases",
+  "binary": "switch/A-Square-Astray-Public.nro",
+  "appCreated": "10/09/2022",
+  "channels": [
+    "4tu"
+  ]
+}

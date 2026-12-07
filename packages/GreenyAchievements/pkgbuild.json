@@ -1,0 +1,14 @@
+{
+  "id": "GreenyAchievements",
+  "title": "Greeny Achievements",
+  "author": "Jhondy",
+  "description": "Achievement System for Nintendo Switch",
+  "details": "The first unofficial achievement system for the Nintendo Switch. Earn achievements while you play, level up and compete with friends.\n\nPlay your games as usual and Greeny lets you know the moment you earn an achievement, with a pop-up and a sound. Collect points, level up, earn badges and compare yourself with friends and players around the world.\n\nGreeny runs in the background while you play, tells you when you unlock an achievement and saves your progress. See it, share it and compare it here.\n\nAI use: Co-written with AI. AI also used for: icon/banner art.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1138",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/JhondyDario/Greeny",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/greeny.nro"
+}

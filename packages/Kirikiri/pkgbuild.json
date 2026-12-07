@@ -1,0 +1,15 @@
+{
+  "id": "Kirikiri",
+  "title": "Kirikiri - Demo",
+  "author": "uyjulian",
+  "description": "Kirikiri for Nintendo Switch",
+  "details": "This download is a demo build of Kirikiri game development , provided to demonstate the functionality of the project.\n\nIf you follow the source link you will find the sdk package for developers to build their own projects.",
+  "category": "_misc",
+  "license": "BSD v3",
+  "homepage": "https://github.com/uyjulian/krkrs/releases",
+  "binary": "switch/Kirikiri/krkrs_demo.nro",
+  "appCreated": "13/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

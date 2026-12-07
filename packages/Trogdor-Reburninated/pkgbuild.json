@@ -1,0 +1,15 @@
+{
+  "id": "Trogdor-Reburninated",
+  "title": "Trogdor-Reburninated",
+  "author": "Mode8fx",
+  "description": "Burninate the countryside!",
+  "details": "An enhanced recreation of the Homestar Runner Flash game, \"Trogdor\", expanded with new features.\n- New Options menu to customize your game\n- Level select\n- New cheats\n- Optional soundtrack from Stinkoman 20X6, another Homestar Runner game\n- Multiple screen scaling options\n- Bugs from the original game have been fixed",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Mode8fx/Trogdor-Reburninated/releases",
+  "binary": "Trogdor-Reburninated.nro",
+  "appCreated": "16/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

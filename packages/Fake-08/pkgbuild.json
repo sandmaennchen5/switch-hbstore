@@ -1,0 +1,15 @@
+{
+  "id": "Fake-08",
+  "title": "Fake-08",
+  "author": "jtothebell",
+  "description": "A Pico-8 player/emulator for consoles.",
+  "details": "A Pico 8 player for homebrew consoles. Not related to or supported by Lexaloffle Software. Latest release includes releases for Nintendo 3DS, Nintendo Switch, Sony PS Vita, Nintendo Wii U, the Miyoo CFW for bittboy and similar consoles, and the Miyoo Mini.\n\nThe goal of Fake-08 is to make Pico-8 games playable on platforms that aren't officially supported. As such, I will only be providing builds for platforms that won't run Pico-8 proper.",
+  "category": "emu",
+  "license": "MIT",
+  "homepage": "https://github.com/jtothebell/fake-08/releases",
+  "binary": "switch/Fake-08/FAKE-08.nro",
+  "appCreated": "07/04/2024",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "NXMP",
+  "title": "nxmp",
+  "author": "proconsule",
+  "description": "Video player for Nintendo Switch",
+  "details": "NXMP is an open-source Nintendo switch media player\n\nIt is based on MPV and FFMPEG, it supports a wide range of file format\n\nCurrently, it supports:\n\n- Local File Browser\n- HTTP and FTP Browser (you can add as many sources as you like)\n- Enigma2 Decoder support (for viewing tv channel from the decoder)\n- USB support up to 32 devices (supporting FAT NTFS and EXT4) thanks to the libusbhsfs\n\n\nButtons Mapping\n\n- A select (play/pause during playback)\n- B back (stop during playback)\n- Y Main Menu\n- X show OSD (during playback)\n- R L ZR ZL (seek +/- during playback)\n- + Exit NXMP\n- R Stick Button Toggle Masterlock (during playback, only A button will work)\n- Dpad Right (during playback show right menu)\n- Dpad Left (during playback close right menu)",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/proconsule/nxmp/releases",
+  "binary": "switch/nxmp/nxmp.nro",
+  "appCreated": "17/12/2025",
+  "channels": [
+    "4tu"
+  ]
+}

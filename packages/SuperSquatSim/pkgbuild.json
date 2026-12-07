@@ -1,0 +1,15 @@
+{
+  "id": "SuperSquatSim",
+  "title": "Super Squat Sim",
+  "author": "Porkey27",
+  "description": "SUPER SQUAT SIM",
+  "details": "Super Squat Sim ported to the switch\n\nREQUIRES THE ACTUAL GAMES EXE from (https://gamejolt.com/games/super-squat-simulator/11729)",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Porkey27/SUPER-SQUAT-SIMULATOR-SWITCH",
+  "binary": "switch/SuperSquatSim/SuperSquatSim.nro",
+  "appCreated": "10/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

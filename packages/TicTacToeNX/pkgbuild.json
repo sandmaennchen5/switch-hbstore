@@ -1,0 +1,15 @@
+{
+  "id": "TicTacToeNX",
+  "title": "TicTacToeNX",
+  "author": "lorrdfarquad",
+  "description": "tictactoe game",
+  "details": "THIS APP LACKS SUPPORT FOR THE LATEST FIRMWARES AND THE DEVELOPER HAS CEASED PROGRESS ON THIS HOMEBREW. FIRMWARES ARE SUPPORTED UPTO AND INCLUDING 8.1.\n\n\nMy version of tic tac to ported to the nintendo switch.\n\n\n\n.",
+  "category": "legacy",
+  "license": "none",
+  "homepage": "https://github.com/lorrdfarquad/TikTacToeNX/releases",
+  "binary": "switch/TicTacToeNX/TicTacToeNx.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

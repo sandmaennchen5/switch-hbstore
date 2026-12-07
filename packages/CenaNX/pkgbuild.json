@@ -1,0 +1,14 @@
+{
+  "id": "CenaNX",
+  "title": "CenaNX",
+  "author": "faithvoid",
+  "description": "Port of John Cena dating sim.",
+  "details": "Unofficial port of the Ren'Py visual novel \"John Cena's Sexy High School Adventure!!!\" by Lazlo319, using the Ren'Py Switch SDK.\n\n",
+  "category": "game",
+  "license": "MIT",
+  "binary": "switch/CenaNX/cena.nro",
+  "appCreated": "21/03/2022",
+  "channels": [
+    "4tu"
+  ]
+}

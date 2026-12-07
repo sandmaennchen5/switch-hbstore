@@ -1,0 +1,15 @@
+{
+  "id": "meritous",
+  "title": "Meritous",
+  "author": "Lancer-X, nop90",
+  "description": "Top View Dungeon Game",
+  "details": "Meritous is a cross between a top-view dungeon crawler and a bullet-hell shoot-em-up.\n\n In it, you control main character Merit, who travels through an enormous 3000-room labyrinth, the Orcus Dome, in order to find three artifacts called the PSI Keys, and restore them to their proper locations.\n\nFor more information known bugs and controls , please hit the SOURCE button.\n\nEXTRA INFO : https://gbatemp.net/threads/release-meritous-for-switch.498356/",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Nop90-Switch/Meritous-Switch",
+  "binary": "switch/meritous/meritous.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

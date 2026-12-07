@@ -1,0 +1,14 @@
+{
+  "id": "NXmanga",
+  "title": "NXmanga",
+  "author": "David Abejon",
+  "description": "Read manga and comic on the fly",
+  "details": "Read manga and comic right on your Nintendo Switch! Track your progress, read horizontally or vertically, interact using touch controls, zoom in and out, and much more.\nEnglish and Spanish language support. More to come.\n\nHow to setup\n\nCopy your manga into sdmc:/manga on your SD card. Each entry directly under it can be either:\n\n- a single chapter/one-shot: a .cbz/.zip file, or a folder of loose image files, shown and opened directly; or\n- a series folder: a folder containing further chapters (each a .cbz/.zip or an image folder, following the same rule), which nxmanga will browse as its own sub-list.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/773",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/davidabejon/nxmanga",
+  "binary": "switch/nxmanga.nro",
+  "channels": [
+    "4tu"
+  ]
+}

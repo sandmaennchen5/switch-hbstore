@@ -1,0 +1,15 @@
+{
+  "id": "MazeNX",
+  "title": "MazeNX",
+  "author": "simontime",
+  "description": "Scary Maze Game clone",
+  "details": "A scary maze game clone for Switch\n\nControls:\n\nJoysticks/D-pad to move\nHold ZR to move faster\nOr:\nTouch in the direction you want to go.\nTouch with 2 or more fingers to move faster.\nOr:\nPlay via a mouse!",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/simontime/MazeNX/releases",
+  "binary": "switch/MazeNX/MazeNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

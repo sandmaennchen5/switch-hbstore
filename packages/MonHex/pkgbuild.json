@@ -1,0 +1,14 @@
+{
+  "id": "MonHex",
+  "title": "MonHex",
+  "author": "dantton",
+  "description": "Pokémon save editor and bank for",
+  "details": "A Pokémon save editor that runs on the Switch, in the spirit of PKSM on the 3DS. Edit your boxes, party and bag right on the console, no PC needed.\n\nSupports Sword/Shield, Let's Go, Legends: Arceus, Scarlet/Violet and Legends: Z-A (FireRed/LeafGreen Switch release is experimental).\n\n- Full Pokémon editor and Pokémon creation\n- Move, clone, release, export and import (PKHeX/PKSM formats)\n- Bag editor\n- Bank shared across all games, with search\n- Automatic backups before every save, with restore\n- Works from the Album, no title override needed\n- English, Portuguese, Spanish and French\n\nBuilt on PKSM-Core by FlagBrew. MonHex does not check legality. Keep your own save backups.\n\nAI use: Co-written with AI.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1077",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/9cs/MonHex",
+  "binary": "switch/MonHex/monhex.nro",
+  "channels": [
+    "4tu"
+  ]
+}

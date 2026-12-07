@@ -1,0 +1,15 @@
+{
+  "id": "VGMplayerNX",
+  "title": "VGMPlayerNX",
+  "author": "simontime",
+  "description": "A WIP VGM player for Nintendo Switch.",
+  "details": "A WIP VGM player for Nintendo Switch.\n\nIt's a start.\n\nControls:\n\nZL/ZR: Previous/Next track\nA: Select file or directory / Play/Pause\nB: Stop / Go back directory\nX: Change play mode\n+: Exit",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/simontime/VGMPlayerNX/releases",
+  "binary": "switch/VGMplayerNX/VGMPlayerNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

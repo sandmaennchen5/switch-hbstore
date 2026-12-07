@@ -1,0 +1,15 @@
+{
+  "id": "NX-ntpc",
+  "title": "NX-ntpc",
+  "author": "thedax",
+  "description": "NTP client for the Switch.",
+  "details": "A crude NTP client for the Switch.\n\nWhat's it do?\nIt contacts a time server at http://ntp.org and sets the Nintendo Switch's clock appropriately.\n\nRun the NRO from the hbmenu, or send it over nxlink. An internet connection is required for this application to work, but it does not contact Nintendo's servers, so it should be friendly in 90DNS and other Nintendo-blocked environments. If \"Synchronise Clock via Internet\" (in System Settings -> System -> Date & Time) is enabled before launching this application, the time will automatically update correctly on the console's Home Screen. If it is not enabled, the application will ask if you wish to enable it, and then reboot afterward to correct the time, or offer a way to exit without enabling internet time sync.",
+  "category": "tool",
+  "license": "The Unlicense",
+  "homepage": "https://gbatemp.net/threads/time-syncing-app-sysmodule-for-offline-switch.544227/",
+  "binary": "switch/NX-ntpc/nx-ntpc.nro",
+  "appCreated": "13/02/2021",
+  "channels": [
+    "4tu"
+  ]
+}

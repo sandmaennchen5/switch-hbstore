@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "lehoaian",
+    "repo": "se-hub",
+    "asset": "se-hub.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/SEHubSaveEditor/se-hub.nro"
+    }
+  ]
+}

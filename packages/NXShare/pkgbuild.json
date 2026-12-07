@@ -1,0 +1,15 @@
+{
+  "id": "NXShare",
+  "title": "NXShare",
+  "author": "musebrot",
+  "description": "access the Album via a web browser",
+  "details": "NXShare lets you view and download screenshots/videos of your Switch Album on any device connected to the same network.\nIt starts a local web server and shows an URL you can open in a web browser.\n\n    - Browse files with thumbnails\n    - Filter by screenshot/video, date and/or game\n    - Download single files or select multiple files to download all at once",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/musebrot1/NXShare",
+  "binary": "switch/NXShare/NXShare.nro",
+  "appCreated": "06/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

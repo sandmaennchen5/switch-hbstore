@@ -1,0 +1,15 @@
+{
+  "id": "ConsoleEditor",
+  "title": "ConsoleEditor",
+  "author": "jiangyibin",
+  "description": "A simple text editor",
+  "details": "A simple text editor for Nintendo Switch\n\nBrowser, edit and save file. Especially design for edit cheat file.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/jiangyibin/ConsoleEditor/releases",
+  "binary": "switch/ConsoleEditor/ConsoleEditor.nro",
+  "appCreated": "02/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "StremioNX",
+  "title": "Stremio NX",
+  "author": "jrgf",
+  "description": "An independent Nintendo Switch homebrew",
+  "details": "Stremio NX is an independent Nintendo Switch homebrew video player compatible with Stremio add-ons.\n\nFeatures\nBrowse catalogs and play torrents or direct HTTP video links, including compatible debrid streams.\nSelect subtitles and audio tracks during playback.\nInstall and manage add-ons using manifest URLs, with phone-based setup for add-ons that require a browser.\nHardware-accelerated video decoding and read-ahead buffering for HTTP and torrent playback.\nController and touch controls.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/851",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/jrgf/stremio-nx/releases/tag/0.1.0",
+  "binary": "switch/StremioNX/stremio-nx.nro",
+  "channels": [
+    "4tu"
+  ]
+}

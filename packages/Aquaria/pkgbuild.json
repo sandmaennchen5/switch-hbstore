@@ -1,0 +1,15 @@
+{
+  "id": "Aquaria",
+  "title": "Aquaria",
+  "author": "dimag0g",
+  "description": "Aquaria open source",
+  "details": "You will need a copy of the official game (https://www.bit-blot.com/aquaria/buy.html) to run this port. Demo version will not work. Copy over the game files to /switch/aquaria. Keep already existing files (provided in the release).\n\nControls\n\nThe L-stick moves Naija around and navigates through menus. A/R and B/L act as right and left mouse buttons, respectively.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/dimag0g/Aquaria/releases",
+  "binary": "switch/Aquaria/aquaria.nro",
+  "appCreated": "14/01/2021",
+  "channels": [
+    "4tu"
+  ]
+}

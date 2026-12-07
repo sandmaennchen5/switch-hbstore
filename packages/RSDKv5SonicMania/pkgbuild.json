@@ -1,0 +1,14 @@
+{
+  "id": "RSDKv5SonicMania",
+  "title": "RSDKv5 (Sonic Mania)",
+  "author": "Kijijims",
+  "description": "RSDKV5 POUR SWITCH",
+  "details": "Le rôle du package : Le package fourni sur ton GitHub contient le moteur exécutable du jeu (RSDKv5.nro) et le fichier de configuration (Settings.ini). Il prépare l'emplacement sur la carte SD dans /switch/RSDKv5/.\n\nCe que fait le joueur : Une fois le package téléchargé via l'HB App Store, le joueur doit récupérer le fichier Data.rsdk depuis sa propre copie légale du jeu (sur PC/Steam) et le placer dans le dossier sdcard:/switch/RSDKv5/.\n\nLe lancement : Dès que Data.rsdk est présent, le moteur charge les graphismes, musiques et niveaux originaux pour lancer le jeu directement depuis le Homebrew Menu.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/923",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Kijijims/RSDKv5-Switch-Setup",
+  "binary": "switch/RSDKv5SonicMania/RSDKv5U.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "tetrisswitch",
+  "title": "TetrisSwitch",
+  "author": "Ryuzaki-MrL",
+  "description": "Testris for the switch",
+  "details": "It's freaking Tetris, but anyway:\n\n(<) / (>): move tetromino\nHold (Down): soft drop (fast drop)\n(Up): hard drop (instant drop)\n(A) / (B): rotate\n(X): change grid color\n(L) / (R): hold tetromino\n(+): pause; start over (after game over)\n(-): quit game (while paused)",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Ryuzaki-MrL/tetriswitch/releases",
+  "binary": "switch/tetriswitch.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

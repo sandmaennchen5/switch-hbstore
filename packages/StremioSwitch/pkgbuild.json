@@ -1,0 +1,14 @@
+{
+  "id": "StremioSwitch",
+  "title": "Stremio Switch",
+  "author": "kiyiyip",
+  "description": "Stremio on switch",
+  "details": "Use stremio on your switch! Pretty straight forward!\n\nAI use: Mostly AI-generated.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1059",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/kiyiyip/stremio-switch",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/stremio-switch/stremio-switch.nro"
+}

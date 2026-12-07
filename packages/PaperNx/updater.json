@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "ysfbz",
+    "repo": "PaperNx",
+    "asset": "PaperNX-switch-v*.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

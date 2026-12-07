@@ -1,0 +1,15 @@
+{
+  "id": "nxsysinfo",
+  "title": "nx-sys-info",
+  "author": "panquake",
+  "description": "an amazing system information viewer.",
+  "details": "An amazing system information viewer. called nx-sys-info. simplier, System Information. This was made for a first project! I expect to see a few bugs. If so report them at the Github!",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/hdhw/nx-sys-info",
+  "binary": "switch/nxsysinfo/sysinfo.nro",
+  "appCreated": "26/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

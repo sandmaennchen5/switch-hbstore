@@ -1,0 +1,15 @@
+{
+  "id": "PKSE",
+  "title": "PKSE",
+  "author": "Kiasta",
+  "description": "Open-source Pokémon save editor",
+  "details": "PKSE (Pokémon Save Editor) is a Pokémon save editor for Nintendo Switch consoles -- no PC or save transfers needed.\n\nSupported games:\n- FireRed/LeafGreen\n- Let's Go, Pikachu!/Eevee!\n- Sword/Shield\n- Brilliant Diamond/Shining Pearl\n- Legends: Arceus\n- Scarlet/Violet\n- Legends: Z-A\n\nFeatures:\n- Edit party and box Pokémon: species, level, IVs/EVs, nature, ability, moves, held item, ball, OT and met data, shininess and gender\n- Trainer info and item pouches, with per-game item and count limits\n- Pokémon creator -- build one from scratch in any supported game's format\n- Legality checker flags illegal values as you edit; it never blocks or alters your data\n- Cross-game bank: deposit from one game, withdraw into another, converted to the destination format with origin preserved\n- HOME-style interface with full touch support\n- On-console save backup and restore with retained history\n\nFree, open source, built using PKHeX as a reference.",
+  "category": "tool",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/kiasta/PKSE",
+  "binary": "switch/PKSE/PKSE.nro",
+  "appCreated": "31/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

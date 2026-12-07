@@ -1,0 +1,15 @@
+{
+  "id": "GameLad",
+  "title": "GameLad",
+  "author": "darkxex",
+  "description": "An (almost) fully featured Game Boy emulator",
+  "details": "Simple port for Nintendo Switch. Put your roms in \"gbroms\" folder in your SD, Press L3 + R3 for exit with SRAM Save.\n\nIt supports Tetris and some other games with a few minor issues. The emulator passes all CPU instruction tests, as well as the instruction timing tests.\n\n",
+  "category": "emu",
+  "license": "MIT",
+  "homepage": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
+  "binary": "switch/GameLad/GameLad.nro",
+  "appCreated": "02/05/2021",
+  "channels": [
+    "4tu"
+  ]
+}

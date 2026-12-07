@@ -1,0 +1,15 @@
+{
+  "id": "Bejeweled-NX",
+  "title": "Bejeweled NX",
+  "author": "Manurocker95",
+  "description": "Bejeweled Port",
+  "details": "No official info provided by the developer .\n\n\nNintendo switch port of  the classic Bejeweled.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/Bejeweled-NX/releases",
+  "binary": "switch/Bejeweled-NX/Bejeweled_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

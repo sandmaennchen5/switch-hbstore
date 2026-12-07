@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Fh1do",
+    "repo": "KFNS",
+    "asset": "KFNS-v*.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

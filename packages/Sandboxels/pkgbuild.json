@@ -1,0 +1,15 @@
+{
+  "id": "Sandboxels",
+  "title": "Sandboxels",
+  "author": "R74n and Souldbminer",
+  "description": "Sandbox with voxels!",
+  "details": "Note: The js engine is licensed under GPLv2 but sandboxels is under NonCommercial so the final binary is ARR\n\nA falling sand simulation game with hundreds of elements, heat simulation, chemical reactions, fire, density, electricity, and more.\n\nPowered by SpiderMonkey-NX",
+  "category": "tool",
+  "license": "All Rights Reserved",
+  "homepage": "https://github.com/souldbminerr/sandboxels-nx",
+  "binary": "switch/Sandboxels/sandboxels.nro",
+  "appCreated": "25/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

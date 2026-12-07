@@ -1,0 +1,15 @@
+{
+  "id": "HekateBrew",
+  "title": "HekateBrew",
+  "author": "bemardev",
+  "description": "Nintendo Switch Homebrew for Hekate",
+  "details": "Features\n\nHekateBrew is a simple Nintendo Switch Homebrew for\n\nLaunching Hekate configs described in hekate config file and ini directory.\n(config logos are shown if they are defined as icon= in ini file)\n\nLaunching payloads from hekate payloads directory.\n(payload logos are shown if they exist in payload folder with the same name and .bmp or .png extension)\n\nLaunching payloads from Argon-NX payloads directory.\n(payload logos are shown if they exist in Argon-NX logos directory)\n\n\nCredits\n\nswitchbrew for the libnx project and switch-examples\ndevkitPro for the devkitA64 toolchain and libnx support\nCTCaer for the continued hekate and storage in payload binary\nXorTroll for Plutonium\nSciresM for Atmosphere",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/bemardev/HekateBrew/releases",
+  "binary": "switch/HekateBrew/HekateBrew.nro",
+  "appCreated": "10/10/2019",
+  "channels": [
+    "4tu"
+  ]
+}

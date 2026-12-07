@@ -1,0 +1,14 @@
+{
+  "id": "MangaReader",
+  "title": "Manga Reader",
+  "author": "DAVID NICOLAY",
+  "description": "Lector de manga y documentos",
+  "details": "Lector de manga y documentos para Nintendo Switch, pensado para leer cómodamente en la Switch Lite con pantalla táctil.\n\nAbre archivos desde la tarjeta micro SD o desde el sistema: PDF, CBZ, CBR, ZIP, RAR, EPUB, JPG y PNG.\n\nCaracterísticas:\n- Zoom y desplazamiento con la pantalla táctil, como en un celular.\n- Filtros para cambiar el color de las páginas y leer mejor.\n- Vista de carpetas con la portada de cada manga o libro.\n- Fondo personalizable:  blanco o negro.\n- Controles con botones y joysticks para abrir archivos, cambiar de página y orientar la imagen.\n\nCódigo abierto bajo licencia MIT.\n\nAI use: Mostly AI-generated. AI also used for: icon/banner art.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1141",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/nicolay555d-png/MangaReaderSwitch",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/MangaReader/MangaReader.nro"
+}

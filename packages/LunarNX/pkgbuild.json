@@ -1,0 +1,15 @@
+{
+  "id": "LunarNX",
+  "title": "LunarNX",
+  "author": "thinkzhou",
+  "description": "Xbox and PlayStation streaming client",
+  "details": "LunarNX is an unofficial Xbox and PlayStation game-streaming client for Nintendo Switch homebrew. Stream from your own Xbox One or Xbox Series console, use Xbox Cloud Gaming, or connect to a paired PS4 or PS5 locally or through PSN. It features hardware-accelerated H.264 and PS5 HEVC video, low-latency audio, controller remapping, PlayStation touchpad gestures, Switch motion forwarding, in-stream statistics, and stream recovery after returning from the HOME menu. Xbox Cloud Gaming availability depends on account entitlement and region. Remote streaming depends on console settings, platform services, NAT behavior, and network quality. Launch LunarNX from Homebrew Menu using title override/full-memory mode.",
+  "category": "tool",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/thinkzhou/LunarNX",
+  "binary": "switch/LunarNX/LunarNX.nro",
+  "appCreated": "07/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "REDRIVER2",
+  "title": "REDRIVER 2",
+  "author": "jamyaro",
+  "description": "Driver 2 port for Switch",
+  "details": "A port of REDRIVER2 (https://github.com/OpenDriver2/REDRIVER2), a disassembled version of Driver 2 for PSX.\n\n## Installation\n\nFirst, set up a working install of REDRIVER 2 on PC using your copy of Driver 2:\n\n1. Follow the [installation instructions for the PC version](https://github.com/OpenDriver2/REDRIVER2/wiki/Installation-instructions).\n2. Test that FMVs play back and that levels load. You should end up with a DRIVER2 folder that has:\n* New folders, like `MAPS`\n* `avi` files in the FMV folders\n3. Copy the DRIVER2 folder from your PC install folder to your SD card at `/switch/redriver2`. **Skip overwriting** existing assets when prompted.\n\n## Gameplay Notes\n* Controls use dpad by default. Press - and + to switch to analog mode\n* Rebind controls, change resolution etc. by editing `/switch/redriver2/config.ini`.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/jamyaro/REDRIVER2-switch",
+  "binary": "switch/redriver2/REDRIVER2.nro",
+  "appCreated": "08/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "desmume",
+  "title": "DeSmuME-NX",
+  "author": "Laproxi MasterFeizz",
+  "description": "Play DS roms! (in sd:/switch/desmume/roms)",
+  "details": "The last couple of days I decided to mess around with the switch, so for my first release I decided on a DS emulator.\nThe interface is very crude based on the Vita port I worked on a few years back. Basically just put some roms inside sdmc:/switch/desmume/roms and play.\n\nPress + and - to exit",
+  "category": "emu",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Laproxi/DeSmuME-NX/releases",
+  "binary": "switch/desmume/DeSmuME-NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

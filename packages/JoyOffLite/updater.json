@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "bembee",
+    "repo": "JoyOffLite",
+    "asset": "JoyOffLite.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/JoyOffLite.nro"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ArkanoidNX",
+  "title": "Arkanoid NX",
+  "author": "Manurocker95",
+  "description": "Arkanoid",
+  "details": "Arkanoid port for the nintendo switch.\n\nSplash screen, title screen and game screen\nMusic and SFX\nMusic and Images rendered with SDL2\nSettings and game data saved in a JSON in switch/manurocker95/ArkanoidNX/data.sav\nMultilanguage support (just Spanish and English for now)\nResources loaded from RomFS",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/ArkanoidNX/releases",
+  "binary": "switch/Arkanoid_NX/Arkanoid_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

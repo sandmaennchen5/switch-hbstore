@@ -1,0 +1,15 @@
+{
+  "id": "flavortown",
+  "title": "Flavortown",
+  "author": "AlphonseElric",
+  "description": "simple SDL made demo",
+  "details": "Simple POC using SDL displays and image and plays a sound.",
+  "category": "concept",
+  "license": ".",
+  "homepage": "https://github.com/AlphonseElric/Flavortown",
+  "binary": "switch/Flavortown/Flavortown.nro",
+  "appCreated": "29/06/2018",
+  "channels": [
+    "4tu"
+  ]
+}

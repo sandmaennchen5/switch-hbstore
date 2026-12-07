@@ -1,0 +1,18 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Pianist13r",
+    "repo": "console-gyro-bridge",
+    "asset": "Console-Gyro-Bridge-*-r2.zip"
+  },
+  "install": [
+    {
+      "from": "atmosphere/contents/4200000000475952/exefs.nsp",
+      "to": "atmosphere/contents/4200000000475952/exefs.nsp"
+    },
+    {
+      "from": "atmosphere/contents/4200000000475952/flags/boot2.flag",
+      "to": "atmosphere/contents/4200000000475952/flags/boot2.flag"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "TM-C0M8U570RZ",
+    "repo": "TmcExplorer-NX",
+    "asset": "TmcExplorer-NX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/TmcExplorer-NX.nro"
+    }
+  ]
+}

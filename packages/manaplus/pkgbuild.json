@@ -1,0 +1,15 @@
+{
+  "id": "manaplus",
+  "title": "ManaPlus",
+  "author": "Cpasjuste",
+  "description": "The Mana Plus Client",
+  "details": "ManaPlus is a free OpenSource 2D MMORPG client for Evol Online, The mana world and similar servers.\n\nAt the moment ManaPlus is only fully supported client by Evol Online, The mana world, Land of fire (non free content) and other games.\n\nManaPlus supports tmwAthena, evol, hercules.\n\nMore information can be found on the source link and also @ http://manaplus.org/features",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Cpasjuste/ManaPlus/releases",
+  "binary": "switch/manaplus/manaplus.nro",
+  "appCreated": "01/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

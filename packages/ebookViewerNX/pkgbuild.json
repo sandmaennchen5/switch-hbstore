@@ -1,0 +1,15 @@
+{
+  "id": "ebookViewerNX",
+  "title": "ebookViewerNX",
+  "author": "SegFault42",
+  "description": "Ebook reader",
+  "details": "Ebook reader for nintendo switch using mupdf library\n\nUsage :\n\n\nMove all ebooks in /switch/ebookViewerNX folder\n\nWarning : ebook title must not have '='\nEnjoy !\n\n\nControl :\n\n- Home menu :\n- Launch ebook : A\n- Next book : Right ( with Right joystick )\n- Previous book : Left ( with Right joystick )\n- Quit : Start button\n- Help : X button\n\t\n- Reading :\n\n- Hide/Show bar : A\n- Portrait/Landscape : ZR\n- Next page : Right ( with Right joystick )\n- Previous page : Left ( with Right joystick )\n- Next 10 pages : Up ( with Right joystick )\n- Previous 10 pages : Down ( with Right joystick )\n- Quit : Start button\n- Help : X button",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/SegFault42/ebookViewerNX/releases",
+  "binary": "switch/ebookViewerNX/EbookViewerNX.nro",
+  "appCreated": "15/07/2021",
+  "channels": [
+    "4tu"
+  ]
+}

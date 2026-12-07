@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Erige005",
+    "repo": "Kirikiroid2-NX",
+    "asset": "Kirikiroid2-NX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/Kirikiroid2NX/Kirikiroid2-NX.nro"
+    }
+  ]
+}

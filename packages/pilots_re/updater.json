@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "kasru",
+    "repo": "pilots_re",
+    "asset": "PILOTS_RE.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/pilots/PILOTS_RE.nro"
+    }
+  ]
+}

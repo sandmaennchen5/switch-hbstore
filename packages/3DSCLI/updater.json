@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "cmdada",
+    "repo": "3DS-CLI",
+    "asset": "hbas-switch-3ds-cli.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

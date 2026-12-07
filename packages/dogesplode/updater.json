@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/Doohickey-corporations-presents/dogesplode/releases/download/switch/dogesplode.nro",
+    "version": "v1.0"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/dogesplode/dogesplode.nro"
+    }
+  ]
+}

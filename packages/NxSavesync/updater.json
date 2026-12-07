@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Angelpro09xd",
+    "repo": "nxsavesync",
+    "asset": "nxsavesync.nro"
+  },
+  "install": [
+    {
+      "from": "nxsavesync.nro",
+      "to": "switch/nxsavesync.nro"
+    }
+  ]
+}

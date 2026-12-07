@@ -1,0 +1,15 @@
+{
+  "id": "nx-vvvvvv",
+  "title": "NX-VVVVVV",
+  "author": "NicholeMattera",
+  "description": "Port of VVVVVV.",
+  "details": "App detailed Description:\nA Nintendo Switch port of the popular game VVVVVV. This is a fork from the official source code of VVVVVV by Terry Cavanagh. You'll need the data.zip file from VVVVVV to actually run the game, or it's available to download separately for free in the Make and Play edition of the game. \n\nhttp://distractionware.com/blog/category/vvvvvv-make-and-play/",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://git.nicholemattera.com/NicholeMattera/NX-VVVVVV",
+  "binary": "switch/VVVVVV/NX-VVVVVV.nro",
+  "appCreated": "07/02/2021",
+  "channels": [
+    "4tu"
+  ]
+}

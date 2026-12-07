@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "dev-lusaja",
+    "repo": "collections-nx",
+    "asset": "collections.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/Collections/collections.nro"
+    }
+  ]
+}

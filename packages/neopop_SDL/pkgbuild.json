@@ -1,0 +1,15 @@
+{
+  "id": "neopop_SDL",
+  "title": "neopop-SDL",
+  "author": "Nop90",
+  "description": "Neo Geo Pocket and Neo Geo Pocket Color emulator",
+  "details": "This is the 2nd preview release,with some bug fixes , I just compiled the emulator with my SDL lib making only minor tweaks, so there is a lot of work left for oprimizing everything.\n\n Please read the thread on GBAtemp for fuller instructions.\n\nhttps://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
+  "category": "emu",
+  "license": "N/A",
+  "homepage": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
+  "binary": "switch/neopop-SDL/neopop/neopop.nro",
+  "appCreated": "21/03/2018",
+  "channels": [
+    "4tu"
+  ]
+}

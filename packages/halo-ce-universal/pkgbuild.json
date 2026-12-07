@@ -1,0 +1,15 @@
+{
+  "id": "halo-ce-universal",
+  "title": "Halo: Combat Evolved",
+  "author": "thelinkin3000",
+  "description": "Halo: Combat Evolved, built from the decompilation of the Xbox game. Needs your own disc image.",
+  "details": "NOTE: Halo's game data is not included. Put an Xbox disc image of Halo: Combat Evolved (any version, .iso or .xiso) on the SD card as /switch/halo/halo.iso; the game unpacks its maps folder from it on the first start (about 1.7 GB on the card, a few minutes). Or put the disc's maps folder at /switch/halo/maps yourself.\n\nHalo: Combat Evolved on the Switch, built from the decompilation of the Xbox game: the campaign, split-screen and online multiplayer, Halo Custom Edition maps (in /switch/halo/custom_maps), gyro aiming, and the game's own renderer on deko3d at up to 1080p docked.\n\nSaves go in /switch/halo/save and the settings in /switch/halo/config.toml. The game updates itself from its GitHub releases when a new build is out.",
+  "category": "game",
+  "license": "AGPL-3.0-or-later",
+  "homepage": "https://github.com/thelinkin3000/halo-ce-universal",
+  "binary": "switch/halo/halo.nro",
+  "appCreated": "30/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

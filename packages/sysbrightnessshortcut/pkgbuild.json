@@ -1,0 +1,13 @@
+{
+  "id": "sysbrightnessshortcut",
+  "title": "sys-brightness-shortcut",
+  "author": "piegottin",
+  "description": "Brightness shortcut with on-screen bar",
+  "details": "Adjust screen brightness from anywhere with L + R + Up/Down (hold to repeat), in 10% steps.\n\n- Steam Deck-style on-screen bar in the top-left corner (sun icon, animated fill, percentage), shown over games and the HOME menu. It fades out 1.5 s after the last change.\n- Soft feedback tick whose pitch follows the brightness level.\n- The new brightness is saved like the system setting.\n\nRequires Atmosphère. Reboot after installing or enabling it: the bar only works when the sysmodule starts together with the console.\n\nLog: sdmc:/atmosphere/logs/brightness_shortcut.log\n\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1058",
+  "category": "advanced",
+  "license": "MIT",
+  "homepage": "https://github.com/DiegoPagotto/sys-brightness-shortcut",
+  "channels": [
+    "4tu"
+  ]
+}

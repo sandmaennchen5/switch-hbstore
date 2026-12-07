@@ -1,0 +1,14 @@
+{
+  "id": "sillydoom",
+  "title": "sillydoom",
+  "author": "sewerfilth",
+  "description": "A Doom launcher proof of concept",
+  "details": "Title Image generated using AI for convenience.\n\nPlace WAD in switch/ named DOOM1.WAD \nThis has only been tested with DOOM v1.9 using the ID Software 1.10 Engine authorized under GPL.\nhttps://github.com/id-Software/DOOM\n\nSillyDoom is a modern wrapper for the ID Doom engine using a custom framework written specifically to take advantage of the switch architecture. The engine is running deterministically fully on the GPU with minimal CPU orchestration. No game data is included.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/662",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/sewerfilth/sillydoom",
+  "binary": "switch/sillydoom.nro",
+  "channels": [
+    "4tu"
+  ]
+}

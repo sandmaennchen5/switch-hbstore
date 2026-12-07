@@ -1,0 +1,15 @@
+{
+  "id": "MethaneBros",
+  "title": "Super Methane Brothers",
+  "author": "carstene1ns",
+  "description": "Super Methane Bros remake",
+  "details": "Help the Super Methane Brothers Puff & Blow! Trap baddies in a gas cloud. Suck into your gas gun. Throw against a wall to destroy them.\n\nExtra Info : https://gbatemp.net/threads/release-super-methane-brothers.500731/#post-7910398",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/carstene1ns/super-methane-brothers",
+  "binary": "switch/Super_Methane_Brothers/smb.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

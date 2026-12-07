@@ -1,0 +1,15 @@
+{
+  "id": "Amiigo",
+  "title": "Amiigo",
+  "author": "CompSciOrBust",
+  "description": "GUI for Emuiibo",
+  "details": "Amiigo is a GUI for Emuiibo and a EmuGUIibo alternative that runs directly on the switch.\n\nControls\nUp / Down on Dpad to move up and down the list.\n\nA to select a Amiibo from the list.\n\nX toggles emulation state.\n\nY moves on to the next Amiibo.\n\nB enters the Amiigo Maker. Press B again to go back to the Amiibo selection UI.\n\nYou can also use the touch screen to select an Amiibo by tapping on a item in the list, tapping the emulation status rectangle will toggle the emulation state, and tapping the currently selected Amiibo on the top rectangle will move on to the next Amiibo.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/CompSciOrBust/Amiigo/releases",
+  "binary": "switch/Amiigo/Amiigo.nro",
+  "appCreated": "06/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

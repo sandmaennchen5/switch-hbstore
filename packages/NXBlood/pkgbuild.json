@@ -1,0 +1,14 @@
+{
+  "id": "NXBlood",
+  "title": "NXBlood",
+  "author": "Jan200101",
+  "description": "NBlood port for the Nintendo Switch",
+  "details": "THE DEVELOPER HAS REMOVED THE SOURCE FROM PUBLIC VIEW . SO THIS APP HAS BEEN MOVED TO LEGACY. POSSIBLE NO FURTHER UPDATES.\n\n\nNXBlood is a port of NBlood for the Switch which itself is a attempted Source port of the 1997 game Blood\nthe port is relatively feature complete compared to the existing version of NBlood\n\nAll credit to the actual port of Blood go to  http://nukeykt.retrohost.net for his fantastic NBlood\n\nInstallation:\n\ncopy the following files into nblood on your root\n\nBLOOD.INI\nBLOOD.RFF\nBLOOD000.DEM-BLOOD003.DEM\nGUI.RFF\nSOUNDS.RFF\nSURFACE.DAT\nTILES000.ART-TILES017.ART\nVOXEL.DAT\n\n\nControls:\nTHERE CURRENTLY IS NO WAY OF CHANGING CONTROLLER CONFIGURATIONS IN-GAME\nif you do want to change your controls anway you can edit the nblood.cfg in your /nblood folder\n\n\nIn-game:\nLeft Joystick - Movement\nRight Joystick - Looking around\nRight Joystick pressed - Crouching\nA - Use\nB - Jump\nY - Use item\nZR - Fire\nZL - Alternative Fire\nR & L - Switching Weapons\nUp - Holder Weapon\nLeft & Right - Switch items\nDown - Toggle Map mode ( does not view map )\nMinus - View Map\n\nKeyboard and Mouse are fully supported and you are free to use them\n\nCREDITS:\nfor NBlood",
+  "category": "legacy",
+  "license": "n/a",
+  "binary": "switch/NXBlood/nblood.nro",
+  "appCreated": "28/03/2019",
+  "channels": [
+    "4tu"
+  ]
+}

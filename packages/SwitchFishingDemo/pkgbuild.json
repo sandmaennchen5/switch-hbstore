@@ -1,0 +1,15 @@
+{
+  "id": "SwitchFishingDemo",
+  "title": "SwitchFishing (Demo)",
+  "author": "Mrow",
+  "description": "A port of the Webfishing itchio demo!",
+  "details": "Hai, i randomly decided to make this as i miss Webfishing and i wanted it on my switch. This is the full demo of webfishing.\n\nPort Dev: Mrow\nOriginal Dev: Lamedev\n\nThe default controls are:\n\n- Up/Down/Left/Right: left joystick\n- Equip/Unequip Fishin Rod/: X button\n- Deploy Fishing Rod/Wave: A button\n- Sprint: B button\n- Camera Right: R button\n- Camera Left: L button\n- Pause Menu: + button\n- Silly Dance: - button\n- Sitting: Down D-pad\n\nFor more info visit my github <3 ( github.com/mrowfishing )",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/mrowfishing/Switchfishing-Webfishing-Demo/releases",
+  "binary": "switch/SwitchFishingDemo/autumn_webfishing_main.nro",
+  "appCreated": "03/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

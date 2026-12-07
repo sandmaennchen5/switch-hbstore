@@ -1,0 +1,14 @@
+{
+  "id": "LANywhereSelfhost",
+  "title": "LANywhere Self-host",
+  "author": "LANywhere contributors",
+  "description": "Local wireless play over the internet",
+  "details": "Play compatible Switch games' Local Wireless mode online using a preset relay. Open the lobby in Album; use the optional Tesla-compatible overlay for status and controls. Requires Atmosphère and a restart. Replaces ldn_mitm with the same module ID. Physical overlay and two-console play are pending validation.\n\nAI use: Co-written with AI. AI also used for: description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1053",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/SEc-123/lanywhere-selfhost",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/lanywhere.nro"
+}

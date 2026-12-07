@@ -1,0 +1,15 @@
+{
+  "id": "switchnewpipe",
+  "title": "switch-newpipe",
+  "author": "mirusu400",
+  "description": "Switch port of newpipe.",
+  "details": "A free, open-source YouTube client for Nintendo Switch homebrew.\nInspired by NewPipe — no Google account required, no ads, no tracking.",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/mirusu400/switch-newpipe",
+  "binary": "switch/switch_newpipe.nro",
+  "appCreated": "19/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

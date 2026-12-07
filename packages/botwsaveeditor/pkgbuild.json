@@ -1,0 +1,15 @@
+{
+  "id": "botwsaveeditor",
+  "title": "BOTW Save Editor GUI",
+  "author": "Jpe230",
+  "description": "A BOTW savegame editor",
+  "details": "I made this simple Homebrew app to edit your rupees, weapon durability and arrow quantity.\n\nIt is still a WIP, I've got much to improve.\n\nInstructions:\n\nOpen BOTW with your current user. Wait until the title screen, then exit it. (Close the game, too);\nOpen the Save Editor and select save file slot. (Usually it is 5 or 0).\nUse DPAD UP/Down to Increase/Decrease the integer. Use DPAD Left/Right to move the cursor.\nUse L/R to move between items.\nPress A to Commit Changes.\nPress + to exit.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Jpe230/BOTW-Save-Editor-GUI/releases",
+  "binary": "switch/botwsaveeditor/BOTW-Save-Editor-GUI.nro",
+  "appCreated": "26/02/2023",
+  "channels": [
+    "4tu"
+  ]
+}

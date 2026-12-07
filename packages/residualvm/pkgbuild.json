@@ -1,0 +1,15 @@
+{
+  "id": "residualvm",
+  "title": "residualVM",
+  "author": "usineur",
+  "description": "A 3D game interpreter",
+  "details": "ResidualVM is a game engine reimplementation that allows you to play 3D adventure games such as Grim Fandango, Escape from Monkey Island, Myst III and The Longest Journey.\n\nResidualVM utilizes OpenGL for 3D graphics hardware acceleration. A software renderer is also included for machines without hardware OpenGL.\n\n2. Current state\nAt this point ResidualVM is fit for normal use, when playing supported games, it is however worth noting that you should still save early and save often, as problems or dead ends might still exist (Grim Fandango itself originally had a few unintentional ways to get the game stuck).\n\n2.1. Which games does ResidualVM support?\nCurrently ResidualVM supports Grim Fandango and Escape from Monkey Island, as well as Myst III and The Longest Journey.\n\n\nA more detailed description of the requirements to get games running can be found here : \n\nhttps://github.com/usineur/residualvm#residualvm-a-3d-game-interpreter.\n",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/usineur/residualvm/releases",
+  "binary": "switch/residualvm/residualvm.nro",
+  "appCreated": "20/09/2020",
+  "channels": [
+    "4tu"
+  ]
+}

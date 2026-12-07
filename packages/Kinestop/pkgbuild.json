@@ -1,0 +1,15 @@
+{
+  "id": "Kinestop",
+  "title": "Kinestop",
+  "author": "SertAy",
+  "description": "Vehicle motion sickness relief overlay",
+  "details": "❗Read the requirements at the bottom❗\n--------------------------------------------------\nKinestop is an anti-motion sickness (kinetosis) overlay for the Nintendo Switch. It renders smooth 60 FPS floating motion cues synchronized with hardware sensors, eliminating nausea while playing games in moving vehicles (cars, buses, trains).\n\n✨ Features:\n• Prevents Motion Sickness: Syncs visual cues with physical motion.\n• 100% Compatibility: Works in all games and the Switch Home Menu.\n• Free Floating Mode: Dots drift naturally beyond screen edges.\n• Visual Styles: 12 color themes, 6 placement patterns, size & opacity.\n• Sensitivity: 10 adjustable levels (0.2x - 6.0x) with tremor filter.\n• Zero Calibration: Calibrate center angle with a single click.\n• Languages: English and Turkish language support.\n\n⚠️Requirements\n\n1) You MUST have nx-ovlloader and Ultrahand-Overlay installed.\n2) Memory: Fully optimized for default 4MB overlay memory (no 8MB expansion required).",
+  "category": "tool",
+  "license": "All Rights Reserved",
+  "homepage": "https://github.com/sertay1/kinestop",
+  "binary": "none",
+  "appCreated": "17/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

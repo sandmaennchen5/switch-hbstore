@@ -1,0 +1,15 @@
+{
+  "id": "bean-stick-checker",
+  "title": "BeanNX Stick Checker",
+  "author": "TransKat",
+  "description": "Homebrew app to check stick position.",
+  "details": "Small little homebrew app for Nintendo Switch to check the stick positions on controllers.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TransKat/bean-stick-checker",
+  "binary": "switch/bean-stick-checker/bean-stick-checker.nro",
+  "appCreated": "22/04/2022",
+  "channels": [
+    "4tu"
+  ]
+}

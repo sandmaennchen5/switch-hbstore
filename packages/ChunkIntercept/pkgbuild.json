@@ -1,0 +1,15 @@
+{
+  "id": "ChunkIntercept",
+  "title": "ChunkIntercept",
+  "author": "PappaSoul",
+  "description": "small homebrew game",
+  "details": "This is a small homebrew game I originally made for the nintendo switch, since its creation is has slowly been ported to various devices and updated.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/PappaSoul/ChunkIntercept",
+  "binary": "switch/ChunkIntercept/ChunkIntercept.nro",
+  "appCreated": "03/08/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ioquake3nx",
+  "title": "ioquake3-nx",
+  "author": "danifunker",
+  "description": "ioQuake 3 Arena port for Switch (12.x)",
+  "details": "My first attempt at updating a port!\n\nForked from https://github.com/fgsfdsfgs/ioq3 and recompiled and updated to support switch firmware 12.x.\n\nI removed the gyro functions since it wasn't compiling properly.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/danifunker/ioq3",
+  "binary": "switch/ioquake3nx.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

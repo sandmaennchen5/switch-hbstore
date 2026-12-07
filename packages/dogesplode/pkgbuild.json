@@ -1,0 +1,14 @@
+{
+  "id": "dogesplode",
+  "title": "dogesplode",
+  "author": "Doohickey corp presents",
+  "description": "the *complete* doge jokeware experience",
+  "details": "stupid jokeware i made on my free time while bored out of my mind for 55 minutes straight, hope you like speening dogee and really (high quality) music by das vinci\n\nwow, such dogeware\n\ndon't worry, i will actually be publishing more software on the 4TU Homebrew App Store, just not very often, and they might even be jokeware as useless as this app.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/894",
+  "category": "_misc",
+  "license": "MIT",
+  "homepage": "https://github.com/Doohickey-corporations-presents/dogesplode",
+  "binary": "switch/dogesplode/dogesplode.nro",
+  "channels": [
+    "4tu"
+  ]
+}

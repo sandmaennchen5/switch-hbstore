@@ -1,0 +1,15 @@
+{
+  "id": "ShoWiFi",
+  "title": "ShoWiFi",
+  "author": "vgmoose",
+  "description": "Display current wifi network info",
+  "details": "This is a simple helper app to display the SSID and password of the currently connected Wifi network. Useful if you don't remember your password and want to look it up to use on a different device.",
+  "category": "concept",
+  "license": "GPLv3",
+  "homepage": "https://github.com/vgmoose/ShoWiFi",
+  "binary": "switch/ShoWiFi/ShoWiFi.nro",
+  "appCreated": "17/12/2025",
+  "channels": [
+    "4tu"
+  ]
+}

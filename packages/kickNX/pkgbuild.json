@@ -1,0 +1,15 @@
+{
+  "id": "kickNX",
+  "title": "kickNX",
+  "author": "j2k",
+  "description": "Kick streaming client for Nintendo Switch",
+  "details": "kickNX is an independent Kick client built specifically for the Nintendo Switch. It brings livestream viewing, category discovery, search, and integrated chat interaction to handheld, tabletop, and docked play.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/j2k-lab/kickNX",
+  "binary": "switch/kickNX/kickNX.nro",
+  "appCreated": "12/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Vanilla-Conquer",
+  "title": "Vanilla-Conquer",
+  "author": "capsterx-switch",
+  "description": "Vanilla Conquer for switch",
+  "details": "No extras. No bloat. No major changes. Just the games on your favourite platform.\n\nThis project aims to be a clean portable upstream for anyone wanting to mod the Remastered Collection or add features to the original standalone games.\n\nCurrent project goals are tracked as GitHub issues with the goal label.\n\nAll contributions towards project goals are welcome. Please use GitHub issues in advance to make sure your work will be accepted. If you are suggesting a new feature please bear in mind that we do not plan on adding gameplay changes. Work that do not fit the project will be recommended to be developed as a downstream project.\n\nDevelopers hang around The Assembly Armada Discord server if you feel like chatting.\n\n",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/capsterx-switch/Vanilla-Conquer/releases",
+  "binary": "switch/cnc/vanillatd.nro",
+  "appCreated": "14/01/2021",
+  "channels": [
+    "4tu"
+  ]
+}

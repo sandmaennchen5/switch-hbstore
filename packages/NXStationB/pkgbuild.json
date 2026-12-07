@@ -1,0 +1,14 @@
+{
+  "id": "NXStationB",
+  "title": "NXStationB",
+  "author": "jiraiya78",
+  "description": "Nintendo Switch port of Batocera Emulati",
+  "details": "## What it is\n\nA port of Batocera’s EmulationStation (GPL) to libnx. It is **not** a reskin of NXStation (Borealis). It is the Batocera UI, scraper, themes, and gamelists running on Switch.\n\n- **Open source roots:** Batocera ES is GPL. Switch port sources will be released in due time.\n- **Stock RetroArch** (`sdmc:/switch/retroarch_switch.nro` + `sdmc:/retroarch/cores/`). Rax is optional.\n- **ScreenScraper only** (set your website login in Scraper settings).\n- **Title Override required** (hold **R** on a game). Album / applet mode does not have enough RAM.\n\n## Install\n\n1. Copy `NXStationB.nro` to `sdmc:/switch/nxstationb/NXStationB.nro`.\n2. Hold **R** on any installed title and launch the NRO from hbmenu.\n3. ROMs go in `sdmc:/roms/{system}/` (same as NXStation / ES-DE).\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/805",
+  "category": "emu",
+  "license": "Lesser GPLv3",
+  "homepage": "https://github.com/jiraiya78/NXStationB",
+  "binary": "switch/NXStationB.nro",
+  "channels": [
+    "4tu"
+  ]
+}

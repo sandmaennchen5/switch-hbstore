@@ -1,0 +1,15 @@
+{
+  "id": "pinballnx",
+  "title": "pinballnx",
+  "author": "minkcv",
+  "description": "Pinball Game for Nintendo Switch",
+  "details": "A homebrew pinball game for the nintendo switch. \n\nTake the joycons off and turn the display to portrait.\n\nControls :\n----------\n\nFlippers: L and R\nPull Plunger: Either Stick Down\nPause: Minus\nNew Game: B\nQuit: Plus",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/minkcv/pinballnx/releases",
+  "binary": "switch/pinballnx/pinball.nro",
+  "appCreated": "04/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

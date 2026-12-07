@@ -1,0 +1,15 @@
+{
+  "id": "blobby",
+  "title": "Blobby-Volley-2-Switch",
+  "author": "SilentFlyBy",
+  "description": "A Blobby Volley 2 port for Nintendo Switch",
+  "details": "This is a port of the popular Volleyball game you all know from the good old LAN-party days. This is still in heavy WIP, so expect some features to be broken.\n\nWhat works:\nLocal play with 2 full controllers (\"full\" means no \"single-mode\" Joycons)\nBots and custom bot scripts\nRuleset scripts\n",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/SilentFlyBy/Blobby-Volley-2-Switch/releases",
+  "binary": "switch/blobby/blobby.nro",
+  "appCreated": "08/10/2019",
+  "channels": [
+    "4tu"
+  ]
+}

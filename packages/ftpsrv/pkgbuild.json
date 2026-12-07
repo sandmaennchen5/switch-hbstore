@@ -1,0 +1,15 @@
+{
+  "id": "ftpsrv",
+  "title": "ftpsrv",
+  "author": "iTotalJustice",
+  "description": "small and fast ftp server",
+  "details": "An ftp server for the switch, designed with performance in mind.\n\nNOTE: to enable login, you must either set \"anon = 1\" or set a valid username and password in \"/config/ftpsrv/config.ini\"",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/ITotalJustice/ftpsrv",
+  "binary": "switch/ftpsrv.nro",
+  "appCreated": "16/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

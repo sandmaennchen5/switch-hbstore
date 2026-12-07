@@ -1,0 +1,15 @@
+{
+  "id": "TranslateNX",
+  "title": "TranslateNX",
+  "author": "SertAy",
+  "description": "Real-time in-game translation overlay for Nintendo Switch",
+  "details": "Standalone real-time in-game translation overlay for Nintendo Switch (no PC/phone needed). Supports 102 languages with universal Unifont + RTL, in-game hotkeys, Smart Live Auto-Translate, 3 display modes, Wi-Fi QR key setup, and a built-in GitHub auto-updater.\n\nRequirements:\n• FW 23.x+ | Atmosphère 1.12.1+\n• Ultrahand 2.5.4+ | nx-ovlloader v2.0.3+\n• Overlay Memory: 10 MB (6 MB works in Classic List mode)",
+  "category": "tool",
+  "license": "Custom",
+  "homepage": "https://github.com/sertay1/TranslateNX",
+  "binary": "switch/TranslateNX.nro",
+  "appCreated": "25/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

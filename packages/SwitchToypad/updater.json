@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Space-Raler",
+    "repo": "Switch-Toypad-Emu",
+    "asset": "Toypad-Emu.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/SwitchToypad/Toypad-Emu.nro"
+    }
+  ]
+}

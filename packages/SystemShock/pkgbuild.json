@@ -1,0 +1,15 @@
+{
+  "id": "SystemShock",
+  "title": "Systemshock",
+  "author": "capsterx-switch",
+  "description": "Shockolate - Same great System Shock, new great taste",
+  "details": "Shockolate is a cross platform source port of System Shock, using SDL2. This runs well on OSX, Linux, and Windows right now, with some missing features that need reviving due to not being included in the source code that was released.\n\nThe end goal for this project is something like what Chocolate Doom is for Doom: an experience that closely mimics the original, but portable and with some quality of life improvements including an OpenGL renderer and mod support!\n\n",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/capsterx-switch/systemshock/releases",
+  "binary": "switch/systemshock/systemshock.nro",
+  "appCreated": "23/12/2020",
+  "channels": [
+    "4tu"
+  ]
+}

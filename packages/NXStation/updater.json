@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "jiraiya78",
+    "repo": "NXStation",
+    "asset": "NXStation.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/NXStation.nro"
+    }
+  ]
+}

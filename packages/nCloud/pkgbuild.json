@@ -1,0 +1,14 @@
+{
+  "id": "nCloud",
+  "title": "nCloud",
+  "author": "rjojjr",
+  "description": "Nextcloud client for Switch",
+  "details": "**nCloud** is a homebrew [Nextcloud](https://nextcloud.com/) client for the **Nintendo Switch**. It lets you browse, download, upload, and install files directly to your Switch from your own self-hosted Nextcloud server — a private, cloud-based alternative to sideloading over USB or copying files back and forth from your SD card.\n\nIf you run custom firmware (CFW) such as **Atmosphère** and want to manage your files and install `.nsp` / `.xci` packages straight from your own cloud storage, nCloud is built for you.\n\n> ⚠️ nCloud is a closed-source homebrew application. See the disclaimer below — **use at your own risk.**\n\n## Features\n\n- 📂 Browse remote Nextcloud files and folders from your Switch\n- ⬇️ Download files from Nextcloud to your SD card\n- ⬆️ Upload files from your SD card to Nextcloud\n- 📦 Install `.nsp` and `.xci` files directly from your Nextcloud instance\n- ☁️ Use your own self-hosted, private cloud storage — no third-party file host required\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/716",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/rjojjr/ncloud",
+  "binary": "switch/nCloud/ncloud.nro",
+  "channels": [
+    "4tu"
+  ]
+}

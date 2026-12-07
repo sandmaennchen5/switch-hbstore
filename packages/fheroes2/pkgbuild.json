@@ -1,0 +1,15 @@
+{
+  "id": "fheroes2",
+  "title": "fheroes2",
+  "author": "dimag0g",
+  "description": "Free Heroes of Might and Magic II engine",
+  "details": "Details\nInstallation\n\nYou will need a copy of the official game to run this port. Put the game files in /switch/fheroes2 (specifically ANIM, DATA, MAPS and MUSIC folders), ANIM and MUSIC folders are optional: you can play without any music or movies. If you don't have the ANIM folder, create it and copy whatever *.smk files you have from DATA to ANIM.\n\nControls\n\n- Touchscreen - emulates mouse, including dragging\n- L-stick - move mouse cursor\n- R-stick/D-pad - scroll\n- A - left mouse click\n- B - Right mouse click\n- X - Escape\n- Y - Enter\n- (+) - Cast spell\n- (-) - End turn\n- R - Cycle through towns\n- L - Cycle through heroes\n\nMore info at https://github.com/dimag0g/fheroes2/tree/switch",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/ihhub/fheroes2",
+  "binary": "switch/fheroes2/fheroes2.nro",
+  "appCreated": "08/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

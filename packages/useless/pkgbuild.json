@@ -1,0 +1,15 @@
+{
+  "id": "useless",
+  "title": "Useless Homebrew",
+  "author": "Rydian, Tcm0",
+  "description": "Display text and buttons",
+  "details": "This is a port of the \"Useless Homebrew\" written by Rydian for the DS. It tries to mimic a \"useless machine\" that has a switch. Press \"A\" to switch the machine on and see what happens.\n\nThis game has flashing lights/colors. Please take care when playing, especially if you have epilepsy or a related disorder.",
+  "category": "n/a",
+  "license": "n/a",
+  "homepage": "https://gbatemp.net/threads/useless-homebrew-for-nintendo-switch.497041/",
+  "binary": "switch/UselessHB.nro",
+  "appCreated": "16/08/2022",
+  "channels": [
+    "4tu"
+  ]
+}

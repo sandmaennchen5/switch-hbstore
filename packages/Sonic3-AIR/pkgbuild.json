@@ -1,0 +1,15 @@
+{
+  "id": "Sonic3-AIR",
+  "title": "sonic3air",
+  "author": "Ultracoolguy",
+  "description": "A Sonic 3 & Knuckles remaster",
+  "details": "THIS DOWNLOAD REQUIRES YOU TO ADD YOUR OWN ROM\n\nA fan-made widescreen remaster of Sonic 3 & Knuckles, made by Eukaryot and ported by Ultracoolplayer. It includes a remastered soundtrack, mod support, and many other QoL changes!\n\nThe release does not ship with a Sonic 3 & Knuckles ROM. You need to provide it yourself inside the sonic3air_switch folder.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Ultracoolguy/sonic3air/releases",
+  "binary": "switch/sonic3air/Sonic3AIR.nro",
+  "appCreated": "07/11/2022",
+  "channels": [
+    "4tu"
+  ]
+}

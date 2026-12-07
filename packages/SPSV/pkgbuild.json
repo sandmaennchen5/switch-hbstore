@@ -1,0 +1,15 @@
+{
+  "id": "SPSV",
+  "title": "SPSV",
+  "author": "meesterP",
+  "description": "Displays playtime of all installed apps",
+  "details": "This is a Switch Application that shows a selected users play statistics, currently just the playtime, for all installed applications.\nCompatible with HOS 16 (see GitHub for compatability with older versions).",
+  "category": "tool",
+  "license": "EUPL-1.2",
+  "homepage": "https://github.com/m4st3rP/Switch-Play-Statistics-Viewer",
+  "binary": "switch/Switch-Play-Statistics-Viewer.nro",
+  "appCreated": "18/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

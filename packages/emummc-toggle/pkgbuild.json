@@ -1,0 +1,15 @@
+{
+  "id": "emummc-toggle",
+  "title": "emummc-toggle",
+  "author": "LittlestCube",
+  "description": "emummc-toggle",
+  "details": "Finished this right before I saw the hekate 5.0.0 update. :(\n\nNot to mention the worst code ever written, completely threw DRY out the window.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/LittlestCube/emummc-toggle/releases",
+  "binary": "switch/emummc-toggle/emummc-toggle.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

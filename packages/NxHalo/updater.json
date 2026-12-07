@@ -1,0 +1,18 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/Jmesmykil/NxHalo-Releases/releases/download/v0.1.1-build14/Halo_CE_Runtime.nsp",
+    "version": "0.1.1-build14"
+  },
+  "install": [
+    {
+      "from": "*.nsp",
+      "to": "switch/install/Halo_CE_Runtime.nsp"
+    },
+    {
+      "from": "README.txt",
+      "local": "files/README.txt",
+      "to": "switch/NxHalo/README.txt"
+    }
+  ]
+}

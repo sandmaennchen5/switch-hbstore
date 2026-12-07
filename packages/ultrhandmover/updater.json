@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/miyqwx-dev/ultrahand-mover/releases/download/build/ultrahand-mover.nro",
+    "version": "1.0.0"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/ultrahand-mover.nro"
+    }
+  ]
+}

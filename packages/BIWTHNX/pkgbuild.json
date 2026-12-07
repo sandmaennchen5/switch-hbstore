@@ -1,0 +1,14 @@
+{
+  "id": "BIWTHNX",
+  "title": "BIWTH-NX",
+  "author": "CamiliaDoesStuff",
+  "description": "a game where you need to click homer",
+  "details": "A port of the LOVE2D game Blending In With The Homies by Clothing_Hanger to the Nintendo Switch\n\nHOW TO PLAY:\nUse the triggers to press their respective homie in order to try and click Homer!\nDon't press Frank Grimes he kills you.\nDon't press the homies, as they will reduce the time you have left on your timer!\nPressing Homer will reset the timer back to 10 and increase your score, but will make the timer go down faster everytime you press him.\nPress Peter if you see him, he gives you a peter bonus!\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/883",
+  "category": "game",
+  "license": "The Unlicense",
+  "homepage": "https://github.com/CamiliaDoesStuff/Blending-in-with-the-Homies-NX",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/BlendingIn.nro"
+}

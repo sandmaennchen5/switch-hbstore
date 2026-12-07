@@ -1,0 +1,15 @@
+{
+  "id": "N-Xplorer",
+  "title": "N-Xplorer",
+  "author": "CompSciOrBust",
+  "description": "Multi-functional file manager",
+  "details": "Multi-functional file manager for the Nintendo Switch\n\nHow to use\nMain UI\nUp / Down buttons to move up and down the list\n\nA to open a file / folder\n\nPlus / Y to open and close the sub menu\n\nText Editor\nUp / Down change lines\n\nA edit line\n\nLeft deletes a line\n\nRight adds a line\n\nB save and exit\n\nImage Viewer\nB exit\n\nCredits\nLibNX and DevkitPro for making the toolchain.\n\nSpitzfire for the original logo which I modified.\n\nEveryone in the Team AtlasNX dev chat for general help in this and other projects.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/CompSciOrBust/N-Xplorer/releases",
+  "binary": "switch/N-Xplorer.nro",
+  "appCreated": "25/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

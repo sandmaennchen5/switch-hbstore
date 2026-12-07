@@ -1,0 +1,15 @@
+{
+  "id": "taisei",
+  "title": "Taisei",
+  "author": "taisei-project",
+  "description": "A free and open-source Touhou Project fangame",
+  "details": "Taisei (泰西, lit. Occident) is a free and open-source fangame of the Tōhō series, written in C using SDL2 and OpenGL.\n\nBasically, it is a shoot ’em up game with lots of bullets (the genre is literally called bullet hell). It doesn’t aim to rebuild a particular installment of the Tōhō games, but is rather an original game set in the world of Tōhō. Enjoy dodging through 6 stages full of new bullet patterns on four difficulty levels!\n\nIf you have never played Tōhō before, you can have a look at our manual for an explanation of the controls and game mechanics. The game is mostly done and very playable, so feel free to give it a try!\n\nVisit our website at https://taisei-project.org/ for more information.\n\nThe license is linked here :\n\nhttps://github.com/taisei-project/taisei/blob/master/COPYING",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/taisei-project/taisei/releases",
+  "binary": "switch/taisei/taisei.nro",
+  "appCreated": "02/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

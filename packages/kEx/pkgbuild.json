@@ -1,0 +1,15 @@
+{
+  "id": "kEx",
+  "title": "kEx",
+  "author": "klockee",
+  "description": "A full-system filebrowser",
+  "details": "Use the A button to enter a partition/directory, B button to go back, and + to exit.\n\nPress X to copy a file, and Y to paste the file either to the SD card, or the same partition (does not currently work across system partitions). There is currently no indicator during a copy, only after, so give large files some time to copy.\n\nPress - to delete a file (press the A button to confirm deletion, any other button to cancel).\n\nNOTE: This can be dangerous, use at your own risk!",
+  "category": "tool",
+  "license": "GPL 3.0",
+  "homepage": "https://github.com/klockee/kEx/releases",
+  "binary": "switch/kEx/kEx.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

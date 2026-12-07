@@ -1,0 +1,15 @@
+{
+  "id": "gambatte",
+  "title": "Gambatte",
+  "author": "Retroarch",
+  "description": "A GBC Retroarch Core",
+  "details": "A very beta version of this core , games play from the SD card.\nCurrent Issues\nScreen settings\nButton Config\nAnalog input.",
+  "category": "emu",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/",
+  "binary": "switch/gambatte.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

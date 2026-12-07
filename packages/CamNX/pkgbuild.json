@@ -1,0 +1,15 @@
+{
+  "id": "CamNX",
+  "title": "CamNX",
+  "author": "SertAy",
+  "description": "Nintendo Switch IR Sensor Camera App",
+  "details": "CamNX is a powerful and easy-to-use homebrew camera application that allows you to take photos and record videos using the IR (Infrared) sensor located on the Right Joy-Con of your Nintendo Switch.\n\nRecord your surroundings from a different perspective with CamNX, adding a completely new feature to your console!\n\n🌟 Features\n📸 Wide Capture Options: Record both photos and videos for fun or practical purposes.\n🎨 Filter Support: Add style to your photos with 6 different filters — Black & White, Night Vision, Thermal, Matrix, Barbie, Sepia.\n🖥️ Display Settings: Adjustable resolution settings according to your needs.\n🗂️ Media Management: Instantly review your captured photos and videos with the built-in gallery.\n🕹️ Wireless Freedom: Completely wireless usage by detaching the Joy-Con from the console.\n🌐 Easy Sharing: Easily access your files through a web browser from your phone or computer on the same Wi-Fi network.\n🌍 Language Support: Full support for 10 different languages for worldwide usability.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/sertay1/CamNX",
+  "binary": "switch/CamNX/CamNX.nro",
+  "appCreated": "11/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

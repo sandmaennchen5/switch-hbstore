@@ -1,0 +1,15 @@
+{
+  "id": "DokkaebiHack",
+  "title": "Dokkaebi Hack",
+  "author": "NicholeMattera",
+  "description": "A POC animation",
+  "details": "Animated Demo using SDL on the Switch.\n\nInitial Release. There is no vibration and you can press 'A' to quit.",
+  "category": "_misc",
+  "license": "GPLv2",
+  "homepage": "https://git.nicholemattera.com/NicholeMattera/Dokkaebi-Hack",
+  "binary": "switch/DokkaebiHack/DokkaebiHack.nro",
+  "appCreated": "13/07/2020",
+  "channels": [
+    "4tu"
+  ]
+}

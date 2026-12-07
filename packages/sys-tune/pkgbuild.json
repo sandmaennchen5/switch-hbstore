@@ -1,0 +1,15 @@
+{
+  "id": "sys-tune",
+  "title": "sys-tune",
+  "author": "HookedBehemoth",
+  "description": "Background audio player",
+  "details": "Background audio player for the Nintendo switch + Tesla overlay\n\nInstallation\n\nDownload the release zip from here\nPut mp3 files to your sd card.\n\nYou can manage playback via the Tesla overlay in the release.\n\nSleep mode\n\nSadly putting the console to sleep while music is playing causes issues. So please pause before you put your console to sleep.",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/HookedBehemoth/sys-tune/releases",
+  "binary": "none",
+  "appCreated": "16/11/2025",
+  "channels": [
+    "4tu"
+  ]
+}

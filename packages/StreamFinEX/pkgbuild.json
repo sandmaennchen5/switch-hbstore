@@ -1,0 +1,15 @@
+{
+  "id": "StreamFinEX",
+  "title": "StreamFinEX",
+  "author": "Kirbosh",
+  "description": "Stremio client for homebrewed Switches.",
+  "details": "A streaming-only Stremio client for homebrewed Nintendo Switch. This is a fork of StreamFin (itself built on Switchfin, with the Jellyfin data layer replaced by the Stremio addon protocol), reworked to look and feel like actual Stremio: a dark ocean-blue/purple theme, glowing focus, a fully customizable home screen, a Library, anime support, and smooth controller navigation.\n\nBrowse Cinemeta catalogs, search, open a title page with cast & plot, pick a stream, and play — all natively on the Switch with MPV. No content is included: you bring your own Stremio stream addon URL, which the app asks for on first launch.\n\nThis doesn't work with torrents, only HTTPS — most\n\nCredits\nStreamFin by scamNscoot — the Stremio-on-Switch base this repository forks\nSwitchfin by dragonflylee — the original app (player, UI framework integration, build system)\nborealis — Switch-style UI library\nAnime Kitsu — anime catalog & metadata addon\nStremio — the addon protocol, the public Cinemeta catalog, and the logo used for the app icon",
+  "category": "tool",
+  "license": "Apache v2",
+  "homepage": "https://github.com/kirbosh/StreamFinEX",
+  "binary": "switch/StreamFinEX/StreamFin.nro",
+  "appCreated": "09/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

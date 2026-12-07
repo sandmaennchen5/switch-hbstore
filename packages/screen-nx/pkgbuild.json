@@ -1,0 +1,15 @@
+{
+  "id": "screen-nx",
+  "title": "screen-nx",
+  "author": "HookedBehemoth",
+  "description": "upload screenshots directly from your switch",
+  "details": "upload screenshots directly from your switch",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/HookedBehemoth/ShareNX/releases",
+  "binary": "switch/screen-nx/ShareNX.nro",
+  "appCreated": "26/11/2020",
+  "channels": [
+    "4tu"
+  ]
+}

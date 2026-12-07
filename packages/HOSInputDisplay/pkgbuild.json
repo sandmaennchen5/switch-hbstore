@@ -1,0 +1,15 @@
+{
+  "id": "HOSInputDisplay",
+  "title": "HOS-InputDisplay",
+  "author": "fruityloops1",
+  "description": "Input display sysmodule",
+  "details": "Sysmodule that acts as a server for HOS-InputDisplay\n\nFeatures:\nDisplays button inputs\n3D Model to display gyro data (joycons/pro controller)\nAutomatically detects controller color\nUser configurable colors\n\nFind Windows/Linux client program at https://github.com/fruityloops1/HOS-InputDisplay/releases",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/fruityloops1/HOS-InputDisplay",
+  "binary": "none",
+  "appCreated": "03/10/2023",
+  "channels": [
+    "4tu"
+  ]
+}

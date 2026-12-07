@@ -1,0 +1,15 @@
+{
+  "id": "Serious-Engine-TFE",
+  "title": "Serious-Engine The First Encounter",
+  "author": "fgsfdsfgs",
+  "description": "Switch port of icculus' fork of Serious Engine",
+  "details": "Serious Sam Engine including The first encounter DEMO.\n\nWARNING: This port is very janky. Play at your own risk.\n\nKnown issues\nThe game takes a long time to load.\nPerformance is quite bad, especially on some levels, which seems to mostly be caused by dynamic lights.\nThe stock demos desync. I'm not sure if this is because this is technically version 1.10 and those are from 1.07, or because of something I did.\nBecause this is version 1.10 and most PC servers run 1.07, you can't connect to them. Not sure if I can just change the version number to 1.07, since that might cause desync if there are any significant differences.\nLow framerate/broken timing in menus.\nYou can't control the NETRICSA menus (except for quitting them with the PLUS button).\nNotes\nThis probably requires full RAM access, so don't run it from the Album.\nIf the game hangs at the first NETRICSA screen, that means it's still loading, wait a few seconds.\nI have enabled the \"Precache shadowmaps\" option by default, which results in less lag in game, but significantly increases load times. If you don't want that, you can disable it in \"Advanced options\" -> \"Rendering options\".\nYou can turn dynamic lights off for a performance increase by setting shd_iAllowDynamic in Scripts/PersistentSymbols.ini to 0, but beware: dynamic lights are an integral part of some levels.\nYou can bring up the console by pressing MINUS. Press A to enter commands.\nPlay around with the Scripts/PersistentSymbols.ini file and Advanced rendering settings. I still haven't figured out the optimal configuration.\nIf the game crashes, take a look at the log file in the game folder (ssam_tfe/ssam_tfe.log or ssam_tse/ssam_tse.log).",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/fgsfdsfgs/Serious-Engine/releases",
+  "binary": "switch/ssam_tfe/ssam_tfe.nro",
+  "appCreated": "04/01/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "abuse",
+  "title": "abuse",
+  "author": "capsterx-switch",
+  "description": "abuse-sdl port for the switch",
+  "details": "Welcome to Abuse, the port of the classic game Abuse to the Simple\nDirectMedia Layer. Abuse was originally developed by Crack dot Com and\nreleased in 1995 for MS-DOS. A Linux version was also made available at\na later date. It had a few limitations the most restrictive of which was\nthat it only ran on an 8-bit display, and only in a window.\n\nAbuse will run at any colour depth and supports fullscreen mode, as\nwell as many other new features. It should also be more portable and\nhopefully run on a variety of *nix variants, and possibly other systems\nsupported by the SDL library.\n",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/capsterx-switch/abuse/releases",
+  "binary": "switch/abuse/abuse.nro",
+  "appCreated": "17/11/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "FactorNX",
+  "title": "Factor NX",
+  "author": "Zamacian",
+  "description": "A Nintendo Switch homebrew to calculate",
+  "details": "Factorial-NX\n\nA Nintendo Switch homebrew to calculate the factorial of a number.\n\nBecause 2^63 is the highest number the switch supports, you can't go over 25 factorial.\nNote that I made this Homebrew only to learn how to use the basics of libnx and isn't really useful.\nCommands :\nTo make things easier, let's just say that the number you want to factor is called Jeffrey\na to add 1 to Jeffrey\nb to subtract 1 from Jeffrey\nx or y to set Jeffrey to 0\nany trigger (r/l/zr/zl) to clear the console\nMinus (-) to factor Jeffrey\nPlus (+) to exit the Homebrew\nEverything else will show you the 'help' menu\nWhat to know :\nThe letter shown before the value of the number is what executed the action :\n(A) means you added 1 by pressing A\n(B) means you substracted 1 by pressing B\n(X) or (Y) means you set the number to 0 by pressing X or Y",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Zamacian/Factorial-NX",
+  "binary": "switch/Factorial_NX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

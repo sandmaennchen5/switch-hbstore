@@ -1,0 +1,15 @@
+{
+  "id": "wae",
+  "title": "Do u no de wae",
+  "author": "3096",
+  "description": "Sample program to display images",
+  "details": "A rushed meme, no audio working yet.\nPress A to know de wae.\nPress + to quit.",
+  "category": "concept",
+  "license": "GPLv3",
+  "homepage": "https://github.com/3096/wae/releases/",
+  "binary": "switch/wae.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

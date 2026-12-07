@@ -1,0 +1,15 @@
+{
+  "id": "NXRemoteLauncher",
+  "title": "NX Remote Launcher",
+  "author": "Kiran Kunigiri",
+  "description": "Remote Switch game launcher",
+  "details": "A Nintendo Switch homebrew app to browse, filter, and launch Switch games from your phone. Open the app on your Switch, and scan the QR code to view your games.\n\n- View your game library.\n- Filter by genre and player count.\n- View game details, trailer, and tap to launch.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/kirankunigiri/nx-remote-launcher",
+  "binary": "switch/NXRemoteLauncher/NXRemoteLauncher.nro",
+  "appCreated": "31/03/2025",
+  "channels": [
+    "4tu"
+  ]
+}

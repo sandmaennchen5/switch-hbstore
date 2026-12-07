@@ -1,0 +1,15 @@
+{
+  "id": "SwitchDeck",
+  "title": "SwitchDeck",
+  "author": "SertAy",
+  "description": "Turn your Switch into a Stream Deck",
+  "details": "Turn your Nintendo Switch into a touchscreen control panel for Macro Deck. Open the deck you built on your PC, trigger macros, adjust volume, and control Spotify playback from your Switch. Keep an eye on clocks, timers, weather, and CPU, GPU, and RAM usage with widgets.\n\nRequires Macro Deck running on a PC on the same local network.\n\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text.",
+  "category": "tool",
+  "license": "All Rights Reserved",
+  "homepage": "https://github.com/sertay1/switchdeck",
+  "binary": "switch/SwitchDeck/SwitchDeck.nro",
+  "appCreated": "21/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

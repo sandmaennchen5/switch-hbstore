@@ -1,0 +1,15 @@
+{
+  "id": "nx-ovlloader",
+  "title": "nx-ovlloader",
+  "author": "WerWolv",
+  "description": "Host process for loading Switch overlay OVLs",
+  "details": "Host process for loading Switch overlay OVLs (NROs)\n\nThis is the loader service of the Tesla ecosystem. It's derrived from the default nx-hbloader. When being run, this service automatically tries to chainload /switch/.overlays/ovlmenu.ovl, the Tesla Menu. From there on it will load and switch between different overlays on request.",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/WerWolv/nx-ovlloader/releases",
+  "binary": "none",
+  "appCreated": "30/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

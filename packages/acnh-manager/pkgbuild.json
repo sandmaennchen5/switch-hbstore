@@ -1,0 +1,15 @@
+{
+  "id": "acnh-manager",
+  "title": "ACNH-Manager",
+  "author": "acnh-game",
+  "description": "Switch game installer and manager for the Game Agent.",
+  "details": "ACNH-Manager 用于安装、更新和管理动森 Game Agent，也可从 SD 卡、网址或手机/电脑浏览器安装游戏包。动森 Game Agent 运行在《集合啦！动物森友会》3.0.3 中，提供聊天码入包、我的设计和岛屿工具等增强功能。本应用不托管游戏内容。\n\nACNH-Manager installs, updates, and manages the Game Agent, and can also install game packages from an SD card, a URL, or a phone or computer browser. The Game Agent runs inside Animal Crossing: New Horizons 3.0.3 and adds chat-code item delivery, My Design, and island tools. This app does not host game content.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/acnh-game/acnh-manager",
+  "binary": "switch/ACNH-Manager/acnh-manager.nro",
+  "appCreated": "06/12/2026",
+  "channels": [
+    "4tu"
+  ]
+}

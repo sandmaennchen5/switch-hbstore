@@ -201,6 +201,7 @@ Bei HTTP übernimmt der Generator die Version aus dem URL-Pfad (bei `.../stable/
 | `{ "from": "*.nro", "to": "switch/MyApp.nro" }` | Kopiert eine NRO direkt an diesen Zielpfad. |
 | `{ "from": "assets/*", "to": "switch/MyApp/" }` | Kopiert passende Dateien in einen Zielordner; der Dateiname bleibt erhalten. |
 | `{ "from": "/", "to": "/" }` | Übernimmt die komplette SD-Kartenstruktur aus dem Archiv. |
+| `{ "from": "release/", "to": "/" }` | Übernimmt den Inhalt des Archivordners `release` mit seinen Unterordnern an die SD-Wurzel. |
 
 `exclude` ist eine optionale Liste von Pfadmustern innerhalb einer Regel. Damit lassen sich beispielsweise `retroarch/cores/*` aus einer ansonsten vollständig übernommenen SD-Struktur ausschließen. Spätere Regeln können einzelne ausgeschlossene Dateien gezielt wieder hinzufügen.
 

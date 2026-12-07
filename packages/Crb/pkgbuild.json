@@ -1,0 +1,14 @@
+{
+  "id": "Crb",
+  "title": "Crb",
+  "author": "Enrique Somolinos",
+  "description": "Classic crb port. Pang clone",
+  "details": "C.R.B. (Cuerpo Rompe Bolas) is a fan-made Nintendo Switch port of a 1993 Spanish MS-DOS shareware game by Kronos. A classic Breakout/Arkanoid-style clone, it has you steering a paddle to bounce a ball, smash rows of blocks, and grab power-ups along the way. This homebrew port was built through full reverse engineering of the original DOS binary and graphics assets, bringing a piece of forgotten Spanish shareware history back to life on modern hardware\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/846",
+  "category": "game",
+  "license": "Apache v2",
+  "homepage": "https://github.com/enriquesomolinos/crb/pulse",
+  "binary": "switch/Crb/crb.nro",
+  "channels": [
+    "4tu"
+  ]
+}

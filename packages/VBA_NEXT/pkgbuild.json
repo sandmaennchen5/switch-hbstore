@@ -1,0 +1,15 @@
+{
+  "id": "VBA_NEXT",
+  "title": "vba-next-switch",
+  "author": "RSDuck",
+  "description": "VBA Next Emulator",
+  "details": "A VBA-M port for Nintendo Switch. It's based of the libretro port(the actual emulator) and 3DSGBA(the GUI, although heavily refactored).\n\nAfter porting 3DSGBA(which often crashed probably because of a huge amount of memory leaks), I tried porting mGBA which ran not so well. That's why I decided to experiment with a lighter less accurate emulator, which lead to this port.\n\nNeeds libnx and devkitPro to build. Just run make.\n\nFeatures\nQuite high compability(haven't tried many games)\nSave games and save states\nFrameskip\n\nCurrent Version Updates\n\nComplete UI overhaul. Now it looks almost native!\nSetting to offset the real time clock",
+  "category": "emu",
+  "license": ".",
+  "homepage": "https://github.com/RSDuck/vba-next-switch",
+  "binary": "switch/VBA_NEXT/vba-next.nro",
+  "appCreated": "20/07/2018",
+  "channels": [
+    "4tu"
+  ]
+}

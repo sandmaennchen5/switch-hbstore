@@ -1,0 +1,15 @@
+{
+  "id": "cannonball",
+  "title": "CannonBall",
+  "author": "lantus",
+  "description": "Outrun Engine ported to Switch",
+  "details": "Ported to the Switch by MVG. Original release by djyt.\n\nOriginal Release - https://github.com/djyt/cannonball\n\nNOTE: Arcade roms for Outrun Version B are required to run this engine. The roms are NOT included in the download\nPlace OutRun Revision B ROMs in roms folder",
+  "category": "game",
+  "license": "Copyleft",
+  "homepage": "https://github.com/lantus/cannonball-nx/releases",
+  "binary": "switch/cannonball-nx/cannonball.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

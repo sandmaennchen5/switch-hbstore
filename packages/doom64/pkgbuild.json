@@ -1,0 +1,15 @@
+{
+  "id": "doom64",
+  "title": "Doom64EX",
+  "author": "fgsfdsfgs",
+  "description": "A recreation of DOOM 64",
+  "details": "NOTE THIS REQUIRES SOME ADDITIONAL FILES TO PLAY!!\n\nDoom 64 EX is a reverse-engineering project aimed to recreate Doom64 as close as possible with additional modding features.\n\nFeatures:\nhardware accelerated rendering;\nsound and music;\nanalog controls;\nall other features of Doom 64 EX probably work (except network games).\n\nTo install and run the game, follow these steps:\nObtain a Doom 64 ROM in either n64, z64 or v64 format. I think region and version do not matter, as long as the ROM is unmodified.\nExtract the wadgen folder from doom64ex_nx_v010.zip to somewhere on your PC.\nRun wadgen/WadGen.exe and point it to your Doom 64 ROM. This should generate two files inside the wadgen folder: DOOM64.WAD and DOOMSND.SF2.\nExtract the switch folder from doom64ex_nx_v010.zip to the root of your SD card.\nCopy DOOM64.WAD and DOOMSND.SF2 you got in step 3 to /switch/doom64ex/ on your SD card.\nIf you already have Doom 64 EX installed on your PC or something, you can just do steps 4 and 5 right away, using the files from your existing installation.\n\n\nSome notes:\nthe framerate is capped at 60 FPS by default, if you want framerates closer to what you would get on an actual N64, set Options -> Setup -> Framerate to Capped;\nsometimes the music skips a little bit and/or channels go out of sync for a moment, this is most noticeable in the intro;\nas usual, if you have exFAT, better quit the game using the 'Quit Game' option in the menu instead of just killing hbmenu;\nI have only tested this on a US v1.1 Z64 ROM, not sure if every ROM out there works, but most should.\n\nCredits:\nSamuel Villarreal (svkaiser) and others for Doom 64 EX;\nfincs, Armada651, Subv and probably others for their work on the OpenGL/mesa/libdrm stuff;\nMidway Games and Nintendo for Doom 64;\nid Software for Doom.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/fgsfdsfgs/Doom64EX/releases",
+  "binary": "switch/doom64ex/doom64ex.nro",
+  "appCreated": "24/10/2019",
+  "channels": [
+    "4tu"
+  ]
+}

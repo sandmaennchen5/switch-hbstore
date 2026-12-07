@@ -1,0 +1,15 @@
+{
+  "id": "prodinfoenabler",
+  "title": "prodinfoenabler",
+  "author": "darkxex",
+  "description": "enable and disable prodinfo writing.",
+  "details": "ProdInfo Enabler\n\n\nenable and disable prodinfo writing.\n\nThis application is based on the Benfah code.\nThere is nothing to explain, just choose your firmware and press A.\nWhen finished restart your console.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/darkxex/prodinfoenabler/releases",
+  "binary": "switch/prodinfoenabler/ProdInfoEnabler.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

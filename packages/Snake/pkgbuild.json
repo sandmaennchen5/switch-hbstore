@@ -1,0 +1,15 @@
+{
+  "id": "Snake",
+  "title": "Snake",
+  "author": "Shrike",
+  "description": "The classic Snake game",
+  "details": " made this little port of Snake for the Switch with LovePotion (thx TurtleP & Co for all the help <3 Bless your discord server)\n\nNEW UPDATE: SNAKE Version 4 (New Style, Now working with 5.x.x )\n\nHey I'm back (again) and I have a brand new version of Snake for LovePotion with me (thx TurtleP & Mik & Co for all the help <3 Bless your discord server).This time Mik (Renbo Design) from the 'Tiny Turtle Industries' Discord supported me with his great artworks. <3 !!!In addition to that, this is the first time the game is compiled to only 1 NRO file, instead of a whole folder with Lua files.If you want to look at the code anyways (maybe for learning some LovePotion/Lua) just contact me.Also this version works with 5.x.x and every other firmware.Don't forget: The 2 player-mode is started by pressing '+'' on the right joycon.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://gbatemp.net/download/snake-lovepotion-source-code-version.35086/",
+  "binary": "switch/Snake/Snake.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

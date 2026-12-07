@@ -1,0 +1,15 @@
+{
+  "id": "NaziZombiesPortable",
+  "title": "Nazi Zombies: Portable",
+  "author": "NZ:P Team",
+  "description": "Call of Duty: Zombies de-make, in Quake.",
+  "details": "A Work-in-Progress Quake \"demake\" of the Zombies mode from Call of Duty.\n\nThe game itself is mostly feature-equivalent with Call of Duty: World at War on a generic level. Gameplay components are implemented, with some parity differences, but most World at War maps and their gimmicks are not yet represented. Various small features from Call of Duty: Black Ops are present, but not on as wide of a scale as compared to World at War. Bundled with a lot of Custom Maps created by community members.\n\nThe Nintendo Switch version is powered by Quakespasm-NX, a port of Quakespasm done by fgsfdsfgs.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/nzp-team/nzportable/",
+  "binary": "switch/nzportable/nzportable.nro",
+  "appCreated": "05/02/2024",
+  "channels": [
+    "4tu"
+  ]
+}

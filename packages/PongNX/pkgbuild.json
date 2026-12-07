@@ -1,0 +1,15 @@
+{
+  "id": "PongNX",
+  "title": "Pong-NX",
+  "author": "Zamacian",
+  "description": "A Nintendo Switch version of Pong.",
+  "details": "Use UP and DOWN on the D-Pad to move the left paddle . Use X and B to move the right paddle .\n\nYou can exit using MINUS or PLUS at any moment .\n\nAny other button will start the game if it isn't already .",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Zamacian/Pong-NX",
+  "binary": "switch/Pong-NX.nro",
+  "appCreated": "01/06/2023",
+  "channels": [
+    "4tu"
+  ]
+}

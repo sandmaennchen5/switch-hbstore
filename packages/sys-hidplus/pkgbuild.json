@@ -1,0 +1,15 @@
+{
+  "id": "sys-hidplus",
+  "title": "sys-hidplus",
+  "author": "PaskaPinishkes",
+  "description": "allow inputs over the network",
+  "details": "A Nintendo Switch sysmodule to use up to 3 inputs over the network and useful to use with services such as Parsec for remote play\n\nDisclaimer\nBugs occur and I'm in no way responsible of any damage caused by this sysmodule or its misuse. If you get any issue, please report it on the Issues tab or report it on the gbatemp thread.\n\nMake sure to use Atmosphere because this sysmodule isn't tested with other CFWs.\n\nAfter that, make sure you have Python3 installed and open cmd on the location of the extracted pc folder from the build zip file and execute py -3 -m pip install inputs (you'll have to do this step only once). Once inputs is installed, you can then connect to your switch by using python3 input_pc.py {SWITCH IP}, replacing {SWITCH IP} with the IP address of your Switch (You can check it by going to Settings > Internet on your system).\n\nYou can modify the behaviour of the controller emulation on the python file by changing the conType values. If you set it to 0, you'll be able to disconnect the controller (useful if the Switch disconnects the controller for some reason). If you set it to 1, you'll be able to emulate a Pro Controller. If you set it to 2 or 3, you'll be able to use the experimental sideways joycon emulation, it has some issues but in some games such as Clubhouse Games, it'll be playable.\n\nStuff to do\nAnarchy mode (3 players using 1 single emulated controller)\nMake the compatibility for sideways joycons emulation better\nAdd 4th controller emulation\nAdd 5-8th controller emulation\nAdd gyro compatibility\nAdd USB compatibility\nAdd rumble support\nKnown issues\nInput lag is increased on demanding games such as Super Mario Odyssey\nUnsupported games\nAll games that require a gyroscope or the SL/SR buttons (For example, 1-2-Switch, Pokémon Let's Go or Super Mario Party)",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/PaskaPinishkes/sys-hidplus",
+  "binary": "none",
+  "appCreated": "04/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

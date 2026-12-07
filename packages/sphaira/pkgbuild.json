@@ -1,0 +1,15 @@
+{
+  "id": "sphaira",
+  "title": "sphaira",
+  "author": "iTotalJustice",
+  "description": "A hbmenu alternative",
+  "details": "A homebrew menu for the switch.\n\nFeatures: \nLaunch homebrew\nFile browser\nAppstore\nCreate / installer forwarders for homebrew\nTheme browser, powered by Themezer\nAnd many more! \n A homebrew menu for the switch.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/ITotalJustice/sphaira",
+  "binary": "switch/sphaira/sphaira.nro",
+  "appCreated": "03/12/2026",
+  "channels": [
+    "4tu"
+  ]
+}

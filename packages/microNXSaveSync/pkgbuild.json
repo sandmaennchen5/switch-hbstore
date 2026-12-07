@@ -1,0 +1,15 @@
+{
+  "id": "microNXSaveSync",
+  "title": "micro NX Save Sync",
+  "author": "prodeveloper0",
+  "description": "Sync save data between multiple devices",
+  "details": "uNX Save Sync (aka. uNSS) is a Nintendo Switch application that allows synchronization of save data between multiple devices through a central remote server.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/prodeveloper0/uNSS",
+  "binary": "switch/uNSS/uNSS.nro",
+  "appCreated": "15/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

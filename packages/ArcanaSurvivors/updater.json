@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "MrPowerUp82",
+    "repo": "wizard-coop-ports",
+    "asset": "arcana-survivors-v*-switch.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/ArcanaSurvivors/arcana-survivors-v0.10.1-switch.nro"
+    }
+  ]
+}

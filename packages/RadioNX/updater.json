@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Muveeer",
+    "repo": "RadioNX",
+    "asset": "RadioNX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/RadioNX/RadioNX.nro"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Slinks-Adventure",
+  "title": "Slink's Adventure",
+  "author": "kiiwiibiirb",
+  "description": "A neat little platformer",
+  "details": "Slink is just your average little dude (dude-et... thing???) but the evil Blink has taken away everyone's hats! Except for you. Now it's up to you to defeat Blink and they're army of henchmen... But without hurting them directly...?\n\nControls\n\nLeft stick/d-pad - Movement A - jump\n\nOrginal Repo has been moved closed : https://github.com/kiiwiibiirb/Slinks-Adventure/releases",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/leecloudvictor/Slinks-Adventure",
+  "binary": "switch/Slinks-Adventure/slinks-adventure-v0.0.2pa-Switch.nro",
+  "appCreated": "20/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

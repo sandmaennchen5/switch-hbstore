@@ -1,0 +1,26 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "minbbb",
+    "repo": "minFS",
+    "asset": "minFS_v*.zip"
+  },
+  "install": [
+    {
+      "from": "minFS.nro",
+      "to": "switch/minFS/minFS.nro"
+    },
+    {
+      "from": "minFS.nsp",
+      "to": "atmosphere/contents/420000000007E5AC/exefs.nsp"
+    },
+    {
+      "from": "toolbox.json",
+      "to": "atmosphere/contents/420000000007E5AC/toolbox.json"
+    },
+    {
+      "from": "ultrahand/minFS/",
+      "to": "switch/.packages/minFS/"
+    }
+  ]
+}

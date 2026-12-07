@@ -1,0 +1,15 @@
+{
+  "id": "Pacpac",
+  "title": "Pacpac",
+  "author": "glitchapp",
+  "description": "PacPac (fork from https://github.com/tyl)",
+  "details": "This a fork of 'pacpac', a pacman clone written by \"tylerneylon\".\n\nThings I replaced and modified in this fork:\n\nIncreased overal resolution.\nAdded textures to the wall\nReplaced all primitives that draw the characters with tiles and textures",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://codeberg.org/glitchapp/pacpac",
+  "binary": "switch/pacpac_switch.nro",
+  "appCreated": "11/10/2024",
+  "channels": [
+    "4tu"
+  ]
+}

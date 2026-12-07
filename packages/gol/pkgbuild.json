@@ -1,0 +1,15 @@
+{
+  "id": "gol",
+  "title": "Game of Life",
+  "author": "Srynetix",
+  "description": "Game of Life for Nintendo Switch",
+  "details": "How to play\n\nL: Pause game\nR: Resume game\nA: Randomize cells\nX: Clear screen\nY: Speed up x5\n+: Quit game\n\nPress touch screen to revive cells.",
+  "category": "game",
+  "license": "none",
+  "homepage": "https://github.com/Srynetix/libnx-gol/releases",
+  "binary": "switch/gol/gol.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

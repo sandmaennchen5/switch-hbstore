@@ -1,0 +1,15 @@
+{
+  "id": "Cpp-Snake-NX",
+  "title": "Cpp-Snake-NX",
+  "author": "CompSciOrBust",
+  "description": "simple snake game ",
+  "details": "A simple snake game written in c++ by NULLx76 and ported to the Nintendo Switch by CompSciOrBust.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/CompSciOrBust/Cpp-Snake-NX/releases",
+  "binary": "switch/Cpp-Snake-NX/Cpp-Snake-NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

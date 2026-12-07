@@ -1,0 +1,15 @@
+{
+  "id": "FizzBuzz_NX",
+  "title": "FizzBuzz_NX",
+  "author": "Foxofgrey",
+  "description": "Simple C++ Demo",
+  "details": "A program to show off the potential of using c++ within DevKitA64, and to show off a terminal program within the Switch as well.",
+  "category": "concept",
+  "license": "n/a",
+  "homepage": "https://gbatemp.net/threads/opentyrian-port-for-switch.504650/",
+  "binary": "switch/FizzBuzz_NX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

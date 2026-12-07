@@ -1,0 +1,15 @@
+{
+  "id": "switch-cheats-updater",
+  "title": "switch-cheats-updater",
+  "author": "HamletDuFromage",
+  "description": "Update your cheat files for your games",
+  "details": "A Nintendo Switch homebrew app to automatically update your cheat files for your installed games, gamecarts and XCIs. Supports Atmosphere, ReiNX and SXOS.\n\nFetches the latest cheats from the gbatemp general thread through my mirror (updates once a day)\nBlacklist titles\n\nBy default, this homebrew will overwrite the existing cheats. If you have your own cheat files that you'd like to keep as is, you may add the title IDs of the corresponding games, one ID per line, to /config/cheats-updater/exclude.txt. Use http://tinfoil.io/title to find the title ID of a game.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/HamletDuFromage/switch-cheats-updater/releases",
+  "binary": "switch/switch-cheats-updater/switch-cheats-updater.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

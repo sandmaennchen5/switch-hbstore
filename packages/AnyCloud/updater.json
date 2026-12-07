@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "xbw12138",
+    "repo": "AnyCloud",
+    "asset": "cloud.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/AnyCloud/cloud.nro"
+    }
+  ]
+}

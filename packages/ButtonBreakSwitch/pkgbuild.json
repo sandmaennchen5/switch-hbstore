@@ -1,0 +1,15 @@
+{
+  "id": "ButtonBreakSwitch",
+  "title": "ButtonBreakSwitch",
+  "author": "StrongEnough",
+  "description": "Button Break for the Switch",
+  "details": "This is a port of Nightkingale's Button Break homebrew app for the Wii U.\n\nThis port is very similar to the homebrew app on the Wii U, just on the Switch.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/StrongEnough295/ButtonBreakSwitch",
+  "binary": "switch/ButtonBreakSwitch/ButtonBreakSwitch.nro",
+  "appCreated": "28/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

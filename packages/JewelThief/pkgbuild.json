@@ -1,0 +1,15 @@
+{
+  "id": "JewelThief",
+  "title": "Jewel Thief",
+  "author": "TheLogicMaster",
+  "description": "Remake of the '90s classic, Jewel Thief",
+  "details": "This game is a remake of the legendary Jewel Thief game made by Paul Ligeski from ServantWare in 1991. Ported to Switch using SwitchGDX.\n\nThe National Museum is in a tissy. The country's jewel collection has been stolen and scattered all over creation. Your mission is to travel to far away places and steal back the jewels from their unrightful owners. As you leave your mother wishes you well and reminds you to be careful...\n\nPort by TheLogicMaster\nRemake by Christian DeTamble\nOriginal Game: Paul Ligeski",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/jewelthief",
+  "binary": "switch/jewelthief.nro",
+  "appCreated": "18/06/2022",
+  "channels": [
+    "4tu"
+  ]
+}

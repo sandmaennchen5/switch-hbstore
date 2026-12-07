@@ -1,0 +1,15 @@
+{
+  "id": "vgedit",
+  "title": "vgedit",
+  "author": "vgmoose",
+  "description": "Text editor for the Nintendo Switch",
+  "details": "vgedit is a Video Game text Editor for the Switch. It has basic file browsing functionality (SD card only) and allows text files to be edited directly using either the touch screen or a controller.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/vgmoose/vgedit",
+  "binary": "switch/vgedit/vgedit.nro",
+  "appCreated": "07/03/2025",
+  "channels": [
+    "4tu"
+  ]
+}

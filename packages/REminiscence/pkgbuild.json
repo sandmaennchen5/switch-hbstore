@@ -1,0 +1,15 @@
+{
+  "id": "REminiscence",
+  "title": "REminiscence",
+  "author": "Cpasjuste",
+  "description": "REminiscence (flashback) engine",
+  "details": "Here is the first release of the REminiscence (flashback) engine, initially developped by Gregory Montoir, for the Nintendo Switch.\n\nControls\nA = ENTER\nB = SPACE\nX = SHIFT\nY = BACK\nPLUS = ESCAPE (menu)",
+  "category": "game",
+  "license": "none listed",
+  "homepage": "https://github.com/Cpasjuste/REminiscence/releases",
+  "binary": "switch/REminiscence/REminiscence.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

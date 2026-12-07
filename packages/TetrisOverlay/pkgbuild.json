@@ -1,0 +1,15 @@
+{
+  "id": "TetrisOverlay",
+  "title": "Tetris Overlay",
+  "author": "ppkantorski",
+  "description": "A Tetris overlay for the Nintendo Switch",
+  "details": "An Ultrahand-enhanced Tesla overlay that brings classic Tetris gameplay to the overlay menu. This overlay allows for in-menu gameplay with dynamic UI elements, saving and loading of game state, and high score tracking.\n\nNotice: Requires Ultrahand Overlay or Tesla Menu.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/ppkantorski/Tetris-Overlay",
+  "binary": "none",
+  "appCreated": "11/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

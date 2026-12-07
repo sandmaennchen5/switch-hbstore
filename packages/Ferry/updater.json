@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "DanilKhmyrov",
+    "repo": "Ferry-Switch",
+    "asset": "Ferry.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/Ferry.nro"
+    }
+  ]
+}

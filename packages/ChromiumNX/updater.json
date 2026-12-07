@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "shodowlo",
+    "repo": "chromium-nx",
+    "asset": "chromium-nx.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/chromium-nx/chromium-nx.nro"
+    }
+  ]
+}

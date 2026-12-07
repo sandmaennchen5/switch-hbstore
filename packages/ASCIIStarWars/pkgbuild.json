@@ -1,0 +1,15 @@
+{
+  "id": "ASCIIStarWars",
+  "title": "ASCII Star Wars",
+  "author": "TooTallNate",
+  "description": "Plays the ASCII Star Wars movie",
+  "details": "Render the infamous ASCII Star Wars movie (also known as thetowel.blinkenlights.nl telnet server) on your Switch. Internet connection is required.\n\nFont is \"Geist Mono\" by Vercel.\n\nThis is a demo application written in JavaScript using nx.js.",
+  "category": "_misc",
+  "license": "MIT",
+  "homepage": "https://github.com/TooTallNate/switch-ascii-starwars",
+  "binary": "switch/ascii-starwars.nro",
+  "appCreated": "28/12/2024",
+  "channels": [
+    "4tu"
+  ]
+}

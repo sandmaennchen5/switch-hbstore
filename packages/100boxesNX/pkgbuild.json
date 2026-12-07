@@ -1,0 +1,15 @@
+{
+  "id": "100boxesNX",
+  "title": "100 Boxes NX",
+  "author": "Cid2mizard",
+  "description": "A simple yet challenging puzzle game.",
+  "details": "100 Boxes NX is a simple yet challenging puzzle game.\n\nGameplay: - Fill all the boxes of a 10x10 grid. If you move horizontally or vertically you must skip 2 boxes. If you move diagonally you must skip 1 box.\n\nControls : - Touch or D-pad + A : Discover Case - B : New Game - Plus : Exit\n\nOriginal game : - http://helmet.kafuka.org/",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Cid2mizard/100_Boxes_NX/releases",
+  "binary": "switch/100_Boxes_NX/100 Boxes NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "PokeDokuNX",
+  "title": "PokeDoku-NX",
+  "author": "Terremotixx",
+  "description": "A 3x3 Pokémon grid puzzle game for Ninte",
+  "details": "PokeDoku-NX is a native Nintendo Switch homebrew puzzle game inspired by PokeDoku. Solve 3x3 Pokémon grids using 1,213 Pokémon and forms across 76 categories, including types, regions, evolutions, moves, abilities, Mega Evolutions, Gigantamax forms and regional forms.\n\nFeatures English and Spanish localization with automatic system-language detection, touchscreen and physical controls, localized Pokémon names, search by name or National Pokédex number, configurable rules, timer, Unlimited PP mode, Soft Lock Guard, sound effects and shuffled background music.\n\nCustom OGG and MP3 music is supported from /switch/PokeDoku-NX/music/.\n\nThe project is free, non-commercial and open source under the MIT License.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/848",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Terremotixx/PokeDoku-NX",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/PokeDoku-NX/PokeDoku-NX.nro"
+}

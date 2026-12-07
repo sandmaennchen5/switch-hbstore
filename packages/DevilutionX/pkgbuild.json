@@ -1,0 +1,15 @@
+{
+  "id": "DevilutionX",
+  "title": "devilutionX",
+  "author": "diasurgical",
+  "description": "Diablo build for modern operating system",
+  "details": "Joycon Controls\n- Left analog or D-Pad: move hero\n- A: attack nearby enemies, talk to townspeople and merchants, pickup/place items in the inventory, OK while in main menu\n- B: select spell, back while in menus\n- X: pickup items, open nearby chests and doors, use item in the inventory\n- Y: cast spell, delete character while in main menu\n- L: use health item from belt\n- R: use mana potion from belt\n- ZL: character sheet (alt: Start + L1 or ←)\n- ZR: inventory (alt: Start + L2 or →)\n- Left analog click: toggle automap (alt: Start + ↓)\n- Start + Select: game menu (alt: Start + ↑)\n- Select + A/B/X/Y: Spell hotkeys\n- Right analog: move automap or simulate mouse\n- Right analog click or Select + L: left mouse click\n- Select + Right analog click: right mouse click (alt: Select + R1)\n- Select + L2: quest log (alt: Start + Y)\n- Select + R2: spell book (alt: Start + B)",
+  "category": "game",
+  "license": "The Unlicense",
+  "homepage": "https://github.com/diasurgical/devilutionX/releases",
+  "binary": "switch/devilutionx-switch/devilutionx.nro",
+  "appCreated": "30/10/2025",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sdl_pong",
+  "title": "Sdl Pong",
+  "author": "Cheeze",
+  "description": "Sdl Pong",
+  "details": "This is my pretty basic attempt at implementing pong for the nintendo switch using c++ and sdl2. Im no expert at writing programs or nothing. It still needs a lot of work, anywho enjoy!",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/I-EAT-CHEEZE-YO/switch_sdl_pong/releases",
+  "binary": "switch/switch_sdl_pong/switch_sdl_pong.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

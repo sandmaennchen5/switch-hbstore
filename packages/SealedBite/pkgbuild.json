@@ -1,0 +1,15 @@
+{
+  "id": "SealedBite",
+  "title": "Sealed Bite",
+  "author": "faithvoid",
+  "description": "Sealed Bite (Godot Port)",
+  "details": "What sort of trouble can you get into in the forest?\n\nA port of Sealed Bite by Securas to the Nintendo Switch.\n\nControls:\n\n- D-Pad or Analog: Move\n- B: Jump / Confirm\n- Y / R-Trigger: Attack\n- Plus: Pause\n\nThis is version 1.0 of Sealed Bite .. the version is listed as Untold for accurate version tracking .. apologies for the confusion.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/faithvoid/GodotNXPorts/",
+  "binary": "switch/SealedBite.nro",
+  "appCreated": "21/10/2022",
+  "channels": [
+    "4tu"
+  ]
+}

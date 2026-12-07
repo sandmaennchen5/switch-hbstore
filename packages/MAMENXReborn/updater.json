@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Blaze414",
+    "repo": "mame-nx-reborn-MAME-2003-Plus",
+    "asset": "mame.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/mame.nro"
+    }
+  ]
+}

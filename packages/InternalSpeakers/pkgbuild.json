@@ -1,0 +1,15 @@
+{
+  "id": "InternalSpeakers",
+  "title": "Internal Speakers",
+  "author": "paulocode",
+  "description": "Use internal speakers while docked",
+  "details": "This homebrew allows you to dock your switch while still using the internal speakers as audio output.\n\nWhy? Not all monitors have speakers.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/paulocode/switch_internal_speakers_nro",
+  "binary": "switch/internal-speaker.nro",
+  "appCreated": "30/04/2024",
+  "channels": [
+    "4tu"
+  ]
+}

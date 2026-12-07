@@ -1,0 +1,15 @@
+{
+  "id": "nx-vr",
+  "title": "VR POC",
+  "author": "GreenDog72",
+  "description": "VR test for switch homebrew",
+  "details": "Basic VR concept\n\nA WIP\n\n:)",
+  "category": "misc",
+  "license": "none",
+  "homepage": "https://github.com/GreenDog72/nx-vr/releases",
+  "binary": "switch/nx-vr/nx-vr.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

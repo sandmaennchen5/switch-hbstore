@@ -1,0 +1,15 @@
+{
+  "id": "JoyVibe",
+  "title": "JoyVibe",
+  "author": "zAcwK",
+  "description": "Take control of the Joy-Con's vibration.",
+  "details": "A homebrew app for manually controlling the four vibration parameters of each Joy-Con individually. With this app, you can discover how Nintendo’s “HD Rumble” system works, as well as find certain parameter settings for… other interesting uses.\n\nThe interface is simple but functional, and includes a guide to explain what each button does.\n\nInspired by the homebrew app with the same functionality available for PS3 and PS4 and their respective DualShocks. Now available on Nintendo Switch with its Joy-Cons.\n\nEnjoy whatever you do with this.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/zAcwK27/JoyVibe",
+  "binary": "joyvibe.nro",
+  "appCreated": "19/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

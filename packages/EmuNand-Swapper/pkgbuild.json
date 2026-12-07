@@ -1,0 +1,15 @@
+{
+  "id": "EmuNand-Swapper",
+  "title": "EmuNand-Swapper",
+  "author": "Shmadul",
+  "description": "Swap Between 2 Raw Nand Partitions ",
+  "details": "Swap Between 2 Raw Nand Partitions (Via 2 emumnc configs)",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Shmadul/EmuNand-Swapper/releases",
+  "binary": "switch/EmuNand-Swapper/emummc.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

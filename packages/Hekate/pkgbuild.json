@@ -1,0 +1,15 @@
+{
+  "id": "Hekate",
+  "title": "hekate",
+  "author": "CTCaer",
+  "description": "Bootloader - CTCaer mod",
+  "details": "Custom Nintendo Switch bootloader, firmware patcher, and more.\n\nCheck out the Github page for more information: https://github.com/CTCaer/hekate .\n\nFeatures\n\nFully Configurable and Graphical with Touchscreen and Joycon input support\nLauncher Style, Background and Color Themes\nHOS (Switch OS) Bootloader -- For CFW Sys/Emu, OFW Sys and Stock Sys\nAndroid & Linux Bootloader\nPayload Launcher\neMMC/emuMMC Backup/Restore Tools\nSD Card Partition Manager -- Prepares and formats SD Card for any combo of HOS (Sys/emuMMC), Android and Linux\nemuMMC Creation & Manager -- Can also migrate and fix existing emuMMC\nSwitch Android & Linux flasher\nUSB Mass Storage (UMS) for SD/eMMC/emuMMC -- Converts Switch into a SD Card Reader\nUSB Gamepad -- Converts Switch with Joycon into a USB HID Gamepad\nHardware and Peripherals info (SoC, Fuses, RAM, Display, Touch, eMMC, SD, Battery, PSU, Charger)\nMany other tools like Archive Bit Fixer, Touch Calibration, SD/eMMC Benchmark, AutoRCM enabler and more",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/CTCaer/hekate/releases",
+  "binary": "none",
+  "appCreated": "11/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

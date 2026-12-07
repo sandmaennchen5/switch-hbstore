@@ -1,0 +1,15 @@
+{
+  "id": "CalculateNX",
+  "title": "CalculateNX",
+  "author": "CompSciOrBust",
+  "description": "A simple calculator for the Nintendo Switch",
+  "details": "A simple calculator for the Nintendo Switch.\n\nI made this to learn how touchscreens work with SDL. Only handheld mode it supported.\n\nCredits\n\nLibNX and DevkitPro for making the toolchain.\n\nDalton Maag for the Ubuntu font.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/CompSciOrBust/CalculateNX/releases",
+  "binary": "switch/CalculateNX/CalculateNX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

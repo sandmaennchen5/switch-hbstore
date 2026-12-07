@@ -1,0 +1,15 @@
+{
+  "id": "bean-controller-checker",
+  "title": "BeanNX Button Checker",
+  "author": "TransKat",
+  "description": "Allows you to test buttons on your NX controllers.",
+  "details": "A simple homebrew app that allows you to check the buttons on your NX controller. No setup required, just download and launch.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TransKat/bean-controller-checker/releases",
+  "binary": "switch/bean-controller-checker/bean-controller-checker.nro",
+  "appCreated": "05/11/2021",
+  "channels": [
+    "4tu"
+  ]
+}

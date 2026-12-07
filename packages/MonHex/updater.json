@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "9cs",
+    "repo": "MonHex",
+    "asset": "monhex.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/MonHex/monhex.nro"
+    }
+  ]
+}

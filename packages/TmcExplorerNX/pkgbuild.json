@@ -1,0 +1,14 @@
+{
+  "id": "TmcExplorerNX",
+  "title": "TmcExplorer-NX",
+  "author": "TM_C0M8U570RZ",
+  "description": "A File explorer for the Nintendo Switch",
+  "details": "TmcExplorer-NX\n\nA File explorer for the Nintendo Switch brought to you by TM_C0M8U570RZ!\n\nWARNING!  THIS SOFTWARE WAS WRITTEN BY A FURRY WHO LOOKS LIKE TOBEY MAGUIRE!  \n\nWe are not responsible for any damage caused by modifying eMMC partitions!\nWhy we made this:\n\nN-Xplorer and NXshell are dead. The devs haven't touched them for years and thus, they don't use the new ABI. That left Tegra Explorer as the only file explorer that works on the newer firmwares, but it's a bare metal payload and we wanted something that doesn't require rebooting your Switch.\nPlanned features:\n\nViewing common file types.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/792",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/TM-C0M8U570RZ/TmcExplorer-NX",
+  "binary": "switch/TmcExplorer-NX.nro",
+  "channels": [
+    "4tu"
+  ]
+}

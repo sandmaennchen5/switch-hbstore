@@ -1,0 +1,15 @@
+{
+  "id": "BomberManNX",
+  "title": "BomberManNX",
+  "author": "KranKRival",
+  "description": "Clone of Bomberman",
+  "details": "Clone of Bomberman game in C++ using SDL2 for the nintendo switch\n\nAuthors:\n* Aleksandar Miletic / developer\n* Mirko Brkusanin / developer\n* KranK / Port to the nintendo switch",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/KranKRival/BomberManNX/releases",
+  "binary": "switch/BomberManNX/BomberManNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "NXGallery",
+  "title": "NXGallery",
+  "author": "iUltimateLP",
+  "description": "View your album from your phone or PC.",
+  "details": "NXGallery is a Nintendo Switch Homebrew Application to transfer your screenshots or videos to your phone or PC in no-time. Simply run this app and enter the address prompted on the screen in your web browser and et voilà, you can share your favourite moments!",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/iUltimateLP/NXGallery/releases",
+  "binary": "switch/NXGallery/NXGallery.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "delve",
+  "title": "Delve",
+  "author": "noirscape",
+  "description": "A simple terminal based gopher client",
+  "details": "delve - A simple terminal gopher client\nThis is a port of the delve gopher client to the Nintendo Switch. Requires Homebrew to run.\n\nHas slight differences with the original delve, which are described below.\n\nDifferences with the original delve\nPager works as follows:\nPress the down key to show the next piece of information.\nPress - to enter a command at any point.\nNo support for command histories (incompatible with swkbd).\nDefault config file is loaded from /switch/delve/delve.conf.\nNo support for custom type handlers.\nExtra marker to indicate the end of a command.\n",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/noirscape/delve/releases",
+  "binary": "switch/delve/delve.nro",
+  "appCreated": "26/11/2020",
+  "channels": [
+    "4tu"
+  ]
+}

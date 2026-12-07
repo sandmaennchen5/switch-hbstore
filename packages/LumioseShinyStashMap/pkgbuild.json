@@ -1,0 +1,15 @@
+{
+  "id": "LumioseShinyStashMap",
+  "title": "Lumiose Shiny Stash Map",
+  "author": "Insektaure",
+  "description": "Pokemon Z-A Shiny Stash Live Map",
+  "details": "A Nintendo Switch homebrew application that reads the Shiny Stash from Pokemon Legends: Z-A in real-time and displays each entry's spawn location on an interactive map.\n\n- Reads the Shiny Stash block (up to 10 entries) directly from game memory via Atmosphere's dmnt:cht service\n\n- Displays an interactive list of all stashed shiny Pokemon with species name, Pokedex number, and spawn location\n\n- Shows the selected Pokemon's spawn point on the corresponding map (Lumiose City, Lysandre Labs, The Sewers, The Sewers B)",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Insektaure/Shiny-Stash-Live-Map",
+  "binary": "switch/Shiny-Stash-Live-Map.nro",
+  "appCreated": "16/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

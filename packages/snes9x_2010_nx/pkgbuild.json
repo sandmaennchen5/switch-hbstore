@@ -1,0 +1,15 @@
+{
+  "id": "snes9x_2010_nx",
+  "title": "SNES9x_2010_NX",
+  "author": "Retroarch",
+  "description": "A SNES Retroarch Core",
+  "details": "A very beta version of this core compiled with LibNX, games play from the SD card.\n\nScreen settings\nGame Saves\nButton Config\nAnalog input.",
+  "category": "emu",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/",
+  "binary": "switch/snes9x2010nx/snes9x2010nx.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

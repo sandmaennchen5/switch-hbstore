@@ -1,0 +1,15 @@
+{
+  "id": "hbmenu",
+  "title": "Homebrew Menu",
+  "author": "yellows8, plutoo",
+  "description": "Run and load other Homebrew apps",
+  "details": "Homebrew Launcher for Switch!\nPlaces hbmenu.nro on the root of your SD card.\nSee https://switchbrew.org/wiki/Homebrew_Menu for more usage instructions.\nAfter the exploit, HBL is launched by visiting the Album from the home menu.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/switchbrew/nx-hbmenu/",
+  "binary": "hbmenu.nro",
+  "appCreated": "15/11/2025",
+  "channels": [
+    "4tu"
+  ]
+}

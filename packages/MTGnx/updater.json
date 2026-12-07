@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "lostmaguss",
+    "repo": "MTGnx",
+    "asset": "MTG_Companion.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/MTG_Companion.nro"
+    }
+  ]
+}

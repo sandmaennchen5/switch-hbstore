@@ -1,0 +1,14 @@
+{
+  "id": "PaperNx",
+  "title": "PaperNx",
+  "author": "Yusuf Buzrul",
+  "description": "PaperNX Ultimate Native Offline Reader",
+  "details": "Native, offline EPUB, PDF, CBZ & CBR reader for Nintendo Switch. Touch-first reading, interactive 3D page curl, manga support, themes and reading statistics.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1025",
+  "category": "tool",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/ysfbz/PaperNx",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/PaperNX/PaperNX.nro"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "appstore_survey",
+  "title": "HB App Store Survey",
+  "author": "4TU Team",
+  "description": "User feedback survey",
+  "details": "Hello! We would like to better understand how our users are using the Homebrew App Store service.\n\nInstalling and running this app will open a website to a survey we kindly request you fill out detailing your experience with the service.\n\nThank you very much.\n\nIf you'd rather not install the app, you can also fill out the survey on a computer at http://fortheusers.org/survey\n\nAfter the survey, you can remove this app. App based on BrowseNX by crc32, and modified by sirocyl.",
+  "category": "n/a",
+  "license": "MIT",
+  "binary": "switch/appstore_survey/HBAS-Survey.nro",
+  "appCreated": "27/07/2020",
+  "channels": [
+    "4tu"
+  ]
+}

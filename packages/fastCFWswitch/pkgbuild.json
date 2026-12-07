@@ -1,0 +1,15 @@
+{
+  "id": "fastCFWswitch",
+  "title": "fastCFWswitch",
+  "author": "Hartie95",
+  "description": "Overlay to reboot into payloads",
+  "details": "A tesla based overlay to boot into different payloads on the Nintendo Switch.\n\nSetup the tesla menu and nx-ovlloader\nModify the configuration in /config/fastCFWSwitch/config.ini\n\nConfiguration :\nhttps://github.com/Hartie95/fastCFWswitch#configuration\n",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Hartie95/fastCFWswitch",
+  "binary": "none",
+  "appCreated": "22/01/2022",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "AnyCloud",
+  "title": "AnyCloud",
+  "author": "xbw12138",
+  "description": "Cloud drive client for Nintendo Switch",
+  "details": "AnyCloud is a cloud drive client for the Nintendo Switch, built with borealis and libmpv.\n\nSupported drives: Quark, Aliyun Drive, 115 and Baidu Netdisk, switchable at any time.\n\nFeatures:\n- Browse folders; create, rename, move and delete files\n- Upload files from the SD card to your drive, with progress and results in the Transfers page\n- Stream videos with hardware decoding, external and embedded subtitles, audio track and quality switching, speed control and resume\n- Read PDF (paging, zoom, pan) and EPUB (auto wrapping, images, chapters) straight from the drive\n- View images full size, L / R to page\n- Queue downloads to the SD card, play them right after they finish, unzip archives\n- Built-in network log for troubleshooting\n\nRequires network access and a logged-in cloud drive account.\n\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1136",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/xbw12138/AnyCloud",
+  "binary": "switch/AnyCloud/cloud.nro",
+  "channels": [
+    "4tu"
+  ]
+}

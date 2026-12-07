@@ -1,0 +1,15 @@
+{
+  "id": "Emulanders",
+  "title": "Emulanders",
+  "author": "joaoHypo",
+  "description": "Skylanders NFC Emulation, Joy-Con scanner, dump manager & Tesla overlay",
+  "details": "Emulanders is an end-to-end Skylanders NFC emulation, Joy-Con dumping, and collection management ecosystem for the Nintendo Switch.\n\nFeatures:\n- Mifare Protocol Emulation: Background sysmodule intercepting nfc:mf:u calls in Skylanders: Imaginators.\n- Tesla Overlay: Hot-swap and mount virtual .dump figures on-the-fly during gameplay.\n- Emulanders Portal: Standalone full-screen app for Joy-Con tag dumping, 1:1 and New Identity figure cloning, screenshot photo cropper, and OTA asset/dump downloaders.\n- 10 languages in both the Portal and the overlay (English, Portuguese, Spanish, French, German, Italian, Russian, Korean, Simplified and Traditional Chinese).\n\nPackage installs the complete bundle: sysmodule (atmosphere/contents/420000000000E311), Tesla overlay (switch/.overlays/emulanders.ovl), and Emulanders Portal app (switch/EmulandersPortal/EmulandersPortal.nro).",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/joaohypo/emulanders/releases",
+  "binary": "switch/EmulandersPortal/EmulandersPortal.nro",
+  "appCreated": "17/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

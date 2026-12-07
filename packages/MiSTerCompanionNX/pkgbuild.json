@@ -1,0 +1,15 @@
+{
+  "id": "MiSTerCompanionNX",
+  "title": "MiSTer Companion NX",
+  "author": "Anime0t4ku",
+  "description": "MiSTer Companion for Nintendo Switch",
+  "details": "MiSTer Companion NX is an experimental Nintendo Switch homebrew app for interacting with a MiSTer FPGA.\n\nIt allows you to connect to your MiSTer over SSH, manage saved profiles, scan the local network, view basic device information, adjust supported MiSTer settings, run supported scripts such as Update All, use the Switch controller as a remote for MiSTer OSD navigation and supported in-game input, manage supported wallpaper options, and install or update supported extras such as Zaparoo Frontend and RetroAchievement Cores.\n\nMiSTer Companion NX is unofficial and not affiliated with Nintendo.",
+  "category": "tool",
+  "license": "GPL-2.0",
+  "homepage": "https://github.com/Anime0t4ku/mister-companion-nx",
+  "binary": "switch/mister-companion-nx/mister-companion-nx.nro",
+  "appCreated": "10/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ThemezerNX",
+  "title": "ThemezerNX",
+  "author": "suchmememanyskill",
+  "description": "Browse and install themes from Themezer",
+  "details": "Browse and manage themes, splashes and packs from https://themezer.net, then install them through NXThemes Installer\n\nIf NXThemes Installer isn't on your SD card yet, Themezer-NX offers to download it. Downloads are stored in sd:/Themes/ThemezerNX.\n\nAI use: Mostly AI-generated",
+  "category": "theme",
+  "license": "GPLv3",
+  "homepage": "https://github.com/ThemezerNX/Themezer-NX/releases",
+  "binary": "none",
+  "appCreated": "02/12/2026",
+  "channels": [
+    "4tu"
+  ]
+}

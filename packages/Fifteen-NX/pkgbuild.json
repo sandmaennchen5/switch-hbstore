@@ -1,0 +1,15 @@
+{
+  "id": "Fifteen-NX",
+  "title": "Fifteen NX",
+  "author": "Manurocker95",
+  "description": "Fifteen Puzzle Game ",
+  "details": "Fifteen Puzzle game for the Switch.\n\nNote : No info provided from the author.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/FifteenNX/releases",
+  "binary": "switch/Fifteen-NX/Fifteen_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

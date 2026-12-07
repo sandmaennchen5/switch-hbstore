@@ -1,0 +1,15 @@
+{
+  "id": "supermariowar-nx",
+  "title": "Super Mario War NX",
+  "author": "p-sam",
+  "description": "A port of Super Mario War",
+  "details": "A port of Super Mario War to the Switch, using SDL2 and libnx.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/retronx-team/supermariowar-nx",
+  "binary": "switch/smw/smw.nro",
+  "appCreated": "13/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

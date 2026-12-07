@@ -1,0 +1,14 @@
+{
+  "id": "MiozArena",
+  "title": "Mioz Arena",
+  "author": "miozwalis-ai",
+  "description": "Survive against zombies in a field",
+  "details": "Mioz Arena (v1.0) is a beginner homebrew survival game for Nintendo Switch. Explore a green field with trees while small zombies chase you. Note: In this first version, the vertical joystick axis is inverted. Developer feedback and contributions are welcome!\n\n\nAI use: Co-written with AI. AI also used for: icon/banner art, description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1103",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/miozwalis-ai/mioz-arena-switch/releases/download/v1.0/mioz-arena-switch.nro",
+  "binary": "switch/MiozArena/mioz-arena-switch.nro",
+  "channels": [
+    "4tu"
+  ]
+}

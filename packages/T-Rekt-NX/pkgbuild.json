@@ -1,0 +1,15 @@
+{
+  "id": "T-Rekt-NX",
+  "title": "T-Rekt NX",
+  "author": "Manurocker95",
+  "description": "T-Rekt for Nintendo Switch",
+  "details": "T-Rekt for nintedo switch\n\nThe Dev has very little info on the application.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/T-Rekt-NX/releases",
+  "binary": "switch/T-Rekt-NX/T-Rekt_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

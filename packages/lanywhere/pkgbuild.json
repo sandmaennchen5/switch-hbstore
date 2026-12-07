@@ -1,0 +1,14 @@
+{
+  "id": "lanywhere",
+  "title": "LANywhere",
+  "author": "augustocco",
+  "description": "Your local multiplayer, online. No PC, no setup.",
+  "details": "LANywhere takes the local wireless mode of your games to the internet: local multiplayer, but your friends don't have to be in the room.\n\nCreate a group in a game's local wireless mode as usual and players anywhere in the world can join it; search for groups and you'll see the ones open online. There's also a private room with a 6-letter code to play only with a friend.\n\n- No PC, no client to run, no IPs to type: a public server is already running.\n- Other players see a nickname, never your console user name, and never your IP.\n- Open the LANywhere app to see the open groups, pick one and open its game.\n- Spanish and English.\n- A PC with the Ryujinx emulator (LAN Play mode) can join the same groups as consoles.\n\nNOTE: LANywhere is based on ldn_mitm and replaces it (both use the same sysmodule). Don't install ldn_mitm at the same time. Restart the console after installing.\n\nRequires Atmosphere 1.12.x. This is a beta: if you try it, tell us how it went on GitHub.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/997",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/augustocco/lanywhere",
+  "binary": "switch/lanywhere.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "wiiero",
+  "title": "Wiiero",
+  "author": "KeeganatorP",
+  "description": "Port of wiiero (Liero for Wii)",
+  "details": "Port of wiiero (Liero for Wii) to Nintendo Switch\n\nSound is currently broken.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/KeeganatorP/wiiero-switch",
+  "binary": "switch/wiiero/wiiero.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

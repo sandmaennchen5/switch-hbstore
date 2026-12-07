@@ -1,0 +1,15 @@
+{
+  "id": "NXBadApple",
+  "title": "NX Bad Apple",
+  "author": "Meayua",
+  "description": "Bad Apple, On your Switch.",
+  "details": "Bad Apple, On your Switch.\nYes, it sucks.\nYes, it can be improved.\nNo, I wont.",
+  "category": "_misc",
+  "license": "MIT",
+  "homepage": "https://github.com/Meayua/NX-Bad-Apple",
+  "binary": "switch/NXBadApple/Bad-Apple.nro",
+  "appCreated": "28/02/2026",
+  "channels": [
+    "4tu"
+  ]
+}

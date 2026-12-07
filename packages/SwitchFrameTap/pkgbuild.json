@@ -1,0 +1,15 @@
+{
+  "id": "SwitchFrameTap",
+  "title": "Switch Frame Tap",
+  "author": "Papux200",
+  "description": "Stream your games to a PC at 1080p60",
+  "details": "Switch Frame Tap is a sysmodule that streams the game you are playing - picture and sound - to a Windows, Linux or macOS PC, with no capture card and no dock. It reads the game's finished frames and encodes them with the Switch's own H.264 encoder: native 1080p at 60 fps.\n\n- Play a Switch Lite (or any Switch) on a big screen: a USB cable in handheld, or the network (Wi-Fi or the dock's LAN port) to play docked\n- Game audio, also in games that block recording (optional), and recording to MP4 on the PC\n- Native-resolution PNG screenshots on a button combo, also next to the system's Album screenshots\n- Webcam mode: the Switch shows up as a USB camera, for OBS (H.264, 1080p60) or any camera app (uncompressed, 720p)\n- Stream the HOME menu and the console's overlays too: the volume bar, quick settings, power menu and Tesla/Ultrahand menus (optional)\n- Turn the Switch's screen off while you stream\n- This manager app for the settings and to install the optional tools (Ultrahand, SaltyNX, ReverseNX-RT, sys-clk or Horizon OC), plus a Tesla/Ultrahand overlay; it updates itself from GitHub\n\nNeeds Atmosphere (firmware 21 to 23) and a viewer from the GitHub releases page: Windows, Linux, macOS or Android / Android TV. It reads the running game like a debugger; with cheats loaded for a game it reads through Atmosphere's cheat engine, which is slower.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/TomasUribe/switch-frame-tap",
+  "binary": "switch/switch-frame-tap/switch-frame-tap.nro",
+  "appCreated": "20/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

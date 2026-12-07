@@ -1,0 +1,15 @@
+{
+  "id": "khedgb",
+  "title": "khedgb",
+  "author": "jakibaki",
+  "description": "Gameboy Color emulator",
+  "details": "If you're having trouble with this (or don't want to deal with the problems it has) I recommend following this tutorial to play gb/gbc games in the excelent vba-next port.\n\nSince retroarch isn't working on anything higher then 3.0 right now I ported the gameboy color emulator khedgb to the nintendo switch. (Works on all versions as far as I know)\n\nMore info : https://gbatemp.net/threads/gbc-emulator-port-khedgb-works-on-5-0.503969/",
+  "category": "emu",
+  "license": "MIT",
+  "homepage": "https://github.com/jakibaki/khedgb",
+  "binary": "switch/khedgb.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

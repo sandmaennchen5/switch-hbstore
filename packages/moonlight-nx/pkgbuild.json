@@ -1,0 +1,15 @@
+{
+  "id": "moonlight-nx",
+  "title": "moonlight-nx",
+  "author": "rock88",
+  "description": "Moonlight port for Horizon OS",
+  "details": "Moonlight-NX is a port of Moonlight Game Streaming Project for Nintendo Switch.\n\nLaunch hbmenu over Title Redirection (for FULL RAM access)\n\n\nControls\n\nMove cursor with move finger on touch screen;\nL/R + tap on screen - Left/Right mouse click (allow to move cursor);\nZL/ZR + tap on screen - Left/Right mouse click (without move cursor);\nL+R+Down - exit from stream (and close current app);\nL+R+Up - exit from stream (without closing current app);\nL+R+Left - Alt+Enter (for enable/disable fullscreen mode);\nL+R+Right - ESC key;\nZL+ZR+Left - show video decoder/render stats;\nZL+ZR+Right - hide video decoder/render stats;",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/rock88/moonlight-nx/releases",
+  "binary": "switch/moonlight-nx/moonlight.nro",
+  "appCreated": "18/04/2021",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Anime0t4ku",
+    "repo": "NX-HI-FI",
+    "asset": "nx-hifi.zip"
+  },
+  "install": [
+    {
+      "from": "switch/nx-hifi/nx-hifi.nro",
+      "to": "switch/nx-hifi/nx-hifi.nro"
+    }
+  ]
+}

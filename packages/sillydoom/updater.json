@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/sewerfilth/sillydoom/releases/download/reference/sillydoom.nro",
+    "version": "0.1"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/sillydoom.nro"
+    }
+  ]
+}

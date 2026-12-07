@@ -1,0 +1,15 @@
+{
+  "id": "nxTransmission",
+  "title": "nxTransmission",
+  "author": "t-flo",
+  "description": "Unofficial homebrew port of Transmission",
+  "details": "A homebrew port of Transmission 2.94 for Nintendo Switch with a very basic console UI. Torrents can be added/managed by a web browser remotely, or with something like Transdroid.\n\nexFAT support\nThis was tested only with the FAT32 file-system. Using exFAT could lead to DATA CORRUPTION, especially if nxTransmission crashes.\n\nFAT32 limit\nFAT32 has a file size limit of 4GB, files bigger than this limit are split automatically to a folder matching the original file name, and the file concatenation attribute is applied to the folder when the torrent fully completes. The file-system is detected based on the firmware version, and splitting is on by default if exFAT is not supported. The split setting can be forced from settings.json by adding entry\n\n    \"nx-split-files\": true[or false]\nNotes\nTorrents are downloaded by default to the /Downloads folder on the sdcard.\nYou can customize the settings by editing /switch/nxTransmission/settings.json, or in the browser with the web client. Be warned this can lead to speed and/or stability issues.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/t-flo/nxTransmission/releases",
+  "binary": "nxTransmission/nxTransmission.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

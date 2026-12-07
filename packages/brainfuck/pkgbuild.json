@@ -1,0 +1,15 @@
+{
+  "id": "brainfuck",
+  "title": "Brainfuck Interpreter",
+  "author": "Thekgg",
+  "description": "Brainfuck Interpreter",
+  "details": "Initial release for Switch Brainfuck. Probably not going to be updated any time soon.\n\nPut a .bf file with code (only code, no comments) in either the root of your emulator's SD card or in the same folder as your .nro. It will be booted on start. When it asks for input move the left joystick to select a number.",
+  "category": "tool",
+  "license": "none",
+  "homepage": "https://github.com/TheKgg/switch-brainfuck",
+  "binary": "switch/brainfuck/Brainfuck_Interpreter.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

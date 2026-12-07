@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "theheroGAC",
+    "repo": "UAE4ALL2-HD-SWITCH",
+    "asset": "uae4all2hd_switch.zip"
+  },
+  "install": [
+    {
+      "from": "release/uae4all2/",
+      "to": "switch/uae4all2/"
+    }
+  ]
+}

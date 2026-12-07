@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/szczuru/wacki/releases/download/Switch/wacki-switch.zip",
+    "version": "1.0"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "switch/Wacki/"
+    }
+  ]
+}

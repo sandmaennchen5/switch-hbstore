@@ -1,0 +1,14 @@
+{
+  "id": "StupidZombiesNX",
+  "title": "Stupid Zombies NX",
+  "author": "Terremotixx",
+  "description": "Nintendo Switch port of Stupid Zombies 3",
+  "details": "Stupid Zombies NX is a Nintendo Switch wrapper/port of Stupid Zombies 3.4.5 for Android ARM64. Aim and fire using the controller, with optional gyroscope aiming and cursor controls. A legally obtained copy of Stupid Zombies 3.4.5 for Android is required. Original game files are not included and must be provided by the user.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/920",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Terremotixx/Stupid-Zombies-NX",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/stupidzombies/stupidzombies_nx.nro"
+}

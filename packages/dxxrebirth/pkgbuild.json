@@ -1,0 +1,15 @@
+{
+  "id": "dxxrebirth",
+  "title": "dxxrebirth",
+  "author": "dimag0g",
+  "description": "Open-source engine for Descent 1 and 2",
+  "details": "dxx-rebirth root directory is /switch/d1x-rebirth and /switch/d2x-rebirth for Descent 1 and 2, respectively. Put the release files there, then add the files from your copy of the game or the shareware files from https://www.dxx-rebirth.com/game-content/. The release already includes addons from https://www.dxx-rebirth.com/addons/ : the high resolution pack for D1 and OGG music for both D1 and D2.\n\nGame controls can be changed in the game options. Default configuration mimics the layout used by Sublevel Zero. There are 3 pre-configured profiles (cockpit/hudbar/maxview) corresponding to the 3 HUD modes. Currently hotkey-triggered HUD options can only be changed using a keyboard on a PC version, or by manually editing the config files.\n\nOriginal source code from Parallax Software is under Parallax license.\nAdditional artwork is © by Christian Beckhaeuser 2005 - 2019",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/dimag0g/dxx-rebirth/releases",
+  "binary": "switch/d2x-rebirth/d2x-rebirth.nro",
+  "appCreated": "23/12/2020",
+  "channels": [
+    "4tu"
+  ]
+}

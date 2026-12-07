@@ -1,0 +1,15 @@
+{
+  "id": "SkyNX",
+  "title": "SkyNX",
+  "author": "DevL0rd",
+  "description": "Stream your PC games to your Switch!",
+  "details": "Download the latest desktop streamer from https://github.com/DevL0rd/SkyNX/releases\nInstructions on how to get the streamer setup are here aswell!\n\nFor troubleshooting, see https://github.com/DevL0rd/SkyNX\n\nFeatures:\nStream PC games with audio to switch at 60fps!\nHandles up to 4 JoyCon pairs. (4 Players at once!)\nOptionally disable video to use the JoyCons as remotes on PC!\nOptionally disable audio.\nOptionally swap A and B AND X and Y.\nHandles basic touch input.\nHandles right click. (Touch with 1 finger, tap with the second)\nHandles scrolling. (Your standard 2 finger scroll.)\n",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/DevL0rd/SkyNX/releases",
+  "binary": "switch/SkyNX/SkyNX.nro",
+  "appCreated": "21/03/2022",
+  "channels": [
+    "4tu"
+  ]
+}

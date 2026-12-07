@@ -1,0 +1,15 @@
+{
+  "id": "YamaNXTurkishPatcher",
+  "title": "YamaNX - Turkish Patcher",
+  "author": "SertAy",
+  "description": "Easy Turkish game localization",
+  "details": "[TR] Switch oyunlarınızı kolayca Türkçeleştirmek için tasarlanmış hepsi bir arada çözüm.\n\n- Online Arşiv: Geniş bir yama listesine anında erişin ve indirin.\n- Otomatik Kurulum: Yamalar doğrudan doğru dizine kurulur.\n- Yama Yönetimi: Cihazınızdaki yüklü yamaları listeleyin ve düzenleyin.\n- Arama Özelliği: Arama kutusu ile istediğiniz oyunu saniyeler içinde bulun.\n- Modern ve Hızlı: Akıcı arayüzü ile en hızlı yama deneyimini yaşayın.\n\nDaha fazla detay için: https://github.com/sertay1/YamaNX\n\n\n[EN] All-in-one solution for translating your Nintendo Switch games.\n\n- Online Archive: Access and download a vast list of patches instantly.\n- Auto Install: Patches are placed directly in the correct directory.\n- Patch Management: List and manage the patches installed on your device.\n- Search Function: Find any game in seconds with the search box.\n- Fast & Modern: Enjoy the fastest patch experience with a sleek UI.\n\nFor more information: https://github.com/sertay1/YamaNX",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/sertay1/YamaNX",
+  "binary": "switch/YamaNXTurkishPatcher/YamaNX.nro",
+  "appCreated": "24/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

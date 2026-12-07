@@ -1,0 +1,15 @@
+{
+  "id": "DinoRunNX",
+  "title": "DinoRunNX",
+  "author": "HarryPeach",
+  "description": "Port of the Chromium -No Internet Dino- Game",
+  "details": "Switch Dino Runner\n\nPort of the Chromium \"No Internet Dino\" game for the Nintendo Switch console. \nRequires Atmosphere as your CFW.\n\nHow to play\n\nUp Arrow jumps\nDown Arrow crouches\nB exits the application\nA restarts the game after you fail\n\nKnown Issues\n\nDino blinks when crouching on the Switch\n\nLicense\n\nThe core javascript code is modified from the Chromium project and licensed under a BSD-style license. This project is licensed under the BSD3 license.",
+  "category": "game",
+  "license": "BSD v3",
+  "homepage": "https://github.com/HarryPeach/DinoRunNX/releases",
+  "binary": "switch/dino.nro",
+  "appCreated": "23/04/2022",
+  "channels": [
+    "4tu"
+  ]
+}

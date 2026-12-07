@@ -1,0 +1,15 @@
+{
+  "id": "touch-screen",
+  "title": "Touch Screen",
+  "author": "Dontwait00",
+  "description": "Touch Screen demo",
+  "details": "touch-screen-modified\n\nFork from switchbrew/switch-examples/hid/touch-screen repository. Added row & column support",
+  "category": "concept",
+  "license": "none",
+  "homepage": "https://github.com/Dontwait00/touch-screen-modified/releases",
+  "binary": "switch/touch-screen/touch-screen.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

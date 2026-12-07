@@ -1,0 +1,15 @@
+{
+  "id": "switchXBOXcontroller",
+  "title": "NXInput",
+  "author": "Vins98, WerWolv",
+  "description": "Switch into an XBOX360 controller",
+  "details": "Based on WerWolv's great work (SwitchXBOXController).\nYou can turn your Switch into a relatively low-latency UDP-socket wireless XInput controller.\nNOTE: This applet is a Client, so you need to run your Server on your PC.\nPlease follow the instructions on GitHub: https://github.com/Vins98/NXInput",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Vins98/NXInput",
+  "binary": "switch/NXInput/NXInput_Client.nro",
+  "appCreated": "30/12/2025",
+  "channels": [
+    "4tu"
+  ]
+}

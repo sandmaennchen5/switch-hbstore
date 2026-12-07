@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "brankomatija",
+    "repo": "BustAGrooveRecompiled-Releases",
+    "asset": "BustAGroove-v*-switch-nro.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

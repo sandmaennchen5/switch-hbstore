@@ -1,0 +1,15 @@
+{
+  "id": "WookReadercomics",
+  "title": "WookReader (comics)",
+  "author": "exorevan",
+  "description": "Read comics on Nintendo Switch!",
+  "details": "A comic and e-book reader for the Nintendo Switch.\n\nFormat support: PDF, EPUB, XPS, CBZ, CBR, CBT, CB7\nReading modes: Portrait, Landscape, Vertical (fit-to-width), Spread (two-page)\nCover grid browser with folder navigation and thumbnail previews\nAsync prefetch — next/previous pages pre-rendered for instant page turns\nRaw image LRU cache — revisited pages load instantly\nEarly first-page display — cover shown in ~0.5s while large archives enumerate in background\nPage-name disk cache — second+ open of any comic skips enumeration entirely\nRAR3 fast enumeration — header-only scan (~50ms for 500MB solid RAR)\nProgressive navigation — flip through pages while archive is still scanning\nAnalog stick scrolling — full 360° proportional panning with left stick\nPinch-to-zoom and right-stick zoom\nDark and light mode\nSaves last page, orientation, and dark mode settings\nSorted file browser (folders first A-Z, files A-Z, case-insensitive)",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/exorevan/WookReader",
+  "binary": "switch/WookReader/WookReader.nro",
+  "appCreated": "20/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

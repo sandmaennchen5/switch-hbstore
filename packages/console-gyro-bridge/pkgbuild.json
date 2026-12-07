@@ -1,0 +1,13 @@
+{
+  "id": "console-gyro-bridge",
+  "title": "Console Gyro Bridge",
+  "author": "Pianist13r",
+  "description": "Handheld gyro controls / Гироскоп в портативном режиме",
+  "details": "Tilt the console to aim in games that support handheld motion controls. This Atmosphère module uses the console's gyro when the controller has no active motion input. It works with any brand recognized by the system as Handheld. Reboot into Atmosphère after installation. To disable the module, remove atmosphere/contents/4200000000475952/flags/boot2.flag and reboot.\n\nНаклоняйте консоль, чтобы целиться в играх с управлением движением в портативном режиме. Когда контроллер не передаёт данные движения, модуль Atmosphère использует гироскоп консоли. Подходят контроллеры любой марки, которые система распознаёт в режиме Handheld. После установки перезагрузитесь в Atmosphère. Чтобы отключить модуль, удалите atmosphere/contents/4200000000475952/flags/boot2.flag и перезагрузитесь.\n\nTelegram channel / Канал проекта — https://t.me/ConsoleGyroBridge\nDownload / Скачать — https://t.me/ConsoleGyroBridge/3\nSupport on DonationAlerts / Поддержать разработку — https://www.donationalerts.com/r/pianist13r\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1123",
+  "category": "advanced",
+  "license": "GPL-3.0",
+  "homepage": "https://github.com/Pianist13r/console-gyro-bridge",
+  "channels": [
+    "4tu"
+  ]
+}

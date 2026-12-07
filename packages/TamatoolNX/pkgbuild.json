@@ -1,0 +1,15 @@
+{
+  "id": "TamatoolNX",
+  "title": "Tamatool-NX",
+  "author": "Avellea",
+  "description": "Tamagotchi P1 Emulator",
+  "details": "Tamagotchi P1 Emulator based on jcrona's tamatool project, and nn9dev's tamatool-vita port.\n\nFeatures basic saving and loading, as well as speeding up the emulator.",
+  "category": "emu",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Avellea/tamatool-nx",
+  "binary": "switch/tamatool-nx/tamatool-nx.nro",
+  "appCreated": "12/07/2024",
+  "channels": [
+    "4tu"
+  ]
+}

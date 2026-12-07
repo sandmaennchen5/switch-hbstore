@@ -1,0 +1,14 @@
+{
+  "id": "NXTitleEditor",
+  "title": "NX Title Editor",
+  "author": "ImmortalEye",
+  "description": "A WebUI Title Editor.",
+  "details": "A homebrew app that runs a small web server on your Switch, so you can change the icons, names, publishers and version numbers of your installed games and apps from a phone or PC browser.\n\nRequires an icon sysmodule such as sys-ticon or sys-tweak.\n\nLaunch it from the Homebrew Menu, then scan the QR code on screen or type the address into a browser. Changes only appear on the console after a reboot, which you can do from the app by pressing - twice, or from the web UI with the \"Reboot Switch\" button. Press + at any time to exit.\n\nAI use: Mostly AI-generated.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1139",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/ImmortalEye3115/NX-Title-Editor",
+  "binary": "switch/NXTitleEditor/nx-title-editor.nro",
+  "channels": [
+    "4tu"
+  ]
+}

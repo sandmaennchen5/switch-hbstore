@@ -1,0 +1,15 @@
+{
+  "id": "PctlManager",
+  "title": "Pctl Manager",
+  "author": "Taylor",
+  "description": "Parental controls without the phone app",
+  "details": "Configure the Switch daily play-time limit offline — no phone app, no Nintendo account, no internet. Talks to the system `pctl` service directly so the limit lives on the console.\n\nFeatures:\n- Set one daily limit for all days, or per-day limits (Sun–Sat).\n- Remove the play-time limit entirely.\n- Set / change the parental-controls PIN (via the system passcode applet).\n- Delete all parental controls — your recovery when the PIN has been forgotten.\n- Unlink the Nintendo Switch Parental Controls companion phone app.\n- View status: PIN length, restrictions on/off, play-timer state.\n\nWhen the play timer is currently active, writes first turn parental controls off temporarily (it reads the PIN automatically — no need to remember it) so writing the new limit doesn't destabilise Atmosphère; the new limit takes effect once parental controls re-engage.\n\nHorizon-style graphical UI built on borealis.\n\nRequires CFW (Atmosphère recommended). Tested on fw 22.1.0 / Atmosphère 1.11.1; other versions unverified.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/tailiang2008/NX-Pctl-Manager",
+  "binary": "switch/PctlManager/nx_pctl_manager.nro",
+  "appCreated": "14/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

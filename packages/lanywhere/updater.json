@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/augustocco/lanywhere/releases/download/v0.2.0/lanywhere-0.2.0.zip",
+    "version": "v0.2.0"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

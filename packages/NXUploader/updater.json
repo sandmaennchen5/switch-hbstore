@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "samedog",
+    "repo": "NX-Uploader",
+    "asset": "NXUploader.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/NXUploader/NXUploader.nro"
+    }
+  ]
+}

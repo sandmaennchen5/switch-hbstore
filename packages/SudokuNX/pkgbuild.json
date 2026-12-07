@@ -1,0 +1,15 @@
+{
+  "id": "SudokuNX",
+  "title": "SudokuNX",
+  "author": "ZetaDesigns",
+  "description": "A Sudoku Game for the Nintendo Switch",
+  "details": "SudokuNX is an open-source Sudoku game for the Nintendo Switch.\n\nThis was actually my first project with SDL2.\n\nFeatures:\n- create random Sudoku\n- detect when Sudoku is solved\n\nTo-Do:\n- Touchscreen input\n- Difficulties\n\nIf you encounter any Issues or have feature requests feel free to open an Issue on the repository!\n\nSpecial Thanks to @Doodil who helped me a lot with the generator!",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/ZetaDesigns/SudokuNX/releases",
+  "binary": "switch/SudokuNX/SudokuNX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

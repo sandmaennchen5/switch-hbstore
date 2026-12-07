@@ -1,0 +1,15 @@
+{
+  "id": "SwitchPresence-Rewritten",
+  "title": "SwitchPresence-Rewritten",
+  "author": "SunTheCourier",
+  "description": "Discord rich presence switch",
+  "details": "Change your Discord rich presence to your currently playing Nintendo Switch game! Concept taken from SwitchPresence by Random\n\nSetup\n\nGeneral switch setup can be found here : https://switch.homebrew.guide\n\nSimply Create an application at the Discord Developer Portal call your application Nintendo Switch or whatever you would like and then enter your client ID and switch's IP into the SwitchPresence client!\n\nYou can also optionally dump game icons using a helper homebrew included in releases it will also give you the option to toggle the SwitchPresence sysmodule!\nAfter you have dumped the icons you can bulk upload them to your Discord Developer Application under Rich Presence->Art Assets you can upload them with the name given to them on dump or optionally upload your own icon and set the SwitchPresence client to load that icon using the name of the custom icon.\n\nTechnical Info\n\nThe protocol for the sysmodule is a very simple struct sent via TCP\n\nstruct titlepacket\n{\n    u32 magic; //Padded to 8 bytes by the compiler\n    u64 tid;\n    char name[512];\n};\n\nPlease note that magic is padded to 8 bytes which can be read into a u64 if wanted\nThe Packet is sent about every 5 seconds to the client from the server (in this case the switch).\nIf a client is not connect it will not send anything.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/SunTheCourier/SwitchPresence-Rewritten/releases",
+  "binary": "switch/switchpresence-rewritten/SwitchPresence-Rewritten-Manager.nro",
+  "appCreated": "27/07/2020",
+  "channels": [
+    "4tu"
+  ]
+}

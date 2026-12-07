@@ -1,0 +1,15 @@
+{
+  "id": "avp",
+  "title": "Alien-vs.-Predator-Gold-Switch",
+  "author": "M4xw, (c) 1999-2000 Rebellion",
+  "description": "Alien vs. Predator Gold port",
+  "details": "Introduction\n------------\n\nThis is an unofficial Nintendo Switch port of the Fox Interactive /\nRebellion Developments game, Aliens Versus Predator Gold.\n\nMore information can be found at the project homepage and the Discourse\nforum.\n\nhttp://icculus.org/avp/\nhttp://community.ioquake.org/c/avp\n\nNotes\n-----\nRequires the full game (AvP Gold or AvP 2000), both GOG or Steam work.\nIf you use AvP 2000, go there https://icculus.org/avp/files/etc/ and download english.txt, rename it to language.txt and put it with the assets into the same Folder as the NRO.\n\nA correct setup will look like this:\n\n -language.txt\n -cd tracks.txt\n -AvP_Gold.nro\n -FMVs\n -fastfile\n -avp_rifs\n -avp_huds\n\nAll folders (but FMVs) must be lower case, also every file in every dir must be lower case.\n\n+ is Escape, - is Enter\n\nDon't forget to map joycon controls in the options, else you will not be able to do much ingame, also it currently renders in 1080p, so handheld text will look small.\n\nCredits\n-------\nThe original game is by Rebellion Developments.\n\nTim Beckmann, various code cleanup fixes\nChuck Mason, initial OpenAL implementation\n\nFor everything else, there's http://community.ioquake.org/c/avp",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/retronx-team/Alien-vs.-Predator-Gold-Switch/releases",
+  "binary": "switch/AvP_Gold/AvP_Gold.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

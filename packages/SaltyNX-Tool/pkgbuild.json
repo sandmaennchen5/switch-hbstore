@@ -1,0 +1,15 @@
+{
+  "id": "SaltyNX-Tool",
+  "title": "SaltyNX-Tool",
+  "author": "masagrator",
+  "description": "To manage SaltyNX functions",
+  "details": "To manage functions of this SaltyNX fork min. 0.2.0a\n\nTo use only in Applet mode. ",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/masagrator/SaltyNX-Tool/releases",
+  "binary": "switch/SaltyNX-Tool.nro",
+  "appCreated": "03/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

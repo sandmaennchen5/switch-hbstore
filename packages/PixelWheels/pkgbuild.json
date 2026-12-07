@@ -1,0 +1,15 @@
+{
+  "id": "PixelWheels",
+  "title": "Pixel Wheels",
+  "author": "TheLogicMaster",
+  "description": "A top-down retro racing game",
+  "details": "Pixel Wheels is a top-down retro racing game made with LibGDX. It features multiple tracks and vehicles. And various bonus and weapons to help you get to the finish line first!\n\nRace for the first place on various tracks. Pick up bonuses to boost your position or slow down competitors!\n\nPorted by TheLogicMaster using SwitchGDX\nGame Developer: Aurélien Gâteau",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/pixelwheels-switchgdx",
+  "binary": "switch/pixelwheels.nro",
+  "appCreated": "28/08/2022",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "botw-unexplored",
+  "title": "BotW Unxplored",
+  "author": "lud99",
+  "description": "View unfound koroks and shrines in BotW",
+  "details": "Easily view what hasn't been discovered in your Breath of the Wild savefile on your Switch.\n\nThe korok seeds that haven't been collected and the locations that are left to visit are shown on a map, where it's easy to see koroks or locations you've missed. You can also see shrines, hinoxes, taluses and moldugas too.\n\n- Use the analog sticks or the touch screen to move around.\n- Press X to open the legend and use either the touch screen or the D-pad to navigate the menu (note that the analog sticks won't work here)\n- Tap a korok to see a guide on how to find it. You can press B to manually mark it as complete. This is useful if you're using the app while playing BotW, as the app won't be able to load your latest savefile in that case. The koroks you've marked as found will be removed once the savefile is able to be loaded it again, so don't worry if you wrongly marked a korok as found.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/lud99/botw-unexplored/releases/",
+  "binary": "switch/botw-unexplored/botw-unexplored.nro",
+  "appCreated": "26/04/2021",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/CapiYTB/Switch-Code-Pin/releases/download/SwitchHomebrew/SwitchPin.zip",
+    "version": "Homebrew"
+  },
+  "install": [
+    {
+      "from": "SwitchPin/",
+      "to": "/"
+    }
+  ]
+}

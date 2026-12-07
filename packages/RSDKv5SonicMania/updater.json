@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Kijijims",
+    "repo": "RSDKv5-Switch-Setup",
+    "asset": "RSDKv5U.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/RSDKv5SonicMania/RSDKv5U.nro"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "easypower",
+  "title": "EasyPower",
+  "author": "klockee",
+  "description": "A quick utility to reboot the Nintendo Switch",
+  "details": "A quick utility to reboot the Nintendo Switch - load the .nro through hbmenu or any other method to reboot the console immediately.",
+  "category": "tool",
+  "license": ".",
+  "homepage": "https://github.com/klockee/EasyPower/releases",
+  "binary": "switch/Easypower/EasyPower.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

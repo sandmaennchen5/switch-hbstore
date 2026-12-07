@@ -1,0 +1,15 @@
+{
+  "id": "bbloc",
+  "title": "bbloc",
+  "author": "Romain337",
+  "description": "A text and code editor.",
+  "details": "A text editor which work with a command prompt.\n\nYou open the prompt by using a keystroke (\"ctrl+shift+space\", with AZERTY layout), and type the command you want, like \"open [file_path]\", \"save [file_path]\". You can use the \"tab\" key to auto-complete commands and most arguments.\n\nThe UI tints and dimension can be altered by modifying variables using the prompt.\n\nWhen the prompt is not open, the text goes into the buffer.\n\nPlease check the README file on github to know how it work in details. \n\n",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/notnotme/bbloc/tree/nintendo_switch",
+  "binary": "switch/bbloc/bbloc.nro",
+  "appCreated": "17/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

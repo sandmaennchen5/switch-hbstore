@@ -1,0 +1,15 @@
+{
+  "id": "pong",
+  "title": "Switch Pong",
+  "author": "Thekgg",
+  "description": "Pong",
+  "details": "Pong for the Nintendo Switch written using libnx.\n\nController 1 is the left bar, controller 2 is the right bar. Use the left stick to move.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/TheKgg/switch-pong",
+  "binary": "switch/Pong/Pong.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

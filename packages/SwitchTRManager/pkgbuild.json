@@ -1,0 +1,15 @@
+{
+  "id": "SwitchTRManager",
+  "title": "SwitchTR Manager",
+  "author": "miyqwx",
+  "description": "Türkçe arayüz / Turkish UI for Switch",
+  "details": "[TR] Nintendo Switch'in sistem arayüzünü Türkçe yapar. Ana menü, Sistem Ayarları, hızlı ayarlar ve hata ekranları Türkçe görünür. Uygulama Türkçe yamayı GitHub'dan indirir, konsolunun bölgesini algılayıp uygun paketi (Avrupa/Amerika) kurar ve yeni sürüm çıktığında günceller.\n- Otomatik ve manuel kurulum\n- SD karttan internetsiz kurulum\n- Tek tuşla kaldırma\n- NAND'e yazmaz, Atmosphère LayeredFS ile çalışır\nGereksinim: Atmosphère, sistem 20.0.0-23.0.1, sistem dili İngilizce.\n\n[EN] Turns the Nintendo Switch system interface Turkish: home menu, System Settings, quick settings and error screens. Downloads the Turkish patch from GitHub, detects your console region, installs the matching package (Europe/Americas) and keeps it updated.\n- Automatic and manual install\n- Offline install from SD card\n- One-tap removal\n- No NAND writes, uses Atmosphère LayeredFS\nRequires: Atmosphère, system 20.0.0-23.0.1, system language English.\n\nAI use: Co-written with AI. AI also used for: icon/banner art, description text.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/miyqwx-dev/SwitchTR-Manager",
+  "binary": "switch/SwitchTR-Manager/SwitchTR-Manager.nro",
+  "appCreated": "17/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

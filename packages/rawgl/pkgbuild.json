@@ -1,0 +1,15 @@
+{
+  "id": "rawgl",
+  "title": "rawgl",
+  "author": "usineur",
+  "description": "Another World game",
+  "details": "rawgl is a re-implementation of the engine used in the game Another World.\n\n3DO version is also compatible. Replace datafiles of the DOS version if wanted.\nAnniversaries editions are not supported in this release.\n\nSee Source page for more info and controls.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/usineur/rawgl/releases",
+  "binary": "switch/rawgl/rawgl.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

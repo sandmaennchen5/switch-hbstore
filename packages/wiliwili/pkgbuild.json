@@ -1,0 +1,15 @@
+{
+  "id": "wiliwili",
+  "title": "wiliwili",
+  "author": "xfangfang",
+  "description": "Yet another Bilibili client",
+  "details": "wiliwili is an Unofficial 3rd party Bilibili client, which provides switch users with the possibility to watch videos from Bilibili.\n\nBilibili is a video website mainly for Chinese users, so the default language setting is Chinese.\n\nBecause of copyright issues, videos refreshed using this app are different in different regions of the world.\n",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/xfangfang/wiliwili/releases",
+  "binary": "switch/wiliwili/wiliwili.nro",
+  "appCreated": "24/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

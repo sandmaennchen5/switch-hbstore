@@ -1,0 +1,15 @@
+{
+  "id": "eBookReaderSwitch",
+  "title": "eBookReaderSwitch",
+  "author": "SeanOMik",
+  "description": "ebook / pdf reader",
+  "details": "This is a project I've recently just started working on again. Currently its using MuPDF as its backend. Currently only most pdf files work.\n\nCurrent State:\n\nIt finally works!\nSo far, only MOST of the PDF files I've tested works.\nJust about ALL of the code isn't even mine but taken from an old commit of NX-Shell.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/SeanOMik/eBookReaderSwitch/releases",
+  "binary": "switch/eBookReaderSwitch/eBookReaderSwitch-0.4.0.nro",
+  "appCreated": "04/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

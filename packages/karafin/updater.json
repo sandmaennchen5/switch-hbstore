@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Doomtrain14",
+    "repo": "karafin",
+    "asset": "karafin.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/karafin/karafin.nro"
+    }
+  ]
+}

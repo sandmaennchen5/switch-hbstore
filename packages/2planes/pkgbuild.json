@@ -1,0 +1,15 @@
+{
+  "id": "2planes",
+  "title": "2 Planes",
+  "author": "mactec0",
+  "description": "homebrew game",
+  "details": "Nintendo Switch homebrew game",
+  "category": "game",
+  "license": "none",
+  "homepage": "https://github.com/mactec0/2Planes_SWITCH/releases",
+  "binary": "switch/2planes/2PlanesSwitch.nro",
+  "appCreated": "12/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

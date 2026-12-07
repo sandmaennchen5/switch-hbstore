@@ -1,0 +1,15 @@
+{
+  "id": "Clock-Time",
+  "title": "Clock-Time",
+  "author": "TRY",
+  "description": "Yet another clock app",
+  "details": "The Switch Clock app, light n' dark mode yeahh !\n\nCommands\nPress Plus to quit and tap the screen to change mode, beetween dark and bright\n\nInstructions\nPut the .nro file wherever you want just don't run it in appelet mode, use R and run a game to go into non appelt mode hbmenu\n\nMade with LÖVE",
+  "category": "demo",
+  "license": "n/a",
+  "homepage": "https://github.com/neoneopuooui/Clock-Time",
+  "binary": "switch/Clock-Time/clocktime.nro",
+  "appCreated": "11/02/2025",
+  "channels": [
+    "4tu"
+  ]
+}

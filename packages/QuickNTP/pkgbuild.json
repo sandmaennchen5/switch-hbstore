@@ -1,0 +1,15 @@
+{
+  "id": "QuickNTP",
+  "title": "QuickNTP",
+  "author": "nedex",
+  "description": "A Tesla plugin for Nintendo Switch to sync time with NTP servers",
+  "details": "THIS HOMEBREW REQUIRES THE TESLA MENU AND OVERLAY INSTALLED: \n\nhttps://apps.fortheusers.org/switch/Tesla-menu\nhttps://hb-app.store/switch/nx-ovlloader\n\nSyncs the Nintendo Switch time with a list of NTP Servers.\n\nWhen using a custom DNS (or a limited connection), it might not be possible to update your clock using Nintendo servers, causing the Switch to get out of sync easily.\nWith this Tesla plugin, you can now quickly update your clock using your custom NTP servers with the touch of a button.\n\nFeatures\n\n- Update the time by selecting from a list of servers (customizable!)\n- Show the current offset compared to the selected server\n- Set the internal network time to the time set by the user in system settings (time traveling, yay!)\n\nNotes\n\n- When using this application, make sure the \"Synchronize Clock via Internet\" option is enabled in System settings since this program changes the \"Network clock\".\n- Also, don't send a lot of requests: NTP servers should be requested in 36 hours intervals.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/nedex/QuickNTP/releases",
+  "binary": "none",
+  "appCreated": "29/11/2025",
+  "channels": [
+    "4tu"
+  ]
+}

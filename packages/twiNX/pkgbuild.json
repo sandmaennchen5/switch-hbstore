@@ -1,0 +1,15 @@
+{
+  "id": "twiNX",
+  "title": "twiNX",
+  "author": "HiroshiYamauchi",
+  "description": "Twitch client for Nintendo Switch",
+  "details": "twiNX is an independent Twitch client built specifically for the Nintendo Switch. It combines native playback, Twitch browsing and interactive chat in an interface designed around Joy-Con, Pro Controller and touchscreen use in handheld, tabletop and television play.\n\nVersion 0.9.0 introduces an automatic smartphone-style portrait experience and embedded-player stream resolution that avoids Twitch's generic commercial-break presentation in supported streams.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/DomazinUS/twiNX",
+  "binary": "switch/twiNX/twiNX.nro",
+  "appCreated": "03/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

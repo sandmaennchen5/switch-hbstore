@@ -1,0 +1,15 @@
+{
+  "id": "Apollo",
+  "title": "Apollo",
+  "author": "evo-brut3",
+  "description": "File Explorer for the Nintendo Switch",
+  "details": "Apollo is a File Explorer Homebrew for the Nintendo Switch. Its goal is to be the most convenient and reliable method to manage console's files.\nFollowing the NX Homebrew Scene trend its name comes from Apollo - one of the Olympian deities, who is i.a. a god of music, truth, knowledge and protection of young.\nIt is also a reference to Apollo 11 - a spaceflight mission which allowed people to walk on the Moon.\nApollo is my first homebrew project, I hope you'll like it.\n\nOverview\n\nApollo's current features are:\n\n- Graphical User Interface: Minimalist design which is based on default hbmenu and official home menu esthetic.\n- Selecting items: A simple but mandatory feature.\n- Copying files and directories: Before doing so, application checks whether user is trying to overwrite currently existing files or directories and then asks about overwriting them.\n- Recursive directory deletion: It allows for complete deletion of directories' content and obviously for file deletion.\n- Renaming files and directories: Speaks for itself.\n- Sorting items: Alphabetically or reversed.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/evo-brut3/Apollo/releases",
+  "binary": "switch/Apollo/Apollo_0.1.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

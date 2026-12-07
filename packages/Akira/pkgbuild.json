@@ -1,0 +1,15 @@
+{
+  "id": "Akira",
+  "title": "Akira",
+  "author": "xlanor",
+  "description": "GUI for chiaki-ng",
+  "details": "PS Remote Play GUI based on chiaki-ng",
+  "category": "_misc",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/xlanor/akira",
+  "binary": "switch/akira.nro",
+  "appCreated": "09/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

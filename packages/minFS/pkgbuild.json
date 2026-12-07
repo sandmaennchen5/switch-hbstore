@@ -1,0 +1,14 @@
+{
+  "id": "minFS",
+  "title": "minFS",
+  "author": "minbbb",
+  "description": "Browser-based file manager",
+  "details": "A browser-based file manager for the Nintendo Switch. minFS runs a small HTTP server on the console so you can browse the SD card from a PC browser.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/901",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/minbbb/minFS",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/minFS/minFS.nro"
+}

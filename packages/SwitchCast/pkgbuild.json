@@ -1,0 +1,15 @@
+{
+  "id": "SwitchCast",
+  "title": "SwitchCast",
+  "author": "Butt_Fartington",
+  "description": "Cast your screen to a Chromecast",
+  "details": "In this modified version of SysDVR you can select a Chromecast on the network and cast natively.   No audio for now to Prioritize Low latency.  Also has a USB dock mode and a companion Pi zero 2 W iso for a low latency USB dock.  FYI, Needs good WIFI for both the Switch and Cast reciever for best experience.   Thanks for checking this out!",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Butt-Fartington/SwitchCast",
+  "binary": "switch/SwitchCast.nro",
+  "appCreated": "30/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Mod_Manager",
+  "title": "Mod-Manager",
+  "author": "Syzygye",
+  "description": "LayeredFS \"mods\" folders manager.",
+  "details": "Enable and disable LayeredFS mods quickly.\n\nCompatible with Atmosphere and Sxos.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Syzygye/Mod-Manager/releases",
+  "binary": "switch/Mod_Manager/Mod_Manager_0.3.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

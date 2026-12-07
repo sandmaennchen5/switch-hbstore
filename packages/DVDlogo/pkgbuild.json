@@ -1,0 +1,15 @@
+{
+  "id": "DVDlogo",
+  "title": "DVDLogo",
+  "author": "simontime",
+  "description": "A bouncing DVD logo screensaver for Switch.",
+  "details": "\nA bouncing DVD logo screensaver for Switch.\n\n\n\nnothing else.\n",
+  "category": "n/a",
+  "license": "n/a",
+  "homepage": "https://github.com/simontime/DVDLogo/releases",
+  "binary": "switch/DVDlogo/DVDLogo.nro",
+  "appCreated": "15/05/2022",
+  "channels": [
+    "4tu"
+  ]
+}

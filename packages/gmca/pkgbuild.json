@@ -1,0 +1,14 @@
+{
+  "id": "gmca",
+  "title": "GMCA – Gamepad Media Center Aggregator",
+  "author": "thcolin",
+  "description": "Gamepad-optimierter Medienplayer für Plex, Jellyfin, Emby und Stremio.",
+  "details": "GMCA bündelt Plex, Jellyfin, Emby und Stremio auf der Nintendo Switch. Es unterstützt mehrere Server und Profile, direkte Wiedergabe, Transkodierung, Untertitel und Offline-Downloads. Auch WebDAV, FTP, SFTP und HTTP(S) werden unterstützt. Für die Videowiedergabe ist der Vollspeichermodus erforderlich.",
+  "category": "media",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/thcolin/gamepad-media-center-aggregator",
+  "binary": "switch/GMCA.nro",
+  "channels": [
+    "stable"
+  ]
+}

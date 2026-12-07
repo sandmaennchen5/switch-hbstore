@@ -1,0 +1,15 @@
+{
+  "id": "Amiiswap",
+  "title": "AmiiSwap",
+  "author": "FuryBaguette",
+  "description": "GUI Amiibo Manager",
+  "details": "THIS APP LACKS SUPPORT FOR THE LATEST FIRMWARES AND THE DEVELOPER HAS CEASED PROGRESS ON THIS HOMEBREW. FIRMWARES ARE SUPPORTED UPTO AND INCLUDING 8.1.\n\nMenus\n\nAmiibos: This menu is used to manage and use amiibos\nEmuiibo: Allows you to change emuiibo's state\nImages: Find, place, delete images used for amiibo icons\nSelected amiibo: Shows the currently activated amiibo and some info\nUser Manual: Basicly this readme inside AmiiSwap\nAbout: Information about AmiiSwap\nAdding Categories and Managing Amiibos\nGo to the Amiibos menu in the main menu of AmiiSwap\nPress X to add a new category -> Enter a name\nPress Y to manage selected category's amiibos\nWhen managing amiibos, simply click on amiibos to add/remove them from the category\n\nHow to use\n\nGo to the Amiibos menu in the main menu of AmiiSwap\nSelect a category then a amiibo, from here press A to use the amiibo or press X to toggle Random UUID\nIf you want to use emuiibo combos for emulation, quit here and use emuiibo normaly. OR\nGo to the Emuiibo menu in the main menu of AmiiSwap\nSelect Enable to have emulation activated all the time, Enable once to emulate only once, Disable to use original combo system\n\nHow to navigate\n\nUse the dpad or the left stick to navigate menus, right stick to navigate faster.\nUse A to select\nUse B to go back\nUse X to add a new game in the Amiibos menu\nUse Y to manage amiibos of a selected category",
+  "category": "legacy",
+  "license": "GPLv3",
+  "homepage": "https://github.com/FuryBaguette/AmiiSwap/releases",
+  "binary": "switch/AmiiSwap/AmiiSwap.nro",
+  "appCreated": "19/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

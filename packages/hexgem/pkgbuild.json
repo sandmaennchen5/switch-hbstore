@@ -1,0 +1,15 @@
+{
+  "id": "hexgem",
+  "title": "Hexgem",
+  "author": "carstene1ns",
+  "description": "A puzzlgame",
+  "details": "Hi, this is the first release of HEXGEM, a board game.\n\nSwitch gems to get 3 or more in a row. Get as much points as possible before the time runs out.\n\nControls\n\nTouch = Select gem\nDrag = Switch gems\nMINUS = Back, Close\n\nINFO : https://gbatemp.net/threads/hexgem-board-game.512540/",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/carstene1ns/hexgem",
+  "binary": "switch/hexgem/hexgem.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

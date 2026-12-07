@@ -1,0 +1,15 @@
+{
+  "id": "BackupNX",
+  "title": "BackupNX",
+  "author": "SegFault42",
+  "description": "backup files in cloud",
+  "details": "This tool allows you to backup anything from your switch to the cloud , currently supports Dropbox , by editing the included cred.sjon file with your API key.\nVgedit by vgmoose available on this appstore can be used to edit the json from your switch.\n",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/SegFault42/BackupNX/releases",
+  "binary": "switch/BackupNX/BackupNX.nro",
+  "appCreated": "11/07/2019",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "switchstrobe",
+  "title": "SwitchStrobe",
+  "author": "WompaStompa",
+  "description": "Just a very basic edit of switchbrew's simplegfx example.",
+  "details": "Custom Colors:\nRead the readme.txt in the zip for how to format colors.txt.\nColor list: {first color in file, second color, third, ... , last color in file} (wraps in both directions)\nColor 1 starts as First Color, color 2 starts as Last Color.\nScreen alternates colors every 10th frame, but you can change this.\nYou CAN NOT change the relative brightness of each color from within the app.\n\nI haven't put a limit on how many colors you can use, let me know when this becomes an issue.\nGeneric Colors:\nColor list: {Black, Red, Green, Yellow, Blue, Magenta, Cyan, White} (wraps in both directions)\nColor 1 starts as black, color 2 starts as white.\nScreen alternates colors every 10th frame, but you can change this.\nYou CAN change the relative brightness of each color from within the app.\n\nKeybinds:\nButton\tFunction\tUsefulness\nPlus (+)\tGo back to HBMenu\tAll\nDpad Up (▲)\tIncrease number of frames between color swaps (maxes out at 60)\tAll\nDpad Down (▼)\tDecrease number of frames between color swaps (bottoms out at 1)\tAll\nMinus (-)\tReset number of frames between color swaps to 10\tAll\nA\tCycle color 1 right through color list\tAll\nY\tCycle color 1 left through color list\tAll\nX\tCycle color 2 right through color list\tAll\nB\tCycle color 2 left through color list\tAll\nR\tIncrease color 1 brightness\tGeneric Colors Only\nZR\tDecrease color 1 brightness\tGeneric Colors Only\nDpad Right (►)\tReset color 1 brightness to full\tGeneric Colors Only\nL\tIncrease color 2 brightness\tGeneric Colors Only\nZL\tDecrease color 2 brightness\tGeneric Colors Only\nDpad Left (◄)\tReset color 1 brightness to full\tGeneric Colors Only\n",
+  "category": "_misc",
+  "license": "n/a",
+  "homepage": "https://github.com/WompaStompa/SwitchStrobe/releases",
+  "binary": "switch/switchstrobe/SwitchStrobe.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

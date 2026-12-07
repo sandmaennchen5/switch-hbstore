@@ -1,0 +1,15 @@
+{
+  "id": "SpotifySwitchRemote",
+  "title": "Spotify Switch Remote",
+  "author": "David Abejon",
+  "description": "Control your Spotify playback",
+  "details": "Display and control your Spotify playback from your Nintendo Switch!\n\n- Real-time playback state (track, artist, album art)\n- Artist panel — photo, genres, followers, popularity\n- Album panel — thumbnail, type, release year, track count, label\n- Play / pause, previous and next controls\n- OAuth 2.0 PKCE login flow via QR code (no credentials stored in plaintext)\n- Auto token refresh in the background",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/davidabejon/spotify-switch-remote",
+  "binary": "switch/SpotifySwitchRemote/spotify-switch.nro",
+  "appCreated": "06/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

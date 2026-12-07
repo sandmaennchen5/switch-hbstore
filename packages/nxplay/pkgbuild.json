@@ -1,0 +1,15 @@
+{
+  "id": "nxplay",
+  "title": "NXPlay",
+  "author": "XorTroll",
+  "description": "Media Player",
+  "details": "Beta Release\n\nPlace MP3, WAV, OGG, MOD or FLAC audios at sdmc:/switch/nxplay and enjoy!\n\nControls info is on the app itself.\n\n\nI'm working on a ffmpeg port to make videos also available, may take some time as ffmpeg is so big.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/XorTroll/NXPlay",
+  "binary": "switch/nxplay/NXPlay.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

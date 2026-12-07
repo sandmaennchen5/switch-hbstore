@@ -1,0 +1,15 @@
+{
+  "id": "ovlSysmodule",
+  "title": "ovl-sysmodule",
+  "author": "WerWolv",
+  "description": "A sysmodule selector for Tesla",
+  "details": "A Tesla overlay that allows you to toggle sysmodules on the fly",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/WerWolv/ovl-sysmodules/releases",
+  "binary": "none",
+  "appCreated": "17/03/2023",
+  "channels": [
+    "4tu"
+  ]
+}

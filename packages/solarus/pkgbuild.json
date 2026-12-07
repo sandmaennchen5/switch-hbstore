@@ -1,0 +1,15 @@
+{
+  "id": "solarus",
+  "title": "Mystery of Solarus DX",
+  "author": "capsterx carstene1ns",
+  "description": "Fanmade Legend of Zelda game",
+  "details": "This is my port of solarus engine to the nintendo switch\n\n\nI did not find a prebuilt Plutonium or lua, so i included these in the source tree for convience.\n\nI took some code from https://github.com/carstene1ns/solarus-engine but have since modified it quite a bit also upgrading it to 1.6.4.\n\nI basically have the code for the switch ignoring the sdl axis movement and any of the joypad buttons that are directional and instead fake them as keyboard directions. Dont know if that's the best way to go about it, but it works.\n\nThe - key is mapped to 'escape' so you can actually exit the game\n\nhttps://github.com/capsterx/solarus#about-solarus",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/capsterx/solarus/releases/",
+  "binary": "switch/games/MysteryOfSolarusDX.nro",
+  "appCreated": "22/02/2021",
+  "channels": [
+    "4tu"
+  ]
+}

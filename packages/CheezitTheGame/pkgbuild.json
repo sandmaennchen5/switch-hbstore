@@ -1,0 +1,15 @@
+{
+  "id": "CheezitTheGame",
+  "title": "Cheez-itTheGame",
+  "author": "Diflic",
+  "description": "You Win or You Lose",
+  "details": "Recognized by the official Cheez-it. Cheez-it The Game is silly and quite funny. Just a silly little game created to entertain. After all, the creator \"Diflic\" is infatuated with Cheez-its he was dying to make some sort of project.\n\nInspiring Millions , and Changing lives.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Diflic/CheezitTheGame",
+  "binary": "switch/CheezitTheGame/CheezitTheGame.nro",
+  "appCreated": "08/10/2023",
+  "channels": [
+    "4tu"
+  ]
+}

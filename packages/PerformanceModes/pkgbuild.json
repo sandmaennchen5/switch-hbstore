@@ -1,0 +1,13 @@
+{
+  "id": "PerformanceModes",
+  "title": "Performance Modes",
+  "author": "Retrotendo",
+  "description": "Ultrahand profile switcher Horizon OC",
+  "details": "Performance Modes is an Ultrahand package for Horizon OC that switches between two complete setups: OC Mode for your normal overclock/performance profile and Battery Mode for a stock-clock undervolting profile focused on battery life.\n\nIt saves and restores the complete Horizon OC config.ini and hoc.kip for each mode, including per-game Horizon clock profiles. Optional ReverseNX-RT settings are switched with the selected mode as well. The outgoing profile is saved automatically before the other profile is loaded, then CFW reboots automatically so the selected hoc.kip becomes active.\n\nBattery Mode is intended for users who already have a stable OC profile and want a separate efficiency profile using stock handheld clocks. The package does not ship fixed OC/UV values; each console must be stability-tested individually.\n\nRequires Ultrahand Overlay and Horizon OC. ReverseNX-RT is optional.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1024",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/retrotendo/Ultrahand-Performance-Modes",
+  "channels": [
+    "4tu"
+  ]
+}

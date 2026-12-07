@@ -1,0 +1,14 @@
+{
+  "id": "IPTVPlayerMG",
+  "title": "IPTV Player MG",
+  "author": "muratgokce",
+  "description": "Live TV, movies and series from IPTV",
+  "details": "IPTV Player plays the live channels, movies and series of your own IPTV subscription: Xtream Codes API accounts and M3U / M3U8 playlists. It comes with no channels, playlists or accounts.\n\nPrivacy: no analytics, no ads, no sign-up. Your login stays on your SD card and goes only to your provider.\n\nA fork of TsVitch (giovannimirulla) with the Xtream movies and series work of ratk. It adds:\n- Movie and series pages with plot, cast, trailers and resume\n- Discover tab: trending, genres and collections via TMDB\n- Seasons and episodes with watched marks, auto next episode\n- Poster grids with ratings, sorting and search\n- Now / next guide, audio and subtitle tracks, playback speed\n- Downloads with pause and resume\n- English, Turkish, Italian and Brazilian Portuguese\n\nFiles: sdmc:/switch/iptv-player/. TsVitch settings, favorites and history are copied at the first start. Use it only with services and content you are allowed to watch. Uses the TMDB API but is not endorsed or certified by TMDB.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/967",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/murat303/iptv-player",
+  "binary": "switch/iptv-player/iptv-player.nro",
+  "channels": [
+    "4tu"
+  ]
+}

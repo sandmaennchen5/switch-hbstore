@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "etonedemid",
+    "repo": "lakka-installer-nx",
+    "asset": "lakka-install-nx.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/lakkainstaller/lakka-install-nx.nro"
+    }
+  ]
+}

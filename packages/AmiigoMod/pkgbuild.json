@@ -1,0 +1,15 @@
+{
+  "id": "AmiigoMod",
+  "title": "AmiigoMod",
+  "author": "StarDustCFW",
+  "description": "GUI for Emuiibo",
+  "details": "A GUI for Emuiibo. The Emuiibo sysmodule is required in order to use Amiigo.\n\nControls\nUp / Down on D-pad to move up and down the list.\n\nA to select a Amiibo from the list.\n\nX toggles emulation state.\n\nY moves on to the next Amiibo.\n\nB backs out of the Amiibo series if one is selected in Amiibo Maker.\n\nLeft stick pressed down (like a button) delete an Amiibo\n\nLeft or Right on the D-pad will change which menu is currently selected (used for swapping between the Amiibo list and Amiigo Maker).\n\nYou can also use the touch screen to select an Amiibo by tapping on a item in the list, tapping the emulation status rectangle will toggle the emulation state, and tapping the currently selected Amiibo on the top rectangle will move on to the next Amiibo. Tapping on the right hand list options will change the menu or exit from the app.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/StarDustCFW/Amiigo/releases",
+  "binary": "switch/AmiigoMod/Amiigo.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

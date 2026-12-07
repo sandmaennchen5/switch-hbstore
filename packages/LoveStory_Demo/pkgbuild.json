@@ -1,0 +1,15 @@
+{
+  "id": "LoveStory_Demo",
+  "title": "Love Story (demo)",
+  "author": "Shrike",
+  "description": "A VisualNovel Library for LovePotion",
+  "details": "LoveStory is a VisualNovel library for LovePotion on the Nintendo Switch.\n\nLoveStory’s purpose is to simplify the creation of VisualNovels as well as the integration of a simple to use DialogueSystem for story driven games for Nintendo Switch.\nTo write your own VisualNovels I reccomend to download the demo-game and edit novel.lua to your needs.\nYou can find a full documentation of how to use LoveStory in the LoveStory_Documentation.pdf attached to this download.\n\nFeatures of LoveStory:\n\nEasy to use dialogue implementation for the creation of VisualNovels or other story-driven games\nNo fancy programming skills needed to create VisualNovels with the help of this library \nChangeable character pictures for emotions and clothing-sets\nDecision making for complex story-lines and multiple endings\nTwo characters can be shown the same time\nComplete touch-support for easy game control\nDialogue boxes can be hidden with touch-swipe or joycon-input\nSound and music support: You are able to create full dubbed versions of your in-game conversations\nEasy managing of multiple characters thanks to character-classes\nSpecial character-screen when holding the switch in portrait-mode, with a big picture and more character information shown (Currently not working: Use R-Button)\nYou are able to show a background image with or without your characters in front and easily change it anytime\nSkip all the current dialogue with only holding down the LZ-key (shoulder-button)\nFuture Updates: If the community has wishes for future improvements or features I will try to implement them in one of the next versions",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://gbatemp.net/threads/lovestory-a-visualnovel-library-for-lovepotion.509152/",
+  "binary": "switch/LoveStory_Demo/LoveStory_Demo.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

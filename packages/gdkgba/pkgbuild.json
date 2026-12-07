@@ -1,0 +1,15 @@
+{
+  "id": "gdkgba",
+  "title": "gdkGBA",
+  "author": "jakibaki",
+  "description": "Discontinued GBA emulator",
+  "details": "To set up I strongly recommend putting the original gba_bios.bin in sd:/switch/gba_bios.bin!\n\nAfter that put the roms into sd:/switch/roms/ and start the homebrew.\n\nAs soon as retroarch gets updated for 5.0 this will instantly become obsolete!\n\nMore info : https://gbatemp.net/threads/gameboy-advance-emulator-port-gdkgba-works-on-5-0.504186/",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://github.com/jakibaki/gdkGBA",
+  "binary": "switch/gdkGBA.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

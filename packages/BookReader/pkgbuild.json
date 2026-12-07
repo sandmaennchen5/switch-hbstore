@@ -1,0 +1,15 @@
+{
+  "id": "BookReader",
+  "title": "BookReader",
+  "author": "DigitalVlad",
+  "description": "Offline ebook reader for Nintendo Switch",
+  "details": "BookReader is an offline ebook and comic reader for Nintendo Switch homebrew.\nIt supports PDF, EPUB, TXT, FB2, HTML, HTM, CBZ and Markdown files.\nFeatures include Joy-Con and touchscreen controls, portrait and landscape modes,\nPDF zoom and pan, EPUB chapters, reading progress, favorites, recent books,\nLight, Sepia and Dark themes, and persistent reading settings.",
+  "category": "_misc",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/DigitalVlad/BookReader-for-Nintendo-Switch",
+  "binary": "switch/BookReader/BookReader_v2.nro",
+  "appCreated": "19/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

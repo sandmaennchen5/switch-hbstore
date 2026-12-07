@@ -1,0 +1,15 @@
+{
+  "id": "Connect-4-Dual-Edition",
+  "title": "Connect-4-Dual-Edition",
+  "author": "LiquidFenrir",
+  "description": "Connect 4 with a twist",
+  "details": "This is a normal game of Connect 4, for 2 players on Nintendo Switch (hold the joy-cons sideways!) but with a twist!\nStart a game with L3/R3 or press L/R (depending on who starts) to toggle between normal and pop-out mode, where you remove the bottom piece of a column and make all the ones above fall one rank!\nThis should add another layer of strategy to the game, making it ten times more fun! No more ties, once the grid is full, carefully drop down columns and try to win!\nUse the dpad/abxy buttons to select the column to drop your piece, and L3/R3 to validate your action, starting the other player's turn.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/LiquidFenrir/Connect-4-Dual-Edition/releases",
+  "binary": "switch/Connect-4-Dual-Edition/Connect-4-Dual-Edition.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

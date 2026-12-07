@@ -1,0 +1,15 @@
+{
+  "id": "TsVitch",
+  "title": "TsVitch",
+  "author": "giovannimirulla",
+  "description": "TV finally on Switch",
+  "details": "This app turns your Nintendo Switch into a powerful multimedia streaming device. With a user-friendly interface and extensive customization options, you can easily access and enjoy your favorite IPTV channels.\n\nMultimedia Streaming: Stream IPTV channels directly on your Nintendo Switch with support for M3U playlists.\nOptimized UI: User interface designed for the Nintendo Switch touchscreen and Joy-Con controls.\nDefault Playlist: Includes a preloaded playlist sourced from the Free-TV/IPTV repository.\nDisclaimers\n\nLegal Compliance: The app does not host or provide IPTV content. Users must ensure their playlists comply with local laws.\nEducational Purpose: Provided 'as-is' without warranties. The author disclaims responsibility for misuse or damages.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/giovannimirulla/TsVitch/",
+  "binary": "switch/TsVitch.nro",
+  "appCreated": "09/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

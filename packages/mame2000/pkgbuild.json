@@ -1,0 +1,15 @@
+{
+  "id": "mame2000",
+  "title": "MAME 2000",
+  "author": "Retroarch",
+  "description": "MAME Arcade Retroarch Core",
+  "details": "A very beta version of this core , games play from the SD card.\n\nScreen settings\nGame Saves\nButton Config\nAnalog input.",
+  "category": "emu",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/",
+  "binary": "switch/libretro_mame2000.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

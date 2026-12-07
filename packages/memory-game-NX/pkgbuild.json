@@ -1,0 +1,15 @@
+{
+  "id": "memory-game-NX",
+  "title": "Memory Game NX",
+  "author": "K3yn",
+  "description": "Memory Game",
+  "details": "A work in progress memory game.\n\ncard game in which all of the cards are laid face down on a surface and two cards are flipped face up over each turn. The object of the game is to turn over pairs of matching cards.\n\nFeatures :\n\n- Tactil\n- 1 only level atm.\nControls :\n\n- Touch : Reverse card.",
+  "category": "game",
+  "license": "none",
+  "homepage": "https://github.com/K3yn/memory-game-nx/releases",
+  "binary": "switch/memory_game_nx/memory_game_nx.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

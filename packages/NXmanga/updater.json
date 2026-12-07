@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "davidabejon",
+    "repo": "nxmanga",
+    "asset": "nxmanga.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/nxmanga.nro"
+    }
+  ]
+}

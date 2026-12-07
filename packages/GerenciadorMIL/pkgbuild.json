@@ -1,0 +1,15 @@
+{
+  "id": "GerenciadorMIL",
+  "title": "Gerenciador M.I.L.",
+  "author": "M.I.L. Traduções",
+  "description": "Baixar traduções para jogos",
+  "details": "Na homebrew vc vai encontrar;\nTraduções e Dublagens:\nModificações (Mods):\nCatálogo de Cheats: \nSave Games:",
+  "category": "tool",
+  "license": "All Rights Reserved",
+  "homepage": "https://github.com/nekkk/mil-manager",
+  "binary": "switch/GerenciadorMIL/mil_manager.nro",
+  "appCreated": "06/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

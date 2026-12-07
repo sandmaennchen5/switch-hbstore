@@ -1,0 +1,15 @@
+{
+  "id": "Brick-Game-9999-in-1",
+  "title": "Brick Game 9999-in-1",
+  "author": "Chrscool8",
+  "description": "Classic Brick Game",
+  "details": "What is it?\n- Inspired by a request, this native homebrew game aims to revive and remix the classic handheld game often known as \"Brick Game 9999-in-1\" or something similar. It's still quite early into development but it's going well!\n\nWhat Games Are Included/In Progress?\n- The Menu\n- Tetris\n- Snake\n- Racecar\n- Pong\n- Rowfiller\n- Rowsmash\n- HiOrLo\n\nWhat Games Are Planned?\n- Breakout\n- Vertical Shooter\n- And More...!\n\nWhat Modes and Features?\n- Classic Size Game Screen [ 10 x 20 ]\n- Remix Size Game Screen [ 20 x 20 ]\n- Rotatable Screen for Standard or Vertical Viewing\n- Music and Sound Effects\n- Hold Trigger for Fast\n- Scores and Highscores",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Chrscool8/Brick-Game-9999-in-1-for-Switch/releases",
+  "binary": "switch/Brick-Game-9999-in-1/Brick-Game-9999-in-1.nro",
+  "appCreated": "04/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

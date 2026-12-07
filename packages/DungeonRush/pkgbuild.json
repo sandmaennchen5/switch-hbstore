@@ -1,0 +1,15 @@
+{
+  "id": "DungeonRush",
+  "title": "DungeonRush",
+  "author": "abysphalt",
+  "description": "A game inspired by Snake",
+  "details": "A game inspired by Snake, in pure C with SDL2. My piece of work from C assignment. Hope you like it :)\n\nPress A to select. Please note that only 1 player mode is have been tested at the moment.\n\nUse the joycons DPAD to move left, right, up and down. Plus to pause during game Minus to exit (only when on the main menu). If you press Minus during games, it clears the stage..",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/abysphalt/nx-DungeonRush/releases",
+  "binary": "switch/DungeonRush/nx-DungeonRush.nro",
+  "appCreated": "15/07/2021",
+  "channels": [
+    "4tu"
+  ]
+}

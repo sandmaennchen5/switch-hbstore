@@ -1,0 +1,15 @@
+{
+  "id": "nxlaserplayer",
+  "title": "nx-laserplayer",
+  "author": "proconsule",
+  "description": "Nintendo Switch Player for Optical Disc",
+  "details": "Nintendo Switch Video Player for Optical Disc (CD/DVD/BD)",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/proconsule/nx-laserplayer",
+  "binary": "switch/nx-laserplayer/nx-laserplayer.nro",
+  "appCreated": "15/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

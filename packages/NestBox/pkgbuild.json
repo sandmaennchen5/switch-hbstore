@@ -1,0 +1,14 @@
+{
+  "id": "NestBox",
+  "title": "NestBox",
+  "author": "Matheus Nobre",
+  "description": "Pokémon HOME",
+  "details": "Um \"Pokémon HOME\" que roda dentro do próprio Nintendo Switch\nHomebrew, sem PC, sem nuvem — as caixas na tela do console.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/781",
+  "category": "advanced",
+  "license": "Apache v2",
+  "homepage": "https://github.com/mnnobre/NestBox",
+  "binary": "switch/nestbox.nro",
+  "channels": [
+    "4tu"
+  ]
+}

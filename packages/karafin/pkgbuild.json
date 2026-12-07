@@ -1,0 +1,14 @@
+{
+  "id": "karafin",
+  "title": "karafin",
+  "author": "doomtrain14",
+  "description": "Karafin is a Jellyfin client switch",
+  "details": "Karafin is a Jellyfin client for the Nintendo Switch, written in C++20. It runs as a homebrew .nro on Atmosphère and is built with current libnx for firmware 22.\n\nAI use: AI-assisted. AI also used for: icon/banner art.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1092",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Doomtrain14/karafin",
+  "binary": "switch/karafin/karafin.nro",
+  "channels": [
+    "4tu"
+  ]
+}

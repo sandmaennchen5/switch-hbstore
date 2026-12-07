@@ -1,0 +1,15 @@
+{
+  "id": "Payload-Launcher-Apple",
+  "title": "Payload-Launcher",
+  "author": "LordApple",
+  "description": "Allows users to reboot into payloads from SD",
+  "details": "To make payloads show up in the app, just add your payloads to sdmc:/payloads/ and the app should find them all. Thanks to SciresM For being a lawyer, and creating the reboot to payload code. and XorTroll For taking on too many projects, and creating Plutonium.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/LordApple/Payload-Launcher/releases",
+  "binary": "switch/PayloadLauncher/payload_launcher.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

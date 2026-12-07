@@ -1,0 +1,15 @@
+{
+  "id": "SimpleModManager",
+  "title": "SimpleModManager",
+  "author": "nadrino",
+  "description": "A Simple Game Mod Manager",
+  "details": "SimpleModManager is an homebrew app for the Nintendo Switch CFW : Atmosphere. It allows to manage your mods (via LayeredFS).\n\nAt the ROOT of your SDcard, there is a /mods/ folder.\n\nTree structure :\n\n/mods/<NameOfTheGame>/<NameOfTheMod>/<ModTreeStructureFromAtmosphereFolder>\n\nExample :\n\n /mods/The Legend of Zelda - Breath of the Wild/First Person View/titles/01007EF00011E000/romfs/Actor/Pack/GameRomCamera.sbactorpack",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/nadrino/SimpleModManager/releases",
+  "binary": "switch/SimpleModManager/SimpleModManager.nro",
+  "appCreated": "23/02/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "3DSCLI",
+  "title": "3DS-CLI",
+  "author": "cmdada",
+  "description": "Run RISCV Linux on Nintendo consoles!",
+  "details": "3DS-CLI boots a stock RV32 Linux 6.6 kernel with a glibc userspace off your SD card, using mini-rv32ima-mmu.\n\nControls:\nButton \tAction\nL / Y \tZoom out\nR / X \tZoom in\nZL \tToggle auto-follow cursor\nZR \tToggle font (8x8 / 5x7 compact)\nCircle Pad \tPan the viewport (turns off auto-follow)\nD-Pad \tArrow keys\nSTART \tQuit to the Homebrew Launcher\nSELECT \tOpen settings menu, it's pretty self explanatory\nKey \tAction\nSHF \tShift (uppercase)\n?#1 / #+= \tSymbol layers\nABC \tBack to letters\nCTL \tCtrl modifier. Tap CTL, then a letter\nTAB / ESC / ENT / DEL \tTab, escape, enter, backspace\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/782",
+  "category": "emu",
+  "license": "GPLv3",
+  "homepage": "https://github.com/cmdada/3DS-CLI/",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/3ds-cli.nro"
+}

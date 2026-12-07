@@ -1,0 +1,15 @@
+{
+  "id": "TotKUnexplored",
+  "title": "TotK Unexplored",
+  "author": "lud99",
+  "description": "View all unfound collectibles in TotK",
+  "details": "Easily view what hasn't been discovered in your Tears of the Kingdom savefile on your Nintendo Switch.\n\nMain Features\n18 types of collectibles can be tracked\nKoroks\nShrines\nLightroots\nCaves\nBubbuls\nWells\nChasms\nLocations\nHinoxes\nTaluses\nMoldugas\nFlux Constructs\nFroxes\nGleeoks\nSage's Wills\nOld Maps\nAddison Signs\nSchema Stones\nYiga Schematics\n\nLegend to easily toggle what collectibles to see and also to switch between showing missing, showing completed or showing all collectibles.\nObject info about collectibles. Name, position, and other info.\nScan a Qr Code with your phone to see an image of the map to look at while playing\n\"Korok paths\" are drawn so it is easy to find koroks that involve flower trails, races and transporting a lonely korok back to its friend.\nQuickly swap between the Depths, Surface and Sky layers",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/lud99/totk-unexplored",
+  "binary": "switch/totk-unexplored/totk-unexplored.nro",
+  "appCreated": "04/02/2026",
+  "channels": [
+    "4tu"
+  ]
+}

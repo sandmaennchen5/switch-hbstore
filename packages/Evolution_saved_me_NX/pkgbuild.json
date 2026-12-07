@@ -1,0 +1,15 @@
+{
+  "id": "Evolution_saved_me_NX",
+  "title": "Evolution Saved Me NX",
+  "author": "Manurocker95",
+  "description": "Evolution Save Me port",
+  "details": "Evolution Saved Me port for the switch.\n\nDev has little no info recorded for this release.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/Evolution-Saved-Me-NX/releases",
+  "binary": "switch/Evolution_Saved_Me_NX/Evolution_Saved_Me_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

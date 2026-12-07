@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "retrotendo",
+    "repo": "Ultrahand-Performance-Modes",
+    "asset": "Performance-Modes-v*.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

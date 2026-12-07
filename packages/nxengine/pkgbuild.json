@@ -1,0 +1,15 @@
+{
+  "id": "nxengine",
+  "title": "NXEngine-evo",
+  "author": "nxengine",
+  "description": "Cave Story Port.",
+  "details": "Cave Story / Doukutsu Monogatari is a Japanese freeware PC side-scrolling platformer game from 2004.\n\nThis is a reimplementation of the original freeware game engine, using its data files.\nIt has nothing to do with Cave Story+ (published by Nicalis and being an actual, official Switch game).",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/nxengine/nxengine-evo/releases",
+  "binary": "switch/nxengine-evo/NXEngine-Evo-v2.6.5-Switch.nro",
+  "appCreated": "29/03/2024",
+  "channels": [
+    "4tu"
+  ]
+}

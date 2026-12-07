@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "SEc-123",
+    "repo": "lanywhere-selfhost",
+    "asset": "switch-online-*-sd.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

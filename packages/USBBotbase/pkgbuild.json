@@ -1,0 +1,15 @@
+{
+  "id": "USBBotbase",
+  "title": " USB-Botbase",
+  "author": "fishguy6564",
+  "description": "control switch via wifi",
+  "details": "USB-Botbase is based off of sys-botbase by olliz0r. This versions implements USB support and removes network support.\n\nDependencies\nPython3 is the required version of python needed to run scripts for USB-Botbase.\nPyusb is necessary in order to communicate to the Nintendo Switch. You can install Pyusb by using the following pip command.\npip install pyusb\nA usb backend is necessary. Please use Zadig and install the libusbk driver to your Nintendo Switch by plugging it in while running the sys-module.\nInstall libusb with this.\nWarning, Please Read!\nUsing a hacked switch online CAN get you banned. The developers of sys-botbase and I are not responsible for any damages or bans that may occur when using this. You use this at your OWN risk.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/fishguy6564/USB-Botbase/releases",
+  "binary": "none",
+  "appCreated": "26/08/2020",
+  "channels": [
+    "4tu"
+  ]
+}

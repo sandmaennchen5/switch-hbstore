@@ -1,0 +1,15 @@
+{
+  "id": "SimpleModAlchemist",
+  "title": "Simple Mod Alchemist",
+  "author": "gtiersma",
+  "description": "Fast and stable mod management!",
+  "details": "SimpleModManager + State Alchemist = Simple Mod Alchemist\n\nTwo tools combine to become an ultimate app for fast changing of game mods with improved stability!\n\n---\n\nEach individual game mod must be organized on the SD card as \"/mod_alchemy/[ TITLE ID ]/[ GROUP ]/[ THING MOD REPLACES ]/[ MOD NAME ]/romfs/...\"\nFor example, \"/mod_alchemy/0100152000022000/Characters/Mario/Shrek/romfs/Driver/Mario.szs\"\n\nIt's also always good idea to backup your mods, just to be safe.\n\nSee the GitHub repo readme for much more info!\n\n---\n\nSpecial thanks:\n\n* Nadrino for creating SimpleModManager\n* Natinusala, xfangfang and any other contributors to Borealis\n* SciresM and devkitPro",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/gtiersma/Simple_Mod_Alchemist",
+  "binary": "switch/Simple_Mod_Alchemist.nro",
+  "appCreated": "31/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sys-clk-Overlay",
+  "title": "sys-clk-Overlay",
+  "author": "Sun-Research-University",
+  "description": "Editor for your sys-clk configuration using ovl-loader",
+  "details": "Edit your sys-clk configuration using a Tesla Overlay.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Sun-Research-University/sys-clk-Overlay/releases",
+  "binary": "none",
+  "appCreated": "06/06/2020",
+  "channels": [
+    "4tu"
+  ]
+}

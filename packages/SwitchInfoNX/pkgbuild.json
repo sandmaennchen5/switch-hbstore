@@ -1,0 +1,15 @@
+{
+  "id": "SwitchInfoNX",
+  "title": "SwitchInfoNX",
+  "author": "dodosi",
+  "description": "Utilitaire complet d'informations système",
+  "details": "SwitchInfoNX est un utilitaire complet de diagnostic pour Nintendo Switch. Il propose des informations système, le stockage, le réseau, les performances, des diagnostics de manettes, un explorateur de fichiers, les transferts FTP et MTP, la gestion des sauvegardes, des thèmes personnalisables et un overlay réseau pour Ultrahand.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/dodosiiii/SwitchInfoNX",
+  "binary": "switch/SwitchInfoNX/SwitchInfoNX.nro",
+  "appCreated": "22/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

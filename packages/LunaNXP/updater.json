@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "kazar-root",
+    "repo": "LunaNX",
+    "asset": "LunaNX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/LunaNXP/LunaNX.nro"
+    }
+  ]
+}

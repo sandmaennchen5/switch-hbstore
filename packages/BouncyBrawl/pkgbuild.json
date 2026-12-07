@@ -1,0 +1,15 @@
+{
+  "id": "BouncyBrawl",
+  "title": "Bouncy Brawl",
+  "author": "willsta",
+  "description": "Knock the other player off stage",
+  "details": "A 2-player game where each player has to knock the other ball off stage. Damage is dealt when a ball collides into another at a higher velocity.\n\nSupports two controllers in any orientation. Use D-pad for pro controller and joy-con pair and control stick for single joy-cons.\n\nDeveloped with A3 Engine: https://github.com/TechMaster85/a3_engine",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TechMaster85/bouncy_brawl",
+  "binary": "switch/BouncyBrawl/bouncy_brawl.nro",
+  "appCreated": "16/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

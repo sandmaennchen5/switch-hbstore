@@ -1,0 +1,15 @@
+{
+  "id": "renpy-switch",
+  "title": "renpy-switch",
+  "author": "uyjulian",
+  "description": "Open source port of Ren'Py to the Nintendo Switch",
+  "details": "This repository contains a port of Ren'Py to the Nintendo Switch.\n\nsample visual novel entitled \"The Question.\"\n\nTo create your own game please refer to the SOURCE link for info.\n",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/uyjulian/renpy-switch/releases",
+  "binary": "switch/renpy-switch/renpy-switch-the-question-v1.7.5.nro",
+  "appCreated": "23/12/2020",
+  "channels": [
+    "4tu"
+  ]
+}

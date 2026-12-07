@@ -1,0 +1,15 @@
+{
+  "id": "pkDex",
+  "title": "pkDex",
+  "author": "Insektaure",
+  "description": "pkDex - Offline Pokedex for Switch Games",
+  "details": "pkDex is a comprehensive Pokemon encyclopedia (Pokedex) application that allows users to offline browse and view detailed information about Pokemon for Switch games.\n\nMulti-Region Support: Browse Pokemon from different regions:\n- Kanto\n- Sinnoh\n- Sinnoh Arceus\n- Galar + DLC\n- Paldea + DLC\n\nDetailed Pokemon Information:\n- National and Regional\n- Shiny Lock\n- Types\n- Evolution\n- Version exclusivity\n- In-game locations\n- Images of both standard / shiny\n- Packaged low resolution images, with dynamic loading high resolution if available on the SD card\n\nPokemon Tracker:\n- Track caught Pokemon by marking them on the list",
+  "category": "tool",
+  "license": "Apache v2",
+  "homepage": "https://github.com/Insektaure/pkDex",
+  "binary": "switch/pkDex.nro",
+  "appCreated": "02/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "syscon1x2024",
+  "title": "sys-con 1.x (2024)",
+  "author": "o0Zz",
+  "description": "Support for XBOX/PS/PC controllers",
+  "details": "Connect any USB controller to your Nintendo Switch.\n\nSys-con v1.x is a Nintendo Switch module that adds support for all HID and XID joysticks and gamepads to the Nintendo Switch.\n\nSupport all USB controllers: PC controllers, Wheels, Dualshock 3, Dualshock 4, Dualsense (PS5), XBOX, XBOX360, XBOXONE, ...",
+  "category": "advanced",
+  "license": "GPLv3",
+  "homepage": "https://github.com/o0Zz/sys-con",
+  "binary": "switch/sys-con.nro",
+  "appCreated": "26/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

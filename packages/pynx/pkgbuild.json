@@ -1,0 +1,15 @@
+{
+  "id": "pynx",
+  "title": "Pynx",
+  "author": "AileenLumina",
+  "description": "Python on NX",
+  "details": "nx-python is an ecosystem for developing and running Python homebrew applications on the Nintendo Switch.PyNX serves as the entry point to running Python apps on your Switch. It is a homebrew app that contains a port of the CPython interpreter and allows you to run Python applications from the Homebrew Menu.\nThe _nx module provides a low-level wrapper around libnx.\n\nThe nx package allows you to use Switch-specific functionalities, such as controller input and filesystem access, in your Python apps.\nPython 3.5 is supported.\n\nThis release largely simplifies loading and distributing Python homebrew apps. When launching PyNX, you will now be greeted with a menu that allows you to select the Python program you want to launch. Python homebrew applications are now placed in the /switch/ directory on the SD card and can be a single .py file or a directory containing a main.py file. Python homebrews can also import each other, as long as the homebrew they're trying to import is installed.",
+  "category": "tool",
+  "license": "ISC License",
+  "homepage": "https://github.com/nx-python/Pynx",
+  "binary": "switch/PyNX/PyNX.nro",
+  "appCreated": "09/08/2018",
+  "channels": [
+    "4tu"
+  ]
+}

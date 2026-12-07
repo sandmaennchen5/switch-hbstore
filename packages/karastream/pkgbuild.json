@@ -1,0 +1,14 @@
+{
+  "id": "karastream",
+  "title": "karastream",
+  "author": "doomtrain14",
+  "description": "Torrent stream for switch",
+  "details": "Karastream is a media center for the Nintendo Switch that works with the Stremio addon protocol. You browse catalogs from addons and pick a stream. Karastream then plays it, either over HTTP or straight from a torrent with its own built-in BitTorrent engine.\n\nAI use: Co-written with AI. AI also used for: icon/banner art.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1093",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Doomtrain14/karastream",
+  "binary": "switch/karastream/karastream.nro",
+  "channels": [
+    "4tu"
+  ]
+}

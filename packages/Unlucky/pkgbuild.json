@@ -1,0 +1,15 @@
+{
+  "id": "Unlucky",
+  "title": "Unlucky",
+  "author": "TheLogicMaster",
+  "description": "An RPG based around RNG",
+  "details": "Unlucky is a LibGDX Android RPG game based on RNG (random number generator) with a turn-based battle system. RNG is usually frowned upon in games, but this game's entire theme is RNG. Everything from attacks in battle to item enchanting to movement is based on RNG.\n\nThe player ventures and battles monsters in maps with various themes. Currently there are three available worlds all with 10+ levels in each world. In these maps, the player will have to defeat monsters and find a star tile to complete the level. Monsters may drop items that can improve the player's strength. These items may be sold in the shop for gold or enchanted to increase their power. There are currently 100+ items dropped by monsters and sold in the shop.\n\nPort by: TheLogicMaster using SwitchGDX\nGame by: mingli1",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/Unlucky",
+  "binary": "switch/Unlucky.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

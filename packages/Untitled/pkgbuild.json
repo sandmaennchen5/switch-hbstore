@@ -1,0 +1,15 @@
+{
+  "id": "Untitled",
+  "title": "Untitled",
+  "author": "ITotalJustice",
+  "description": "Batch title-uninstaller",
+  "details": "Select multiple titles at once, and delete them with a click of a button.\n\nMuch faster than deleting them one-by-one via Data Management.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/ITotalJustice/untitled",
+  "binary": "switch/untitled/untitled.nro",
+  "appCreated": "29/04/2023",
+  "channels": [
+    "4tu"
+  ]
+}

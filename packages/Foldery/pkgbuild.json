@@ -1,0 +1,15 @@
+{
+  "id": "Foldery",
+  "title": "Foldery",
+  "author": "Umm12many",
+  "description": "Modding tool for folder creation",
+  "details": "An NX.JS based homebrew app that lets you create folders, and identification files for installed titles for modding purposes.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Umm12many/foldery",
+  "binary": "switch/Foldery/foldery.nro",
+  "appCreated": "19/07/2026",
+  "channels": [
+    "4tu"
+  ]
+}

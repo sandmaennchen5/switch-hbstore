@@ -1,0 +1,14 @@
+{
+  "id": "GirlsAreWeirdNX",
+  "title": "GirlsAreWeirdNX",
+  "author": "faithvoid",
+  "description": " Unofficial port of Girls are Weird.",
+  "details": "Unofficial port of the Ren'Py visual novel \"Girls Are Weird\" by bentosmile, using the Ren'Py Switch SDK.\n\n",
+  "category": "game",
+  "license": "MIT",
+  "binary": "switch/GirlsAreWeirdNX/GirlsAreWeird.nro",
+  "appCreated": "21/03/2022",
+  "channels": [
+    "4tu"
+  ]
+}

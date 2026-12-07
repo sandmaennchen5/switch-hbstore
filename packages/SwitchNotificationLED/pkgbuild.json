@@ -1,0 +1,15 @@
+{
+  "id": "SwitchNotificationLED",
+  "title": "Switch Notification LED",
+  "author": "Mellow20ne",
+  "description": "Notification LED hombrew app",
+  "details": "Switch Notification LED, homebrew app. Works with multiple connected controllers (Joy-Cons/Pro controller). You can connect controllers while in the app, and use 'R', to cycle through them to active the LED on controller you want.\nLED modes: ON (Full brightness), Dim brightness, and Fading.",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/Mellow20ne/Switch-Notification-LED/",
+  "binary": "switch/Notification_LED.nro",
+  "appCreated": "28/11/2024",
+  "channels": [
+    "4tu"
+  ]
+}

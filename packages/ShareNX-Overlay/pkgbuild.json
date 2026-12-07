@@ -1,0 +1,15 @@
+{
+  "id": "ShareNX-Overlay",
+  "title": "ShareNX-Overlay",
+  "author": "HookedBehemoth",
+  "description": "ShareNX as an overlay for the Nintendo Switch.",
+  "details": "ShareNX Overlay\n\nShareNX as an overlay for the Nintendo Switch.\n\nShare your last screenshot while ingame.\n\nThis Homebrew runs under nx-ovlloader.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/HookedBehemoth/ShareNX-Overlay/releases",
+  "binary": "none",
+  "appCreated": "31/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "switch-pl",
+  "title": "switch-pl",
+  "author": "bandithedoge & spaqin",
+  "description": "Full Polish translation of the Switch.",
+  "details": "This package installs for atmosphere only. it does work on other CFW's you would need to amend your paths to suit.\n\nWhat's not translated\n- eShop (obviously)\n- Health and Safety Information, Important Information, etc.\n- \"Played for X hours\", \"Played X days ago\", etc.\n- Some error messages\n\nSpecial thanks\n- Migush - for providing a full dump of the Switch system menu\n- Pekempy - for his awesome custom icon and label tutorial\n- newget - for sending his unreleased Korean translation\n- Everyone who helped in the Qcean Discord",
+  "category": "advanced",
+  "license": "Apache v2",
+  "homepage": "https://github.com/bandithedoge/switch-pl",
+  "binary": "none",
+  "appCreated": "04/10/2021",
+  "channels": [
+    "4tu"
+  ]
+}

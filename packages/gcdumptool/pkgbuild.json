@@ -1,0 +1,15 @@
+{
+  "id": "gcdumptool",
+  "title": "nxdumptool",
+  "author": "DarkMatterCore",
+  "description": "Game dumper for the Nintendo Switch",
+  "details": "Generates XCI/NSP/HFS0/ExeFS/RomFS/Certificate/Ticket dumps from Nintendo Switch gamecards and installed SD/eMMC titles.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/DarkMatterCore/nxdumptool",
+  "binary": "switch/nxdt_rw_poc/nxdt_rw_poc.nro",
+  "appCreated": "24/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

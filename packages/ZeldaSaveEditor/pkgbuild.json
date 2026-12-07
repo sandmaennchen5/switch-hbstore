@@ -1,0 +1,15 @@
+{
+  "id": "ZeldaSaveEditor",
+  "title": "Zelda Save Editor (Alpha)",
+  "author": "StockiestThree9",
+  "description": "BOTW and experimental TOTK save editor",
+  "details": "Save editor for Breath of the Wild and experimental Tears of the Kingdom on the original Nintendo Switch family. Edit player values, inventory, equipment and horses with undo/redo and verified backups. TOTK adds grouped armor stars/styles and Decayed/Pristine weapons, fusion, bulk tools, world flags, compendium, direct quest stages, map stamps, amiibo reset and Autobuild .zsbp import/export. BOTW retains separate Normal/Profile 2/Master Mode tabs and normal-only profile swapping. Includes console-sourced navigation sounds and Auto/Light/Dark/OLED appearance. Requires Atmosphere, application-mode homebrew and installed resources for the selected game. Hold R while opening that game to launch Sphaira, then open the editor; close the actual game before editing saves. Keep an independent backup. Expanded TOTK edits and fresh-install resource loading still need console acceptance; host tests do not establish in-game validity. Quest/world edits do not reconcile all story events or rewards. BOTW gameplay after profile swaps still needs wider testing. No Nintendo resource files or private saves are included. Screenshots are desktop previews of the same interface.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/amarkham23/Zelda-Save-Editor",
+  "binary": "switch/Zelda_Save_Editor.nro",
+  "appCreated": "19/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

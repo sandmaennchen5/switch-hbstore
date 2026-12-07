@@ -1,0 +1,14 @@
+{
+  "id": "LunaNXP",
+  "title": "LunaNX P",
+  "author": "KazaR-RooT",
+  "description": "Native Amazon Luna client for Switch",
+  "details": "Native Amazon Luna client for Nintendo Switch. LunaNX 3.0: redesigned UI, simpler Amazon code sign-in and live in-game performance stats. Created by KazaR-RooT.\n\nAI use: AI-assisted. AI also used for: description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1106",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/kazar-root/LunaNX",
+  "binary": "switch/LunaNXP/LunaNX.nro",
+  "channels": [
+    "4tu"
+  ]
+}

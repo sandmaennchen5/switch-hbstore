@@ -1,0 +1,15 @@
+{
+  "id": "PowertoolsNX",
+  "title": "PowertoolsNX",
+  "author": "CVFireDragon",
+  "description": "reboot or power off your Nintendo Switch",
+  "details": "v1.0\n\nAdded a Warning label.\nFixed a typo (thanks MODDED WARFARE on youtube for telling me)\n\nv0.3b\n\nAdded Reboot into RCM mode. Please don't use this on exFat... it will not go too well (thanks hippy dave for this being possible)\n\nv0.2\n\nAn app that can reboot or power off your Nintendo Switch\n\nTodo\nMake a reboot into RCM option (probs not possible for a while)",
+  "category": "tool",
+  "license": "none",
+  "homepage": "https://github.com/CVFireDragon/PowerToolsNX/releases",
+  "binary": "switch/ptnx/powertoolsnx.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

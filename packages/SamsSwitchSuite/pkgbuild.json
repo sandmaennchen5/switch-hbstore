@@ -1,0 +1,14 @@
+{
+  "id": "SamsSwitchSuite",
+  "title": "Sam's Switch Suite",
+  "author": "Sam Marg",
+  "description": "A mostly text-based reboot manager",
+  "details": "A side-project of mine of a simpler app to reboot my switch. The helper python script in the repo is for generating the expected .bin files to replace the star icon with whatever 256x256 (STRICT RESOLUTION) icon you want.\n\nSource: https://github.com/SamMarg/samswitchsuite\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/662",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/SamMarg/samswitchsuite/tree/main",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/switchsuite/SamSwitchSuite.nro"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pkBakeryDonutEditor",
+  "title": "pkBakery - Donut Editor",
+  "author": "Insektaure",
+  "description": "Edit donuts in Pokemon Legends: Z-A save",
+  "details": "Features\n- Save File Handling\n- Reads and writes Pokemon Legends: Z-A save files using SCBlock encryption (SwishCrypto)\n- Account-based profile selector — pick which Switch user's save to edit\n- Automatic save backup before any modification (backups/<profile>/<timestamp>/)\n- In-place file writing (r+b) to avoid Switch filesystem journal corruption\n- Round-trip verification after load (encrypt(decrypt(file)) == file)\n- Donut data accessed via SCBlock key 0xBE007476\n- Batch Operations\n- Flavor Radar Chart\n\nDonut Legality\nAll derived stats (Stars, Calories, Level Boost, Berry Name, Sprite) are enforced to match in-game calculations.\nThe star-based multiplier formula stat = sum * (10 + stars) / 10 was verified against in-game data across multiple berry combinations.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Insektaure/pkBakery",
+  "binary": "switch/pkBakery/pkBakery.nro",
+  "appCreated": "15/03/2026",
+  "channels": [
+    "4tu"
+  ]
+}

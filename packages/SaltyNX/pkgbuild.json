@@ -1,0 +1,15 @@
+{
+  "id": "SaltyNX",
+  "title": "SaltyNX",
+  "author": "masagrator, shinyquagsire23",
+  "description": "Background process for the Nintendo Switch for file/code modification",
+  "details": "Background process for the Nintendo Switch for file/code modification\n\nCreated by: https://github.com/shinyquagsire23\n\nThis fork includes many QoL improvements\n\n\nFor additional functions you need SaltyNX-Tool.\n\n",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/masagrator/SaltyNX/releases",
+  "binary": "SaltySD/saltynx_core32.elf",
+  "appCreated": "03/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

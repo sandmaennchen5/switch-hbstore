@@ -1,0 +1,15 @@
+{
+  "id": "EdiZonOverlay",
+  "title": "EdiZon-Overlay",
+  "author": "proferabg, WerWolv",
+  "description": "Toggle cheats in a convenient overlay.",
+  "details": "EdiZon-Overlay is a Tesla-Menu overlay that enabled you to toggle cheats without ever having to leave the game. It also provides useful stats like temperatures, clock speeds, local IP address, and Wi-Fi signal strength.",
+  "category": "_misc",
+  "license": "GPLv2",
+  "homepage": "https://github.com/proferabg/EdiZon-Overlay",
+  "binary": "none",
+  "appCreated": "24/04/2026",
+  "channels": [
+    "4tu"
+  ]
+}

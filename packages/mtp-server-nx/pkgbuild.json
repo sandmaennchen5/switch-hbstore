@@ -1,0 +1,15 @@
+{
+  "id": "mtp-server-nx",
+  "title": "MTP Server NX",
+  "author": "Gillou68310",
+  "description": "A MTP Server implementation for Nintendo Switch",
+  "details": "A port of https://manpages.ubuntu.com/manpages/xenial/man1/mtp-server.1.html for Nintendo Switch\n\nUsed to provide access to files over the MTP protocol, for use when connecting devices via USB.\n\nKnown Issues\n\nStartup takes long with a lot of Files on the SD Card, due to scanning\nTransfer speed can still be improved\nUntested on Horizon < 6.1",
+  "category": "tool",
+  "license": "Apache v2",
+  "homepage": "https://github.com/retronx-team/mtp-server-nx/releases",
+  "binary": "switch/mtp-server-nx/mtp-server-nx.nro",
+  "appCreated": "25/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

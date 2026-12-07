@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "jrgf",
+    "repo": "stremio-nx",
+    "asset": "stremio-nx.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/StremioNX/stremio-nx.nro"
+    }
+  ]
+}

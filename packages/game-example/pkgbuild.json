@@ -1,0 +1,15 @@
+{
+  "id": "game-example",
+  "title": "Game-example",
+  "author": "Dontwait00",
+  "description": "(wip) game-example",
+  "details": "(wip) game-example\n\nreally very basic game-example homebrew for switch",
+  "category": "game",
+  "license": "N/A",
+  "homepage": "https://github.com/Dontwait00/game-example/releases",
+  "binary": "switch/game-example/game-example.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

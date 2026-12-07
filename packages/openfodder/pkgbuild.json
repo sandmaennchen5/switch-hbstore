@@ -1,0 +1,15 @@
+{
+  "id": "openfodder",
+  "title": "Open Fodder",
+  "author": "keeganatorr",
+  "description": "An open source port of Cannon Fodder ",
+  "details": "Cannon Fodder is an action-strategy shoot 'em up game developed by Sensible Software and published by Virgin Interactive.\n\nThe game is military-themed and based on shooting action but with a strategy game-style control system. The player directs troops through numerous missions, battling enemy infantry, vehicles and installations.\n\nOpen Fodder is an open source version of the Cannon Fodder engine, for modern operating systems.\n\n\nControls\nKeys\tControls\nD-Pad or Analog\tMove Mouse\nA or ZR\tClick\nB or ZL\tFire\nX\tSpeed up cursor\nY\tSwap alt weapon\nClick+Fire\tUse alt weapon\nPlus\tPause\nMinus\tShow map preview\nMinus+L\tDecrease window size\nMinus+R\tIncrease window size\nPlus+Minus\tGo back\n\n\nTHIS COME WITH THE AMIGA VERSION PRE PACKAGED NON OF WHAT IS WRITTEN BELOW IS REQUIRED AS WE HAVE DONE IT FOR YOU . however i have included this info should you struggle to have it run .\n\nRequires a copy of Cannon Fodder (DOS or Amiga, Amiga files work better)\n\n[DOS]: https://www.gog.com/game/cannon_fodder\n\n[Amiga]: http://www.whdownload.com\nDownload this archive https://github.com/OpenFodder/data/releases/download/1.4/OpenFodder.zip. And extract the contents of OpenFodder/ to /switch/openfodder/ on your Nintendo Switch SD card.\n\n[DOS] Copy 'CF_ENG.DAT' from the CD (or the GOG install destination) to the /switch/openfodder/Data/Dos_CD folder.\n[Amiga] Copy the contents of 'cf_data' into the /switch/openfodder/Data/Amiga directory.\nCopy openfodder-switch.nro to /switch/openfodder/ and boot the game through the homebrew launcher.",
+  "category": "game",
+  "license": "none",
+  "homepage": "https://github.com/keeganatorr/openfodder-switch/releases",
+  "binary": "switch/openfodder/openfodder-switch.nro",
+  "appCreated": "08/12/2018",
+  "channels": [
+    "4tu"
+  ]
+}

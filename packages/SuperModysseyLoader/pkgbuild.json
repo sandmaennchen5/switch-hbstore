@@ -1,0 +1,14 @@
+{
+  "id": "SuperModysseyLoader",
+  "title": "Super Modyssey Loader",
+  "author": "hostedposted",
+  "description": "Easily install Super Mario Odyssey Mods.",
+  "details": "Super Modyssey Loader allows you to easily install Super Mario Odyssey mods from the GameBanana site.\n\nJust boot up the app, select the mod, and then click Install!",
+  "category": "tool",
+  "license": "MIT",
+  "binary": "switch/SuperModysseyLoader/SuperModysseyLoader.nro",
+  "appCreated": "16/07/2022",
+  "channels": [
+    "4tu"
+  ]
+}

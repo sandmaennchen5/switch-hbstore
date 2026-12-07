@@ -1,0 +1,15 @@
+{
+  "id": "CustomBootScreen",
+  "title": "CustomBootScreen",
+  "author": "estyxq",
+  "description": "Switch and Hekate bootlogo manager",
+  "details": "CustomBootScreen is a Nintendo Switch homebrew app for managing custom boot logos directly from the console. It supports both Atmosphere/Switch CFW logo patch folders and Hekate bootlogo.bmp files. Presets are stored on the SD card under /switch/CustomBootScreen/, with separate folders for Switch CFW and Hekate logos. The app lets you browse presets, preview images, apply the selected bootlogo, and automatically back up the current bootlogo before replacing it. It also tracks the active preset and includes tutorial files for creating compatible Hekate and Switch CFW bootlogos.\n",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/esteban-cz/CustomBootScreen",
+  "binary": "switch/CustomBootScreen.nro",
+  "appCreated": "11/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

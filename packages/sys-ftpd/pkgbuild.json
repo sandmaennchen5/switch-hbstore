@@ -1,0 +1,15 @@
+{
+  "id": "sys-ftpd",
+  "title": "sys-ftpd",
+  "author": "jakibaki",
+  "description": "Ftpd as a sysmodule",
+  "details": "This is a nintendo-switch sysmodule which runs a ftpd-server in the background (on port 5000 with no auth).",
+  "category": "legacy",
+  "license": "n/a",
+  "homepage": "https://github.com/jakibaki/sys-ftpd/releases",
+  "binary": "none",
+  "appCreated": "25/09/2018",
+  "channels": [
+    "4tu"
+  ]
+}

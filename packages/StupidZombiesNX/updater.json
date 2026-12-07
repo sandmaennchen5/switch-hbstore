@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Terremotixx",
+    "repo": "Stupid-Zombies-NX",
+    "asset": "Stupid-Zombies-NX-v*.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

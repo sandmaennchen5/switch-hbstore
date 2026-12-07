@@ -1,0 +1,15 @@
+{
+  "id": "sysdvr-overlay",
+  "title": "SysDVR Overlay",
+  "author": "Hartie95",
+  "description": "Overlay to check and change the current mode of SysDVR.",
+  "details": "This is a simple Tesla overlay to check and change the current mode of SysDVR.\n\nSetup\n\nSetup the tesla menu and nx-ovlloader\nSetup SysDVR\n",
+  "category": "_misc",
+  "license": "GPLv2",
+  "homepage": "https://github.com/Hartie95/sysdvr-overlay/releases",
+  "binary": "none",
+  "appCreated": "13/02/2026",
+  "channels": [
+    "4tu"
+  ]
+}

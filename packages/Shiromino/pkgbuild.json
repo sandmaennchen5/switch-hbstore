@@ -1,0 +1,15 @@
+{
+  "id": "Shiromino",
+  "title": "Shiromino",
+  "author": "Saaaahi",
+  "description": "Switch port of Tetris Grand Master Clone",
+  "details": "Recreates various game modes from the Tetris: The Grand Master series. Score saving & replays are broken, currently.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Saaaahil/shiromino/releases",
+  "binary": "switch/Shiromino/Shiromino.nro",
+  "appCreated": "06/03/2021",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Brewser",
+  "title": "Brewser",
+  "author": "natureglass",
+  "description": "Run web apps on your Switch",
+  "details": "Brewser turns your Switch into a platform for web apps. Browse a curated catalogue of 28 apps at launch, a Three.js planetarium, a MIDI control surface, WS2812B LED panel control through an ESP32, a Home Assistant dashboard, an audio visualizer, and even an unmodified Unity WebGL game.\n\nUnder the hood: a real browser-grade engine (V8 with JIT, Skia, WebGL1/2) with hardware APIs the stock browser will never have: Web MIDI, WebSerial, WebUSB, WebBluetooth, all verified on real hardware.\n\nFully themeable from plain files on your SD card: wallpapers (including animated GLSL shader wallpapers), styles, cursors, and keyboards. Install once, Brewser self-updates from cryptographically signed releases.\n\nNo piracy: it runs web apps only, never commercial games or ROMs. It never contacts Nintendo servers and works fine with DNS.MITM/90DNS. Anyone can submit apps at brewser.io, every submission is security-scanned before publication.\n\nRequires Atmosphère 1.10+ (older may work).",
+  "category": "_misc",
+  "license": "Mozilla PLv2",
+  "homepage": "https://github.com/natureglass/Brewser",
+  "binary": "switch/Brewser/brewser.nro",
+  "appCreated": "17/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

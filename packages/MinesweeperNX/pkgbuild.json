@@ -1,0 +1,15 @@
+{
+  "id": "MinesweeperNX",
+  "title": "MinesweeperNX",
+  "author": "sh3rlock97",
+  "description": "Minesweeper Game",
+  "details": "Minesweeper for Nintendo Switch using LibNX\n\n##Controls:\nOpen Field / Remove Flag: A\nSet Flag: B",
+  "category": "game",
+  "license": "N/A",
+  "homepage": "https://github.com/sh3rlock97/MinesweeperNX",
+  "binary": "switch/MinesweeperNX/minesweeper.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

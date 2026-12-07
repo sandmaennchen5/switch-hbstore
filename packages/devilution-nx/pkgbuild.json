@@ -1,0 +1,15 @@
+{
+  "id": "devilution-nx",
+  "title": "devilution-nx",
+  "author": "lantus",
+  "description": "Diablo for the Nintendo Switch",
+  "details": "Diablo build for modern operating systems. This is the Nintendo Switch Port. It's still in Beta as i continue to map the controls over from the PC version\n\nHow To Play:\n\nCopy DIABDAT.MPQ from original Diablo game disc or GOG version.\nLaunch diablo-nx.nro\nEnjoy :)\n\nControls\n\nLeft Analog : Move Hero\nB : Attack\nY : Open Chest/Talk/Pick Up\nX : Inventory\nR : Character\nRight Analog : Simulate Mouse\nZR : Left Mouse Click\nZL : Drink Heal Potion\nMinus : Escape to Menu\n\n\nNotes\n\nWhen pressing 'B' to Attack a monster. it will try to attack the nearest on. Im still playing around with the control scheme. There are lots of bugs.",
+  "category": "game",
+  "license": "The Unlicense",
+  "homepage": "https://github.com/lantus/devilution-nx/releases",
+  "binary": "switch/diablo-nx/diablo-nx.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

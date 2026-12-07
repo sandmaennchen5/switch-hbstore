@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "ImmortalEye3115",
+    "repo": "NX-Title-Editor",
+    "asset": "nx-title-editor.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/NXTitleEditor/nx-title-editor.nro"
+    }
+  ]
+}

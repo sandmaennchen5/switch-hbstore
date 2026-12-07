@@ -1,0 +1,15 @@
+{
+  "id": "TimerNX",
+  "title": "Timer-NX",
+  "author": "SudoTronics",
+  "description": "A countdown timer for Nintendo Switch",
+  "details": "A countdown timer for your Nintendo Switch. Set custom durations, with the ability to pause and resume and get notified when time's up with both haptic feedback and audio alerts.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Sudachi-E/Timer-NX",
+  "binary": "switch/TimerNX/TimerNX.nro",
+  "appCreated": "16/03/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "SwitchSlide",
+  "title": "SwitchSlide",
+  "author": "WompaStompa",
+  "description": "Like a slide rule, but for Switch.",
+  "details": "Just a very basic edit of switchbrew's simplegfx example and touch-screen example.\n\nHow to use a slide rule. (https://www.sliderulemuseum.com/SR_Class/OS-ISRM_SlideRuleSeminar.pdf)\n\nIssues:\nSlowly sliding your finger horizontally across the screen is kinda jittery and makes lining up your calculation a bit of a pain. To counter this, slide at a normal speed and a steep vertical angle. The vertical component of the slide will effectively just get ignored but the small horizontal component will always be accounted for.\nThe scales won't line up perfectly when slid relative to one another because I only lined up the gradations with the nearest pixel. So for example, the 3.4 line would go at x position 1280*log₁₀(3.4) = 680.293, so I just put it at x coordinate 680. They should all be close enough to the true value that the power of estimation will give you accurate enough results.\n\nTake advantage of the power of iteration to get increasingly accurate results. For example, say you wanted to know 590÷101.\n\n1. Estimate what the answer should be. 590 is about 600 and 101 is about 100, so 590÷101 should be about 6.\n2. Use the slide rule to get an answer of about 5.84.\n3. 5.84×101 = 589.84. This means our error is (590-589.84)÷101 = 0.16÷101.\n4. Use the slide rule to evaluate 0.16÷101 to be about 0.001584.\n5. Add the error correction to our first calculation to get 590÷101 = 5.841584.\n6. 5.841584×101 = 589.999984. If this still isn't accurate enough for what you're doing, iterate again. In this case though, you could just notice that the next iteration would be a power of 10 times a previous iteration, meaning you've already found the repeating decimal expansion.\n\nThe scales from top to bottom are:\n\n- Double Logarithmic (1 to 10 to 100)\n- Folded Single Logarithmic with index at Pi (π to 10, 10 = 1, 1 to π)\n\n- Blue line denoting boundary between slide and top stator\n- Folded Single Logarithmic with index at Pi (π to 10, 10 = 1, 1 to π)\n- Red Inverse Single Logarithmic (10 to 1)\n- Single Logarithmic (1 to 10)\n\n- Blue line denoting boundary between slide and botom stator\n\n- Single Logarithmic (1 to 10)\n- Linear (0 to 1)\n\nFuck OpenGL and gpu compute, software render is all I need.\n",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/WompaStompa/SwitchSlide",
+  "binary": "switch/SwitchSlide/SwitchSlide.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

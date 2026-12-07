@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "mnnobre",
+    "repo": "NestBox",
+    "asset": "nestbox.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/nestbox.nro"
+    }
+  ]
+}

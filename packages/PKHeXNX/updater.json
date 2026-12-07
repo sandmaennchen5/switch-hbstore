@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/cbreezy210/PKHeX-NX/releases/download/v0.9.3-beta/PKHeX-NX-Beta-v0.9.3.zip",
+    "version": "0.9.3-beta"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

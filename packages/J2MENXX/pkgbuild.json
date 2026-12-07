@@ -1,0 +1,15 @@
+{
+  "id": "J2MENXX",
+  "title": "J2meNXX",
+  "author": "Tô Quang Thắng",
+  "description": "J2ME emulator for Nintendo Switch",
+  "details": "J2ME (Java ME / MIDP 2.0) emulator for Nintendo Switch, written in C with devkitPro + SDL2. Custom Java VM that runs old mobile phone .jar games directly on Switch: 2D/3D (M3G) graphics, MIDI/WAV/MP3 audio, HTTP/HTTPS/socket networking, RMS save data.\n\n",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://github.com/ToThangGTVT/j2me-nxx",
+  "binary": "switch/j2me-nxx.nro",
+  "appCreated": "20/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

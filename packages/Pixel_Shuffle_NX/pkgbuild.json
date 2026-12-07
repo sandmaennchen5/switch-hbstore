@@ -1,0 +1,15 @@
+{
+  "id": "Pixel_Shuffle_NX",
+  "title": "Pixel Shuffle NX",
+  "author": "Cid2mizard",
+  "description": "Puzzle game.",
+  "details": "Pixel Shuffle NX is the adaptation of the puzzle game Pixel Shuffle http://www.gimme5games.com/play-game/pixelshuffle for Nintendo Switch.\n\nRearrange the columns to reveal the picture!\n\n81 Levels -\n\n- EASY - No time for view solution.\n\n- MEDIUM - Time limited for view solution.\n\n- HARD - No view solution.\nControls -\n\nMenu -\n\n    - C-Pad / D-Pad / Touch - Choose level.\n\n    - L / R - Next / Previous page.\n\n    - A / Touch - Begin level.\n\nInGame -\n\n    - Touch - Shuffle.\n\n    - L / R - View solution.\n\n    - Y - Re-Shuffle.\n\n    - B - Return.\n\n    - Plus - Exit game.\n\nThanks -\n\n- devkitpro and switchbrew.\n\n- Eric Matyas (www.soundimage.org) for Music.\n\n- SavingCleo (savingcleo.deviantart.com) for Palette.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Cid2mizard/Pixel_Shuffle_NX/releases",
+  "binary": "switch/Pixel_Shuffle_NX/Pixel_Shuffle_NX.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

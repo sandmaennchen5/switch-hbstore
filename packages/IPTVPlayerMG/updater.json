@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "murat303",
+    "repo": "iptv-player",
+    "asset": "iptv-player.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/iptv-player/iptv-player.nro"
+    }
+  ]
+}

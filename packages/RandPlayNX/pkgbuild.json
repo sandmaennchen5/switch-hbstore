@@ -1,0 +1,15 @@
+{
+  "id": "RandPlayNX",
+  "title": "RandPlayNX",
+  "author": "JrRadiant",
+  "description": "start a random game ",
+  "details": "A simple homebrew tool for NX to help you start a random game from your game library. Hope this time you can actually play your games without the need of a painful choice.\n\nTested with FW 10.0.2, CFW atmosphére 0.12.0.\n\nHow to use:\n\nFirst of all, count all your games at your Switch library. You can do it faster by counting lines at the All Games screen first, then multiple it by 6, adding the additional X<6 games if needed.\nSo, you have 128 games installed for example. (No more than 3000 games, please. ^^)\nLaunch the app, press A.\nEnter the total amount of your games (128).\nMaroon is the number of horizontal lines to skip at All Games screen,\nYellow number is the number of the actual game to play on the next row.\nPress B and run your game that was chosen by a Random God! ^_^ (Well, forsooth, it's a rand() seeded by your local timestamp.)",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/JrRadiant/RandPlayNX/releases",
+  "binary": "switch/RandPlayNX/RandPlayNX.nro",
+  "appCreated": "07/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

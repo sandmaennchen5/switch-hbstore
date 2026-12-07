@@ -1,0 +1,15 @@
+{
+  "id": "CustomUI",
+  "title": "Plutonium Example",
+  "author": "XorTroll",
+  "description": "Simple C++ libnx library for creating switch-like UI homebrew apps!",
+  "details": "This is a development example app for Plutonium, a library to facilitate creating official-looking homebrew apps and easily creating interfaces. See https://github.com/XorTroll/CustomUI for usage information and source code.\n\nPlutonium uses software-accelerated SDL2 rendering.\nPlutonium's performance is based on WPF's system. The user doesn't directly interact with the rendering, as it's done via a main rendering system and different objects to render.\nSame way WPF does, you can create an UI by making a custom Application class inheriting from pu::Application class, or simply creating a variable and adding elements to it.\nThe main function to initialize the application is Show().\nCheck the examples for a basic usage of the libraries. In case you want to see a really powerful app which really shows what Plutonium is capable of, take a look at Goldleaf.\nCheck the documentation for a more detailed explanation of the library's usage.",
+  "category": "_misc",
+  "license": "GPLv3",
+  "homepage": "https://github.com/XorTroll/Plutonium",
+  "binary": "switch/Plutonium/example.nro",
+  "appCreated": "24/03/2025",
+  "channels": [
+    "4tu"
+  ]
+}

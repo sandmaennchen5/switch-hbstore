@@ -1,0 +1,15 @@
+{
+  "id": "Tesla-menu",
+  "title": "Tesla-Menu",
+  "author": "WerWolv",
+  "description": "The Nintendo Switch overlay menu",
+  "details": "The initial overlay menu to be loaded by nx-ovlloader. It's main purpose is to let the user select other overlays to be loaded. The default directory for overlays is /switch/.overlays where only .ovl files (Plain old .nro files renamed to .ovl to differentiate them from normal homebrew) get loaded.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/WerWolv/Tesla-Menu/releases",
+  "binary": "none",
+  "appCreated": "01/06/2023",
+  "channels": [
+    "4tu"
+  ]
+}

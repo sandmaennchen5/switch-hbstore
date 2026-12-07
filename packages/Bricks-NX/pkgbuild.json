@@ -1,0 +1,15 @@
+{
+  "id": "Bricks-NX",
+  "title": "Bricks-NX",
+  "author": "EvilGhostDragon",
+  "description": "simple brick game",
+  "details": "Just Brick\neveryone knows what it is\n\nA Game made with the Godot game engine",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/EvilGhostDragon/Bricks-NX/releases",
+  "binary": "switch/Bricks-NX/Brick.nro",
+  "appCreated": "12/05/2021",
+  "channels": [
+    "4tu"
+  ]
+}

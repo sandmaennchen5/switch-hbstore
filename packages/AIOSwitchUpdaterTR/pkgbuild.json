@@ -1,0 +1,14 @@
+{
+  "id": "AIOSwitchUpdaterTR",
+  "title": "AIO Switch Updater TR",
+  "author": "Pasha Bey",
+  "description": "En iyi Tool",
+  "details": "🎮 All-in-One MOD (v2.1TR) - Pasha Bey Edition\nAll-in-One MOD, Nintendo Switch konsolunuz için geliştirilmiş en kapsamlı ve pratik yönetim aracıdır. Bilgisayara ihtiyaç duymadan CFW güncellemelerinden oyun hilelerine, sistem firmware paketlerinden homebrew uygulamalarına kadar her şeyi doğrudan Switch üzerinden yönetmenizi sağlar.\n\n🌟 Uygulama Neler Sunuyor ?\n(yazı limitine takıldı beyler bayanlar)\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/926",
+  "category": "advanced",
+  "license": "MIT",
+  "homepage": "https://github.com/pextechh/aio-switch-updatermod-tr",
+  "binary": "switch/AIOSwitchUpdaterTR/aio.nro",
+  "channels": [
+    "4tu"
+  ]
+}

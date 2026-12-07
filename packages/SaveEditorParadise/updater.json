@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "eduardo-santos",
+    "repo": "switch-save-editor-paradise-releases",
+    "asset": "save-editor-paradise.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/SaveEditorParadise/save-editor-paradise.nro"
+    }
+  ]
+}

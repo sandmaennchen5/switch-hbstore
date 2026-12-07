@@ -1,0 +1,15 @@
+{
+  "id": "Switch_90DNS_Tester",
+  "title": "Switch 90DNS tester",
+  "author": "meganukebmp",
+  "description": "test 90DNS on the switch",
+  "details": "A simple switch homebrew that does DNS resolution to see if we reach Nintendo's servers.",
+  "category": "tool",
+  "license": "Lesser GPLv3",
+  "homepage": "https://github.com/meganukebmp/Switch_90DNS_tester/releases",
+  "binary": "switch/Switch_90DNS_Tester/Switch_90DNS_tester.nro",
+  "appCreated": "15/11/2022",
+  "channels": [
+    "4tu"
+  ]
+}

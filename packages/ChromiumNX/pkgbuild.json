@@ -1,0 +1,14 @@
+{
+  "id": "ChromiumNX",
+  "title": "Chromium NX",
+  "author": "shodowlo",
+  "description": "Full Chromium web browser for Switch",
+  "details": "The Chromium web browser as a homebrew app for the Nintendo Switch. Debian's stock arm64 Chromium runs on Linux as a library (LKL). Experimental.\n\nWhat's in it:\n- Tabs, a lasting profile, sound, YouTube and videos\n- Launcher with search bar, YouTube for TVs and your own sites\n- 1080p docked, 720p handheld, full screen, portrait mode\n- Touch, USB keyboard\n- Downloads to the SD card\n\nAI use: Mostly AI-generated.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1104",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/shodowlo/chromium-nx",
+  "binary": "switch/chromium-nx/chromium-nx.nro",
+  "channels": [
+    "4tu"
+  ]
+}

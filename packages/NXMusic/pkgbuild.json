@@ -1,0 +1,14 @@
+{
+  "id": "NXMusic",
+  "title": "NXMusic",
+  "author": "emoc4n",
+  "description": "A homebrew music player for the Switch 1",
+  "details": "NXMusic is a music player for the Switch. It streams from YouTube Music, plays your Spotify playlists (matched to YouTube Music) and plays MP3/FLAC/WAV/Opus files from sdmc:/music.\n\nMusic keeps playing in the background while you play games, and a Tesla/Ultrahand overlay lets you control it without leaving your game.\n\nFeatures:\n- Search, library, playlists, albums and artists\n- Optional YouTube Music and Spotify sign-in\n- Offline downloads of songs and whole playlists\n- Synced lyrics, visualizers, crossfade, speed control\n- 10-band equalizer, sleep timer, queue editing\n- Podcasts, favorites, in-app updates\n- Themes, image/video backgrounds, 4 languages\n\nRequires Atmosphere. Restart the console after installing so the background service starts. The overlay needs Tesla Menu or Ultrahand.\n\nSource and setup guide: github.com/emirluau/NXMusic\n\nAI use: Mostly AI-generated. AI also used for: description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1140",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/emirluau/NXMusic",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/nxmusic/nxmusic.nro"
+}

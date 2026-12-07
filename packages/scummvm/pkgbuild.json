@@ -1,0 +1,15 @@
+{
+  "id": "scummvm",
+  "title": "ScummVM",
+  "author": "scummvm",
+  "description": "Point and Click Adventures.",
+  "details": "Here is a port of the excellent ScummVM engine to the switch.",
+  "category": "emu",
+  "license": "GPLv3",
+  "homepage": "https://github.com/scummvm/scummvm/releases",
+  "binary": "switch/scummvm/scummvm.nro",
+  "appCreated": "24/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

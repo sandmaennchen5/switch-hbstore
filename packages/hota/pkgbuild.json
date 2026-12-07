@@ -1,0 +1,15 @@
+{
+  "id": "hota",
+  "title": "hota",
+  "author": "usineur",
+  "description": "Heart of the alien game",
+  "details": "Heart of The Alien open-source engine rewrite.\n\nSee the source Link for more info.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/usineur/hota",
+  "binary": "switch/HOTA/HOTA.nro",
+  "appCreated": "28/05/2018",
+  "channels": [
+    "4tu"
+  ]
+}

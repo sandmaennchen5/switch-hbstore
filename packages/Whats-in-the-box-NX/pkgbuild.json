@@ -1,0 +1,15 @@
+{
+  "id": "Whats-in-the-box-NX",
+  "title": "Whats in the box NX",
+  "author": "Manurocker95",
+  "description": "Whats in the box for Nintendo Switch",
+  "details": "Whats in the Box for nintendo switch\n\nThe Dev has very little info on the application.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/WhatsInTheBoxNX/releases",
+  "binary": "switch/Whats-in-the-box-NX/Whats_In_The_Box_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

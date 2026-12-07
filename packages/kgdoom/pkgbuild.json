@@ -1,0 +1,15 @@
+{
+  "id": "kgdoom",
+  "title": "kgDoom",
+  "author": "kgsws",
+  "description": "A doom port. With Lua.",
+  "details": "Disclaimer\nPoint of this doom port is not to stay compatible or emulate original game accurately. Lua scripts in kgdoom.wad for original games do not reflect 100% original game behavior and are provided only for basic compatibility.\n\nInstall\nTo install on Switch, you currently have to use HBL.\nCopy kgdoom.nro and kgdoom.wad to /switch/kgdoom/ on your SD card. Also copy any IWADs you have to this directory.\nIf you want to run PWAD mods, create directory /switch/kgdoom/pwads/ and copy these there.\nWhen you start kgdoom, you will see WAD menu where you can pick IWAD, and optionally PWAD.\n",
+  "category": "game",
+  "license": "ISC License",
+  "homepage": "https://github.com/kgsws/kgdoom/commit/926b58c738a8458a31627a430611d1bdf6820c13",
+  "binary": "switch/kgdoom/kgdoom.nro",
+  "appCreated": "31/03/2018",
+  "channels": [
+    "4tu"
+  ]
+}

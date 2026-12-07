@@ -1,0 +1,15 @@
+{
+  "id": "pusha",
+  "title": "Push A NX",
+  "author": "Maschell",
+  "description": "Push A as fast as you can",
+  "details": "Back to the roots. Back in 2008 I started with writing homebrew on Wii. The first game I created was Push A.\nNow, almost 10 years later, I quickly wrote a new version for the Switch.\nHave fun!\nHuge thanks to vgmoose, based on his examples.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Maschell/PushA_NX",
+  "binary": "switch/pusha.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

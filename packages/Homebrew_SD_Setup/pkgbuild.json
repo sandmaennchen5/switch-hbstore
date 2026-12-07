@@ -1,0 +1,15 @@
+{
+  "id": "Homebrew_SD_Setup",
+  "title": "Homebrew SD Setup",
+  "author": "noahc3",
+  "description": "Switch Homebrew App for SDSetup",
+  "details": "Warning: The current release of the app is buggy and not officially supported. You should strongly consider avoiding use of this app and instead use https://www.sdsetup.com or the Homebrew App Store until further notice.\n\nUpdate homebrew and CFW without ever leaving the comfort of your Switch!\nThis app allows you to access and download packages from www.sdsetup.com right on your Switch, no PC required! Many homebrews and CFWs can be updated without ever taking out your SD card.\n\nThe app features both touch controls and controller support via a cursor.\n\nSee the SDSetup repo for more information on the whole SDSetup project.",
+  "category": "legacy",
+  "license": "Mozilla PLv2",
+  "homepage": "https://github.com/noahc3/sdsetup-switch/releases",
+  "binary": "switch/Homebrew_SD_Setup/sdsetup-switch.nro",
+  "appCreated": "27/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

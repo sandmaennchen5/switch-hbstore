@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "DanyBOMB",
+    "repo": "Chess-NX",
+    "asset": "chess-nx.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/ChessNX/chess-nx.nro"
+    }
+  ]
+}

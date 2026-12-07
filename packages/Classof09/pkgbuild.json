@@ -1,0 +1,15 @@
+{
+  "id": "Classof09",
+  "title": "Class of '09",
+  "author": "catsandgats",
+  "description": "homebrew port of Class of '09 runtime",
+  "details": "A native Nintendo Switch homebrew port of the Class of '09 runtime.\n\nUnofficial fan project. Not affiliated with the game's developers or publishers, Nintendo, or Sony.\n\n*Release does NOT include any retail game assets - users must supply game folder\n\nCopy game folder from retail copy of Class of '09 to sdmc:/switch/class09/assets/ on the switch\n\nFinal folder layout should appear as sdmc:/switch/class09/assets/game/\n\nAI use: Co-written with AI.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/dannyboyjaros/switchclassof09",
+  "binary": "switch/class09/class09.nro",
+  "appCreated": "08/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

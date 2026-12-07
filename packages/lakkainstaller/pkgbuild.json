@@ -1,0 +1,14 @@
+{
+  "id": "lakkainstaller",
+  "title": "lakka installer",
+  "author": "etonedemid",
+  "description": "lakka installer",
+  "details": "Install any lakka version with one click\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/461",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/etonedemid/lakka-install-nx",
+  "binary": "switch/lakkainstaller/lakka-install-nx.nro",
+  "channels": [
+    "4tu"
+  ]
+}

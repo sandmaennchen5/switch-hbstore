@@ -1,0 +1,15 @@
+{
+  "id": "WarnelChawpiovs",
+  "title": "Warnel Chawpiovs",
+  "author": "Wololo",
+  "description": "Solo/Coop card game",
+  "details": "A card game based on a well known cooperative board game, with full rules enforcement, to play solo or (ultimately) multiplayer. Defeat villains with your team of heroes\nThese archives do not include resource files (images in particular). Resources will be automatically downloaded when the game starts (and it can take a while), unless you provide a separate \"core.zip\" file with those resources",
+  "category": "game",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/frwololo/warnel-chawpiovs",
+  "binary": "switch/WarnelChawpiovs/WC.nro",
+  "appCreated": "16/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

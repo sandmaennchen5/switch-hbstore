@@ -1,0 +1,14 @@
+{
+  "id": "haulNXlite",
+  "title": "haulNX-lite",
+  "author": "digdat0",
+  "description": "A ROM library manager for Nintendo Switc",
+  "details": "HaulNX Lite manages one central ROM library — sdmc:/roms/<console>/, across 60 supported console folders. Send files in from your PC, and HaulNX Lite handles the rest: it extracts archives, verifies dumps against the official DATs, files everything under the right console, and cleans up duplicates and strays. Point your emulators at sd:/roms once, and the library takes care of itself. A desktop companion and the on-device tools cover the whole loop — transfer, organize, verify, and maintain.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/829",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/digdat0/HaulNX-lite",
+  "binary": "switch/haulNXlite/HaulNX-Lite.nro",
+  "channels": [
+    "4tu"
+  ]
+}

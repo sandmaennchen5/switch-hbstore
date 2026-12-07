@@ -1,0 +1,15 @@
+{
+  "id": "psnes",
+  "title": "pSNES",
+  "author": "Cpasjuste",
+  "description": "A Snes9x port",
+  "details": "Installation\n\ncopy 'psnes' directory to '/switch/' directory on sdcard\ncopy roms to '/switch/psnes/roms/' directory on sdcard\n\nInformation\n\n\npSNES 'should' work on any firmware (based on libnx and snes9x.git)\npSNES actually support save states, 2x, 3x, fit, fit 4/3 and fullscreen hardware linear scaling and a simple (but nice?) ui.\npSNES ui support titles images (png), named as the rom name with png extension instead zip, in the 'previews' directory (to be created if needed).\npSNES does not actually support high resolution games...\npSNES use a database file for rom handling. You'll need a 'db.xml' file located alongside the application. The current 'db.xml' file comes from 'Hyperspin' website, and only contains USA 'good rom / no-intro' set. Your rom files must be zipped and named as per this set. You'll find in the 'database' directory this file as backup/reference (Super Nintendo Entertainment System - hyperspin.xml) + a complete set from dat-o-matic (datomatic.no-intro.org). Rename this file to 'db.xml' and (re)place it in the same directory as the executable to use this one. You can make your own database file with filtering from this great website.",
+  "category": "emu",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Cpasjuste/pemu/releases",
+  "binary": "switch/psnes/psnes.nro",
+  "appCreated": "18/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "NXSAND",
+  "title": "NXSAND",
+  "author": "Antoine BOucher",
+  "description": "GPU falling-sand sandbox for Nintendo Sw",
+  "details": "NXSand is a falling-sand sandbox game for Nintendo Switch homebrew. Paint sand, water, lava, fire, smoke, plants, ice, oil, acid, glass, metal, wood, and more on a live pixel grid, then watch the materials fall, flow, burn, melt, dissolve, and react. The game supports Joy-Con and touchscreen controls, a material ring, brush size controls, quick save, and up to three saved worlds.\n\nThe simulation runs on the GPU using OpenGL ES, with a Margolus-style cellular automaton fast material updates. NXSand is designed mainly for Switch, with desktop builds available for testing and development.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/antoinebou12/nxsand",
+  "binary": "switch/NXSand.nro",
+  "appCreated": "02/06/2026",
+  "channels": [
+    "4tu"
+  ]
+}

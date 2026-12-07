@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "enriquesomolinos",
+    "repo": "crb",
+    "asset": "crb.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/Crb/crb.nro"
+    }
+  ]
+}

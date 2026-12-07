@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "rmrf404",
+    "repo": "green-nx",
+    "asset": "green-nx.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/greennx/green-nx.nro"
+    }
+  ]
+}

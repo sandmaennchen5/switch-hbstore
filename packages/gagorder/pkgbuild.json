@@ -1,0 +1,15 @@
+{
+  "id": "gagorder",
+  "title": "Gag Order",
+  "author": "Adubbz",
+  "description": "Patches SuperNag",
+  "details": "Initial release. Expect a lack of polish, and possible issues. Tested only on 4.1.0.\n\nDisclaimer:\n\nI am not responsible for any issues or damage this causes.",
+  "category": "tool",
+  "license": ".",
+  "homepage": "https://github.com/Adubbz/Gag-Order/releases",
+  "binary": "switch/gagorder/gag-order.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

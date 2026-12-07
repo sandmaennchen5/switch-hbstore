@@ -1,0 +1,15 @@
+{
+  "id": "snek",
+  "title": "Snek",
+  "author": "d3st1nyh4x",
+  "description": "snek overlay for tesla launcher",
+  "details": "A Snake like overlay for Tesla Launcher.\n\nbeta release, no saves or high score, probably bugs.",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/d3st1nyh4x/snek/releases",
+  "binary": "none",
+  "appCreated": "31/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

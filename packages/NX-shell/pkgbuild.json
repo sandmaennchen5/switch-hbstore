@@ -1,0 +1,15 @@
+{
+  "id": "NX-shell",
+  "title": "NX-Shell",
+  "author": "joel16",
+  "description": "File Manager",
+  "details": "(Multi purpose file manager) to the Nintendo Switch.\n\n\nFeatures:\nDelete files and folders.\nCopy/Move files and folders.\nRename files and folders (standard switch keyboard).\nCreate files and folders (standard switch keyboard).\nDisplays file size\nImage viewer (GIF, JPG, PNG, WEBP)\nDisplays animated GIFs.\nExtract various archives such as ZIP, RAR, 7Z, ISO 9660, AR, XAR and others supported by libarchive.\nSorting options (Sort by name, date, size).\nToggle dark theme.\nAudio playback. (Following formats are supported: FLAC, IT, MOD, MP3, OGG, OPUS, S3M and WAV)\nTouch screen in most cases.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/joel16/NX-Shell/releases",
+  "binary": "switch/NX-Shell/NX-Shell.nro",
+  "appCreated": "08/08/2022",
+  "channels": [
+    "4tu"
+  ]
+}

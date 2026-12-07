@@ -1,0 +1,15 @@
+{
+  "id": "UMSDPong",
+  "title": "UMSDPong",
+  "author": "Kriperovich",
+  "description": "Just pong",
+  "details": "An ASCII pong port, see github.com/Kriperovich2/umsdpong-switch for source code.\n\nUMSD stands for ULTRA MEGA SUPER DUPER PONG!\n\n \"The legend returns. 8 years in the making. A revival of the game that started it all.\"",
+  "category": "concept",
+  "license": "n/a",
+  "homepage": "https://github.com/Kriperovich2/umsdpong-switch",
+  "binary": "switch/UMSDPong/UMSDPong.nro",
+  "appCreated": "07/06/2025",
+  "channels": [
+    "4tu"
+  ]
+}

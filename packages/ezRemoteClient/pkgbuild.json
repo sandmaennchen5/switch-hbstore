@@ -1,0 +1,15 @@
+{
+  "id": "ezRemoteClient",
+  "title": "ezRemote Client",
+  "author": "cy33hc",
+  "description": "Remote File Manager for FTP, SMB, WebDAV",
+  "details": "A File Manager application that allows you to connect the Switch to remote FTP, SMB, WebDAV servers to transfer and manage files.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/cy33hc/switch-ezremote-client",
+  "binary": "switch/ezremote-client.nro",
+  "appCreated": "31/03/2026",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Commander-Keen",
+  "title": "Commander Keen",
+  "author": "EliasOenal",
+  "description": "Modern Interpreter for the Commander Keen Games",
+  "details": "Over the last few weekends I have been porting the Commander Keen interpreter Commander Genius to the Nintendo Switch. I am quite happy with the current state of the port, which supports plenty of features. Most notably:\n\nMultiplayer co-op with up to four players\nTouch screen support\nIntegrated game downloader (Requires WiFi)\nNative resolution (+ scaling options)\n\nAction\tButton\nWalking directions (Left, Right, Up, Down) - Directional buttons (On left Joycon)\nJump\tA\nRun\tB\nPogo\tX\nShoot\tY\nBack/Menu  Plus +\nStatus\t   Minus –\nCamlead (Multiplayer)\tR\nHelp\tL\n\nADDING THE GAMES\nTo use the integrated downloader just select “+ More” after starting Commander Genius. Depending on the mirror the download sometimes takes up to ~30 seconds. If it still fails, just try again or download the games manually.\n\nIf the integrated downloader causes issues, or if one just wants to keep the Switch offline, the shareware titles can also be downloaded here and extracted to /switch/CommanderGenius/games/ on the SD card.\n\nNote: Besides the shareware episodes, Commander Genius also supports the commercial Commander Keen titles.\n\nSOURCE CODE\nMy patches to the Switch port can be found on GitHub and were built using devkitPro. Big thanks to Gerhard Stein for Commander Genius and his support that made this port possible. We will also be working to upstream the changes so the Switch port can keep up with the latest development.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/EliasOenal/Commander-Genius/releases",
+  "binary": "switch/CommanderGenius/CommanderGenius.nro",
+  "appCreated": "13/07/2020",
+  "channels": [
+    "4tu"
+  ]
+}

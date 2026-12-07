@@ -1,0 +1,15 @@
+{
+  "id": "DNS-MITM_Manager",
+  "title": "DNS-MITM_Manager",
+  "author": "znxDomain",
+  "description": "Tesla overlay to manage hosts files",
+  "details": "A Tesla Overlay to request atmosphere to reload the hosts file, and to toggle on/off hosts file entries. It will read all files in the /atmosphere/hosts/ directory.\n\nAll lines starting with # are treated as section Headers.\n\nIf the line starts with a digit, it is expected to be an IP address and toggleable.\n\nToggling is performed by prepending or removing a ;.\n\nAll other lines are simply ignored.\n\nHosts files are reloaded in DNS MITM each time the overlay is hidden.\n\n",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/znxDomain/DNS-MITM_Manager/releases",
+  "binary": "none",
+  "appCreated": "17/03/2023",
+  "channels": [
+    "4tu"
+  ]
+}

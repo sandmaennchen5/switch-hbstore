@@ -1,0 +1,14 @@
+{
+  "id": "EhViewerSwitch",
+  "title": "EhViewer Switch",
+  "author": "Schweik7",
+  "description": "E-Hentai/ExHentai reader & downloader",
+  "details": "EhViewer for Nintendo Switch is a homebrew client for E-Hentai and ExHentai, ported from the Android app EhViewer (C++17, libnx, SDL2). WARNING: the sites it browses host adult content.\n\n- Browse the front page, watched, popular, toplists and favorites (all 10 folders); search and save searches as subscriptions.\n- Gallery details: tags, comments, rating and favorites; tap a tag or the uploader to search.\n- Background downloads with resume, per-task pause and resume, and a live speed display. Read while downloading.\n- Reader in portrait (console held sideways), landscape or double-page mode, with saved progress.\n- Touch support and a Chinese/English UI.\n\nSetup: put your site cookies (ipb_member_id, ipb_pass_hash, and igneous for ExHentai) in sdmc:/config/EhViewerSwitch/cookies.ini, and a cacert.pem next to it (included in the release zip).\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/919",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Schweik7/EhViewer-Switch",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/EhViewerSwitch/EhViewerSwitch.nro"
+}

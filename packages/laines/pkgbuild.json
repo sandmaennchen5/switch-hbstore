@@ -1,0 +1,15 @@
+{
+  "id": "laines",
+  "title": "LaiNES",
+  "author": "Kevoot",
+  "description": "NES Emulator for Nintendo Switch",
+  "details": "Original by AndreaOrru Port by Kevoot\nCompact, cycle-accurate NES emulator in ~1000 lines of C++.\n\nThe emulator comes bundled with a simple GUI to navigate the filesystem and set preferences. Use DPAD and 'A' to operate it. 'R' toggles between emulation and menu.",
+  "category": "emu",
+  "license": "BSD-2-Clause",
+  "homepage": "https://github.com/Kevoot/LaiNESwitch",
+  "binary": "switch/LaiNes/LaiNes.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

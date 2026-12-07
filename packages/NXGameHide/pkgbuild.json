@@ -1,0 +1,13 @@
+{
+  "id": "NXGameHide",
+  "title": "NX-GameHide",
+  "author": "chu3",
+  "description": "Hide and restore games in the HOME menu through Tesla.",
+  "details": "Hide and restore games in the Nintendo Switch HOME menu through Tesla without deleting games or save data.\n\nSelect a game and press A to toggle visibility, or choose Show all games to restore the full list. All console users share the same hidden list. Close a game before changing its visibility. Games may still appear in search, groups or other launchers.\n\nRequires Atmosphere, Tesla Menu and nx-ovlloader. Tested on HOS 22.5.0 / Atmosphere 1.11.2. Extract the release ZIP to the SD card root and fully reboot.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/928",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/chuthree/nx-gamehide",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "JoyOffLite",
+  "title": "JoyOffLite",
+  "author": "bembee",
+  "description": "Turn off your controllers for good.",
+  "details": "A simple Nintendo Switch homebrew app that puts original Joy-Con and Pro controllers into shipment low-power mode and disconnects them.\n\nAI use: AI-assisted.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1073",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/bembee/JoyOffLite",
+  "binary": "switch/JoyOffLite.nro",
+  "channels": [
+    "4tu"
+  ]
+}

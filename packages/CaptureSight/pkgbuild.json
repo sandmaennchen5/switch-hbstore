@@ -1,0 +1,15 @@
+{
+  "id": "CaptureSight",
+  "title": "CaptureSight",
+  "author": "zaksabeast",
+  "description": "view Pokemon, Raid seeds, Future shiny frames/IVs, and more!",
+  "details": "CaptureSight is a Nintendo Switch homebrew to view Pokemon data while playing Pokemon games.\n\nFeatures:\nView Pokemon species, attacks, IVs, etc. for\nWild Pokemon\nIn-Trade Pokemon\nRaid Pokemon\nParty Pokemon\nBox Pokemon\nView all Active Dens\nCurrent seed for Raid RNG\nThe number of advances until a Shiny Pokemon\nSpecies of a den (has a bug with event Pokemon - see below)\nStars of a den\nFind the raid seed that created a Pokemon\nJoin a trade or raid with a person who doesn't have custom firmware and use CaptureSight to get their raid seed\nView upcoming IVs for any den or Pokemon raid seed\nSince CaptureSight can show the next shiny frame, upcoming IVs, and seed that created a Pokemon, no external tools are needed for Raid RNG\nWith raid and trade views, anyone without custom firmware only needs to know someone with custom firmware to do Raid RNG\nThe Applet has translations for multiple langues based on the Switch language setting\nHow do I use CaptureSight?\nTo use the applet:\n\nDownload the latest CaptureSight\nStart Pokemon Sword, Shield, Brilliant Diamond or Shining Pearl\nOpen the homebrew menu and launch CaptureSight\nTo use the overlay:\n\nSetup WerWolv's Tesla - https://gbatemp.net/threads/tesla-the-nintendo-switch-overlay-menu.557362/\nUnzip the archive to get CaptureSight.ovl\nStart Pokemon Sword, Shield, Brilliant Diamond or Shining Pearl\nPress the key combo to open Tesla Menu (L + Dpad Down + R joystick as of this writing)\nOpen CaptureSight with Tesla\n",
+  "category": "tool",
+  "license": "Lesser GPLv3",
+  "homepage": "https://github.com/zaksabeast/CaptureSight/releases/",
+  "binary": "none",
+  "appCreated": "25/05/2023",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "NX-Update-Checker",
+  "title": "NX-Update-Checker",
+  "author": "16BitWonder",
+  "description": "Content Checker",
+  "details": "A small console application that checks a Switch's installed contents against a provided versionlist for newer updates, and then writes the titles with newer updates and the latest version to sdmc:/Available-Updates.txt.\n\nUsage\nReswitched versionlist.json format has been deprecated and will no longer function with this application\nUsers must now download the latest versions.txt from the titledb Repository and place it within the same directory as the nro\nHaving switched to titledb, this application can now additionally parse available updates for installed DLC\nRun the nro with your favorite variation of the HBMenu\nWatch the pretty text move across the screen\nProfit(?)\nNotice\nThis app was specifically written to parse the versionlists posted in the ReSwitched Discord Server, if you provide a versionlist.json with even a slightly different format it is likely this application will not parse it correctly.\n\nKudos\nBig thanks to the folks over at the Reswitched Discord that have set up the versionlist bot. Without a nice stream of updated versionlists this wouldn't be feasible.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/16BitWonder/NX-Update-Checker/releases",
+  "binary": "switch/NX-Update-Checker/NX-Update-Checker.nro",
+  "appCreated": "23/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

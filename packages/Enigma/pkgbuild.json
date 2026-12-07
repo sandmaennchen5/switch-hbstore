@@ -1,0 +1,15 @@
+{
+  "id": "Enigma",
+  "title": "Enigma",
+  "author": "rsn8887",
+  "description": "A port of Enigma",
+  "details": "Enigma is a puzzle game inspired by Oxyd on the Atari ST and Rock'n'Roll on the Amiga. The object of the game is to find uncover pairs of identically colored Oxyd stones. Simple? Yes. Easy? Certainly not! Hidden traps, vast mazes, laser beams, and, most of all, countless hairy puzzles usually block your direct way…\n\n\nDetailed information about the game can be found here: http://www.nongnu.org/enigma/index.html\n\nVita/Switch-exclusive features\ngame controller support: analog joystick mouse controls and button mappings\nfront and rear touch controls with left/right mouse click gestures\ncomplete level packages with >3,000 levels and pre-calculated preview screenshots\nBluetooth/USB keyboard and mouse support. The Vita supports only a limited number of BT devices, tested working with Jelly Bean BT keyboard and mouse combo ASIN:B06Y56BBYP and with the standalone Jelly Comb Bluetooth Wireless Mouse ASIN:B075HBDWCF. The Switch supports only a limited number of USB mice. Tested working with Logitech M187.\n\nControls (controls updated with version 1.08)\nLeft analog stick = analog control of the marble and mouse pointer\nSquare / Y / L-trigger = select menu items, use object in game (left mouse button)\nTriangle / X / R-trigger = cycle through inventory items (right mouse button)\nCross / A = ok in menu (return)\nCircle / B = back / in-game menu (escape key)\nStart / Plus = help screen (F1)\nSelect / Minus = destroy marble and remove one life (F3)\nR-trigger + Select / R-trigger + Minus = restart level (shift-F3)\n\nDpad in menu = quick-select menu items (arrow keys)\nDpad left/right in game = quick-change mouse speed\nDpad up/down in game = cycle through previous messages\n\nFront touch = analog control of the marble and mouse pointer\nRear touch = analog control of the marble and mouse pointer (Vita only)\nSingle finger tap = select menu items, use object in game (left mouse button)\nDual finger tap = cycle through inventory items (right mouse button)\n\nDual finger tap works by holding one finger down and quickly tapping with a second finger somewhere else.\n\nMouse sensitivity can be adjusted in options or in-game via dpad left/right. The setting affects analog joystick, touch, and real bluetooth/USB mice.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/rsn8887/Enigma/releases",
+  "binary": "switch/enigma/enigma.nro",
+  "appCreated": "12/06/2021",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "TestApp",
+  "title": "TestApp",
+  "author": "pwsincd",
+  "description": "Testing App",
+  "details": "Test 02",
+  "category": "tool",
+  "license": "none",
+  "homepage": "https://fortheusers.org",
+  "binary": "none",
+  "appCreated": "14/06/2024",
+  "channels": [
+    "4tu"
+  ]
+}

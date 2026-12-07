@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/burlone0/NXStream/releases/download/switch-v1.0.0/NXStream-1.0.0-switch.zip",
+    "version": "v1.0.0"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

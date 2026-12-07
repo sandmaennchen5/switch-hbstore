@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "digdat0",
+    "repo": "HaulNX-lite",
+    "asset": "HaulNX-Lite.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/haulNXlite/HaulNX-Lite.nro"
+    }
+  ]
+}

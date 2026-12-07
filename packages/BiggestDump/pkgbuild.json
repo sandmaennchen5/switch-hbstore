@@ -1,0 +1,15 @@
+{
+  "id": "BiggestDump",
+  "title": "BiggestDump",
+  "author": "J-D-K",
+  "description": "Update Dumper",
+  "details": "Open Source Switch Update Dumper based on JKSV's code.\n\nInfo\nbiggestDump will dump pending updates from your Nintendo Switch's NAND to SDMC. Once it is complete, you can use ChoiDujourNX to install them without burning your fuses. Update data is dumped to sdmc:/Update/.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/J-D-K/biggestDump/releases",
+  "binary": "switch/BiggestDump/biggestDump.nro",
+  "appCreated": "22/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "TegraExplorer",
+  "title": "TegraExplorer",
+  "author": "suchmememanyskill",
+  "description": "A payload-based file manager for your switch!",
+  "details": "A payload-based file explorer for your switch!\n\nUsage\nGet your favorite payload injector\nInject TegraExplorer as a payload\nNavigate around the menus using the vol+, vol- and power buttons\n\nFunctions\nNavigate the SD card\nNavigate the System partition of your sysnand/sysmmc\nInteract with files\nDeleting, copying or moving files\nLaunching payloads files\nViewing the hex data of a file\nInteracting with folders\nDeleting or copying folders\nDumping your current firmware to sd\nFormatting the sd card\nSupport\nFor general CFW support, go to the Nintendo Homebrew discord\n\nFor question specifically for TegraExplorer, go to my discord\n\nCredits\nBased on Lockpick_RCM, and thus also based on Hekate\n\nLots of help from:\n\nshchmue\nDenn",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/suchmememanyskill/TegraExplorer/releases",
+  "binary": "none",
+  "appCreated": "29/07/2024",
+  "channels": [
+    "4tu"
+  ]
+}

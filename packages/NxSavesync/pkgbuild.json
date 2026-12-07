@@ -1,0 +1,14 @@
+{
+  "id": "NxSavesync",
+  "title": "Nx Savesync",
+  "author": "Angelpro09_Dev",
+  "description": "Sync your savedata with yours emulators",
+  "details": "Sync your savedata with yours emulators automatycally.\nYou play on the Switch, put it down, open the emulator on your PC, and your save file is there. You play on your PC, go back to the console, and it's there too. No cables, no manually copying folders, no need to remember anything.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/736",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Angelpro09xd/nxsavesync",
+  "binary": "switch/nxsavesync.nro",
+  "channels": [
+    "4tu"
+  ]
+}

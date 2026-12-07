@@ -1,0 +1,15 @@
+{
+  "id": "max_nx",
+  "title": "Max Payne Mobile",
+  "author": "fgsfdsfgs",
+  "description": "Max Payne portable version.",
+  "details": "This is a wrapper/port of the Android version of Max Payne Mobile. It loads the original game binary, patches it and runs it. This is probably not entirely stable yet, so expect issues.\n\nThis is a port of the PS Vita version adapted to work on the Switch with AArch64 .so files.\n\n\nYou're going to need:\n\n.apk file for version 1.7 (latest version at the time of writing) that includes arm64-v8a libraries;\n.obb file for version 1.6 or 1.7 (usually located at /sdcard/android/obb/com.rockstar.maxpayne/main.3.com.rockstar.maxpayne.obb).\nBoth files can be obtained from your phone if you have a copy of the game installed. Both files can be opened or extracted with anything that can extract .zip files.\n\nTo install:\n\nCreate a folder called maxpayne in the switch folder on your SD card.\nExtract the contents of the assets folder from your .apk to /switch/maxpayne/.\nExtract lib/arm64-v8a/libMaxPayne.so from your .apk to /switch/maxpayne/.\nExtract the contents of the .obb file into /switch/maxpayne/. You can skip all the .msf files except for MaxPayneSoundsv2.msf and any extra languages that you want.\n\nNotes\n\nThis will not work in applet/album mode: even though MEMORY_MB can very well be lowered to 232MB in config.h, there's still 0MB left after the newlib heap is allocated. This can probably be fixed later. For now use a game override or NSP hbmenu.\n\nThe port has an extra config file, located at /switch/maxpayne/config.txt. It is created when you first run the game and allows you to tweak some internal settings. For more detailed descriptions of said settings check the wiki article.\n\nThe game will show an error message if it detects that anything is wrong. Please read those and check the relevant parts of your setup.\n\nIf the error says Could not find symbol ..., that likely means you have the wrong .apk or .so file. You need version 1.7, others will not work. Make sure also that you've extracted libMaxPayne.so from the arm64-v8a subfolder.\n\nIf the game crashes on startup, please post an issue with your last crash report attached.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/fgsfdsfgs/max_nx/releases",
+  "binary": "switch/maxpayne/max_nx.nro",
+  "appCreated": "14/03/2021",
+  "channels": [
+    "4tu"
+  ]
+}

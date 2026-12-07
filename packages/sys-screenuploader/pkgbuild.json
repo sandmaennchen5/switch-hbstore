@@ -1,0 +1,15 @@
+{
+  "id": "sys-screenuploader",
+  "title": "sys-screenuploader",
+  "author": "bakatrouble",
+  "description": "Screenshot uploader",
+  "details": "Homebrew Nintendo Switch NSP sysmodule for automatic upload of screen captures to remote server.\n\nFor instructions see https://screenuploader.bakatrouble.me\n\nWebsite repo",
+  "category": "advanced",
+  "license": "Lesser GPLv3",
+  "homepage": "https://github.com/bakatrouble/sys-screenuploader/releases",
+  "binary": "none",
+  "appCreated": "02/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

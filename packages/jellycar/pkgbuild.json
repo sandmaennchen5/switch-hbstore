@@ -1,0 +1,15 @@
+{
+  "id": "jellycar",
+  "title": "JellyCar",
+  "author": "Drakon",
+  "description": "JellyCar for Swich",
+  "details": "It finally happened. Switch version of the game is released.\nIt took me far more time that i was expecting..\n\nTo clarify – It wasn’t so hart to port it to Swich. There’s OpenGL 4.3 for rendering, SDL2 for sound , input and touch is also easy. More challenging was finding Switch that I could use to test game\n\nSimply I didn’t have time or power to work on it.\n\nSource code will be released shortly after some last cleanup.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://marcinp.xyz/2020/03/14/jellycar-for-swich/",
+  "binary": "switch/jellycar/JellyCar.nro",
+  "appCreated": "16/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

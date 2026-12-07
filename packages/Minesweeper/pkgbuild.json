@@ -1,0 +1,15 @@
+{
+  "id": "Minesweeper",
+  "title": "Minesweeper",
+  "author": "rincew1nd",
+  "description": "Minesweeper for Switch",
+  "details": "Basic implementation of Minesweeper in C++ and SDL2 for Nintendo Switch.\n\nFeel free to report bugs and contribute!\n\nControls\nPlus for exit\nTouch screen for anything else",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/rincew1nd/Minesweeper-Switch/releases",
+  "binary": "switch/Minesweeper/Minesweeper-Switch.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

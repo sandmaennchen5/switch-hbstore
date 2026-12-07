@@ -1,0 +1,15 @@
+{
+  "id": "Eevee",
+  "title": "Eevee",
+  "author": "melsbacksfriend",
+  "description": "A free, offline Pokémon Home alternative",
+  "details": "Features currently available:\nBank\nCloning\n\nFeatures planned:\nEditing\n\nOrigin behind the name:\nI named this program Eevee because of something funny my brother said about Eevee and a Joy-Con. For more info, go to the funny-stories channel on my Discord server https://discord.gg/nxrSSs9",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/melsbacksfriend/Eevee/releases",
+  "binary": "switch/Eevee/Eevee.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

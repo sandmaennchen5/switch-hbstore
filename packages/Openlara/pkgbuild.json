@@ -1,0 +1,15 @@
+{
+  "id": "Openlara",
+  "title": "OpenLara",
+  "author": "XProger",
+  "description": "Classic Tomb Raider open-source engine",
+  "details": "Classic Tomb Raider open-source engine\n\ninspired by OpenTomb project http://opentomb.github.io/\n\nNOTE THIS DOWNLOAD INCLUDES A PLAYABLE PSX VERSION OF THE GAME.\nYOU CAN HOWEVER FOLLOW THE INSTRUCTIONS BELOW.\n\nInstructions:\n\nfor original PC, PSX and Sega Saturn CD version owners\n\n    copy data from your CD into /switch/OpenLara/\n    (! to extract content from PSX CD images please use this tool https://github.com/m35/jpsxdec !)\n\nfor ported android version owners\n\n    unzip data file /sdcard/obb/com.squareenix.tombraider1classic/main.42.com.squareenix.tombraider1classic.obb into /switch/OpenLara/\n\nfor Steam/GOG version owners\n\n    go to ..\\Steam\\steamapps\\common\\Tomb Raider (I)\\ and run dosbox.exe\n    enter these commands\n        mount C .\n        imgmount d '.\\game.dat' -t iso -fs iso\n        xcopy D:\\DATA\\ C:\\DATA\\\n    after that you'll get level files in the new 'DATA' folder copy them into /switch/OpenLara/\n\nfor advanced users\n\n    copy level and title screen files (PHD, PSX, PCX, PNG, RAW, SAT, SAD, SPR, SND, BIN) into '/switch/OpenLara/level/1/'\n    copy audiotrack files (track_*.ogg, track_*.mp3) into '/switch/OpenLara/audio/1/'\nSTEP 2: Open switchbrew hbmenu (Album app) and run OpenLara\n\nTo switch into two players mode hold L and R buttons on both joy-cons.\nClicking on the sticks mapped as Start button and used to respawn your player to the position of another.\nHold L and R buttons on the one of joy-cons to switch back to single player mode.\n\nFeedback:\n    bug reports : https://github.com/XProger/OpenLara/issues\n    questions   : https://www.facebook.com/OpenLaraTR",
+  "category": "game",
+  "license": "BSD v2",
+  "homepage": "https://github.com/XProger/OpenLara/releases",
+  "binary": "switch/OpenLara/OpenLara.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

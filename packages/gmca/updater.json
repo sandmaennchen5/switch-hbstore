@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "thcolin",
+    "repo": "gamepad-media-center-aggregator",
+    "asset": "GMCA.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/GMCA.nro"
+    }
+  ]
+}

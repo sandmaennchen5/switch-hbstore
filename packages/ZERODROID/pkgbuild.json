@@ -1,0 +1,15 @@
+{
+  "id": "ZERODROID",
+  "title": "ZERODROID",
+  "author": "Zero Data",
+  "description": "Unofficial Boosteroid cloud-gaming client for Nintendo Switch homebrew.",
+  "details": "ZERODROID is an open-source, unofficial Boosteroid cloud-gaming client for Nintendo Switch homebrew. It provides QR device login, a controller-first library, native H.264 video, Opus audio and full Joy-Con/Pro Controller input. v0.8.2 adds system-keyboard search, Favorites and Recently Played tabs, Spanish/English UI, server-region preferences and a live gateway ping meter. It requires a legitimate Boosteroid account and title takeover; Album/applet mode lacks enough memory. ZERODROID contains no games, CFW, DRM bypasses or Nintendo software and is not affiliated with Boosteroid or Nintendo. Application data stays under sdmc:/switch/ZERODROID/.",
+  "category": "tool",
+  "license": "Apache v2",
+  "homepage": "https://github.com/elzerdodata/ZERODROID",
+  "binary": "switch/ZERODROID/ZERODROID.nro",
+  "appCreated": "07/08/2026",
+  "channels": [
+    "4tu"
+  ]
+}

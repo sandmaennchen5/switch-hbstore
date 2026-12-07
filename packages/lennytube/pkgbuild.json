@@ -1,0 +1,15 @@
+{
+  "id": "lennytube",
+  "title": "lennytube",
+  "author": "noirscape",
+  "description": "Youtube on the Nintendo Switch",
+  "details": "Youtube on the Nintendo Switch (NRO format).\n\nRationale\nThe YouTube title on the Switch is only usable if one is not banned, since the title in question logs in on Nintendo Network. Whilst it's possible to bypass this by patching the YouTube app, this is far from ideal as the resulting file is not allowed to be shared.\n\nThis application aims to circumvent that last problem by launching it's own WifiApplet, meaning no copyrighted data is ever involved.\n\nLimitations\nDesktop mode only (TV mode is inaccessible, Mobile doesn't play videos properly).\nWorks only from APPLICATION mode (it will display a warning and instructions how to do this if you're still running from APPLET).",
+  "category": "tool",
+  "license": "Affero GPLv3",
+  "homepage": "https://github.com/noirscape/lennytube/releases",
+  "binary": "switch/lennytube/lennytube.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

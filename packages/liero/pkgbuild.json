@@ -1,0 +1,15 @@
+{
+  "id": "liero",
+  "title": "Liero",
+  "author": "idle_zealot",
+  "description": "A Port of Liero",
+  "details": "This is the fork of Liero made by and for the Nintendo Switch homebrew community of Liero players. Compared to Leiro (orbmit edition) it contains:\n\nRun on the Nintendo Switch\n\nThat's right! This is a straight port of the orbmit edition to the Switch. It relies on libnx and the associated SDL2 implementation.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/bmollot/liero/releases",
+  "binary": "switch/liero/openliero.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "Donut",
+  "title": "Donut",
+  "author": "Ted Was Here",
+  "description": "Spinning donut rendered with ascii chars",
+  "details": "This project was inspired by the ascii donut that someone else ported to the Wii. I put it on the Switch.",
+  "category": "_misc",
+  "license": "n/a",
+  "homepage": "https://github.com/tedlipper/Switch-Ascii-Donut",
+  "binary": "switch/Donut/Donut.nro",
+  "appCreated": "09/04/2025",
+  "channels": [
+    "4tu"
+  ]
+}

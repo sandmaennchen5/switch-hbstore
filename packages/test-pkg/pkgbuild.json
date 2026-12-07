@@ -1,0 +1,14 @@
+{
+  "id": "test-pkg",
+  "title": "Test",
+  "author": "Fortheusers",
+  "description": "Test package",
+  "details": "Dont mind me, I am just a test package",
+  "category": "_misc",
+  "license": "none",
+  "binary": "switch/sdl-hello.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

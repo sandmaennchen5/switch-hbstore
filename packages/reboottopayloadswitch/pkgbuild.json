@@ -1,0 +1,15 @@
+{
+  "id": "reboottopayloadswitch",
+  "title": "reboottopayloadswitch",
+  "author": "metehankaygsz",
+  "description": "Allows to boot payload file from hbmenu",
+  "details": "(SXOS,Atmosphere,ReiNX,Hekate) You must rename payload file as 'payload.ini' and copy it to the SD card Atmosphere's Reboot to Payload, modified to boot payload.bin\n\nThis is Atmosphere's reboot to payload code, modified to change the directory is looks for the reboot payload in.\n\nThe original files can be found in GitHub here: https://github.com/Atmosphere-NX/Atmosphere https://github.com/Adran-Marit/Reboot-to-Payload",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/metehankaygsz/reboottopayloadswitch/releases",
+  "binary": "switch/reboottopayloadswitch/Reboot.nro",
+  "appCreated": "07/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

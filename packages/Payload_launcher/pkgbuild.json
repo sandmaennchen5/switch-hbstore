@@ -1,0 +1,15 @@
+{
+  "id": "Payload_launcher",
+  "title": "Payload_Launcher",
+  "author": "Such Meme, Many Skill",
+  "description": "Launch payloads via the reboot-to-payload system",
+  "details": "With this app you can list a folder, and launch payloads inside of it. You can also favourite a payload for quick launching with X, and set the currently selected payload as atmosphere's reboot payload by pressing -.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/suchmememanyskill/Payload_Launcher",
+  "binary": "switch/Payload_launcher/Payload_Launcher.nro",
+  "appCreated": "21/11/2021",
+  "channels": [
+    "4tu"
+  ]
+}

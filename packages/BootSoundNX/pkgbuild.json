@@ -1,0 +1,15 @@
+{
+  "id": "BootSoundNX",
+  "title": "BootSoundNX",
+  "author": "KranKRival",
+  "description": "A system module that plays sound on the nintendo switch boot !",
+  "details": "A system module that plays sound on the nintendo switch boot !\n\nNotes\nMP3 Only!\n\nChange Sound\n\nto replace the boot sound replace it with your sound in sdmc://config/BootSoundNX/sound/bootsound.mp3\n\ncredits: jakibaki",
+  "category": "advanced",
+  "license": "Apache v2",
+  "homepage": "https://github.com/KranKRival/BootSoundNX/releases",
+  "binary": "none",
+  "appCreated": "18/09/2019",
+  "channels": [
+    "4tu"
+  ]
+}

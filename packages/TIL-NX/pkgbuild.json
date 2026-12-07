@@ -1,0 +1,15 @@
+{
+  "id": "TIL-NX",
+  "title": "TIL NX",
+  "author": "Manurocker95",
+  "description": "TIL the game for Nintendo Switch",
+  "details": "TIL the game for nintendo switch\n\nThe Dev has very little info on the application.",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Manurocker95/TIL_NX/releases",
+  "binary": "switch/TIL-NX/TIL_NX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

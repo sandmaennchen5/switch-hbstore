@@ -1,0 +1,15 @@
+{
+  "id": "ComicNX",
+  "title": "ComicNX",
+  "author": "HookedBehemoth",
+  "description": "online comic browser for the Nintendo Switch",
+  "details": "Shitty comic-browser for your Nintendo Switch.\n\nThis uses my Plutonium fork because I rescale Image-Elements on reloading an Image and menuitems should be rescalled and centered.\n\nLicensing\n\nThis software is licensed under the terms of the GPLv2.\n\nCredits\n\nswitchbrew for the libnx project and the extensive documentation, research and tool development pertaining to the Nintendo Switch.\ndevkitPro for the devkitA64 toolchain and libnx support.\natlasnx for Swurl and some util methods\nXorTroll for Plutonium",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/HookedBehemoth/ComicNX/releases",
+  "binary": "switch/ComicNX/ComicNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

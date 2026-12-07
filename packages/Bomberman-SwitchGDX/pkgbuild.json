@@ -1,0 +1,15 @@
+{
+  "id": "Bomberman-SwitchGDX",
+  "title": "BombermanGDX",
+  "author": "TheLogicMaster",
+  "description": "A Bomberman game made with LibGDX and ported to Switch",
+  "details": "This is a Bomberman game made with the LibGDX Java game framework and ported to the Switch using the SwitchGDX project.\n\nDeveloper: Eugene Huang\nBackend and port: Justin Marentette",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/TheLogicMaster/Bomberman-SwitchGDX",
+  "binary": "switch/Bomberman_libGdx.nro",
+  "appCreated": "28/08/2022",
+  "channels": [
+    "4tu"
+  ]
+}

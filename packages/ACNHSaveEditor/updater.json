@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/cbreezy210/ACNH-Save-Editor/releases/download/v.1.4.0/acnh_editor_v1.4.0.zip",
+    "version": "1.4.0"
+  },
+  "install": [
+    {
+      "from": "acnh_editor_v1.4.0/switch/acnh_editor/",
+      "to": "switch/acnh_editor/"
+    }
+  ]
+}

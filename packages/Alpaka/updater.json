@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/MineNiteYT/Switch-Alpaka/releases/download/v.0.5.0/alpaka-gui-0.5.0-sdcard.zip",
+    "version": ".0.5.0"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

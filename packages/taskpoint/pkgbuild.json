@@ -1,0 +1,14 @@
+{
+  "id": "taskpoint",
+  "title": "taskpoint",
+  "author": "goldingking",
+  "description": "一个运行在 Nintendo Switch 上的任务发布-积分奖励-商城兑换生态",
+  "details": "跑在switch平台的任务积分工具，适用于父母给孩子分任务，孩子完成任务得到积分换取奖励\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/931",
+  "category": "tool",
+  "license": "Apache v2",
+  "homepage": "https://github.com/goldingking/taskpoint",
+  "binary": "switch/taskpoint/TaskPoint.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "RadioNX",
+  "title": "RadioNX",
+  "author": "Muveeer",
+  "description": "Explore the world through radio",
+  "details": "RadioNX is a free internet radio application  that combines worldwide radio, GTA radio stations, and an interactive exploration experience.\n\nAI use: Co-written with AI.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1098",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Muveeer/RadioNX",
+  "binary": "switch/RadioNX/RadioNX.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "JoyConMouse",
+  "title": "JoyConMouse",
+  "author": "KranKRival",
+  "description": "POC of mouse cursor using SDL2",
+  "details": "this is a proof of concept of a mouse created with sdl2 and controlled by the left analog stick of the joycon theres button added to determine the button press",
+  "category": "_misc",
+  "license": "Apache v2",
+  "homepage": "https://github.com/KranKRival/JoyConMouse/releases",
+  "binary": "switch/JoyConMouse/JoyCon_Mouse_POC.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

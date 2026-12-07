@@ -1,0 +1,15 @@
+{
+  "id": "GuitarNX",
+  "title": "GuitarNX",
+  "author": "Tijeras94",
+  "description": "A Guitar Hero like game",
+  "details": "GuitarNX is a game based on the Guitar Hero video game in which we must play the colored notes that come towards us, the difficulty of the songs vary but contains 4 levels for each of which are ; Super Easy, Easy, Medium, Expert, all of them depending on the properties of the song.\n\nYou can add music from the format of \"Frets on fire\" : visit http://fretsonfire.wikidot.com/custom-songs",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/Tijeras94/GuitarNX/releases",
+  "binary": "switch/GuitarNX/GuitarNX.nro",
+  "appCreated": "23/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

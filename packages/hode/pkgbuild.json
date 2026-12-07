@@ -1,0 +1,15 @@
+{
+  "id": "hode",
+  "title": "hode",
+  "author": "usineur",
+  "description": "engine used in the game Heart of Darkness",
+  "details": "About:\n------\n\nhode is a reimplementation of the engine used by the game 'Heart of Darkness'\ndeveloped by Amazing Studio.\n\nRunning:\n--------\n\nBy default the engine will try to load the files from the current directory\nand start the game from the first level.\n\nThese defaults can be changed using command line switches :\n\n    Usage: hode [OPTIONS]...\n    --datapath=PATH   Path to data files (default '.')\n    --level=NUM       Start at level NUM\n    --checkpoint=NUM  Start at checkpoint NUM\n\nDisplay and engine settings can be configured in the 'hode.ini' file.\n\nStatus:\n-------\n\nWhat is working :\n* Andy\n* Cinematics (PAF)\n* Hint screens\n* Level screens\n* Monsters logic (MST)\n* Plasma Cannon\n* Shooting collisions\n* Sound playback (SSS)\n* Special Powers\n\nWhat is missing :\n* Menus\n\n\nCredits:\n--------\n\nAll the team at Amazing Studio for possibly the best cinematic platformer ever developed.\n\nTHIS PACKAGE CONTAINS THE PC DEMO FILES FOR YOU TO TRY.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/usineur/hode/releases",
+  "binary": "switch/hode/hode.nro",
+  "appCreated": "29/10/2019",
+  "channels": [
+    "4tu"
+  ]
+}

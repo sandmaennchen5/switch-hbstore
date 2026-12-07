@@ -1,0 +1,14 @@
+{
+  "id": "NXStation",
+  "title": "NXStation",
+  "author": "jiraiya78",
+  "description": "Retro game frontend for Nintendo Switch",
+  "details": "Retro game frontend for Nintendo Switch with RetroArch+Cores integration, batch scrapping ScreenScrapper support and themes.\n\nNXStation is a Switch-native launcher for retro game libraries. It is not a web wrapper or a PC port squeezed onto handheld hardware. It is written in C++ for the Switch, tuned for controller and touchscreen, and designed to feel as responsive as the games you launch from it.\n\nWhether you are curating a modest SD card collection or a multi-system archive, NXStation helps you see your library — box art, thumbnails, descriptions, and video previews — without leaving the console.\n\nMedia collection compatibility\nFully compatible with ES-DE-style media layouts. Drop your collection’s artwork, thumbnails, and gamelist.xml into your roms folders and NXStation recognizes them immediately. No tedious re-import ritual.\n\nBatch scraping\nOnline scraper integration with ScreenScraper.fr — pull box art, screenshots, metadata, and preview videos in a single pass, per game or across an entire system.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/748",
+  "category": "loader",
+  "license": "Apache v2",
+  "homepage": "https://github.com/jiraiya78/NXStation",
+  "binary": "switch/NXStation.nro",
+  "channels": [
+    "4tu"
+  ]
+}

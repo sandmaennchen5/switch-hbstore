@@ -1,0 +1,15 @@
+{
+  "id": "sys-ftpd-next",
+  "title": "sys-ftpd Next",
+  "author": "nyanpasu64",
+  "description": "ftpd sysmodule with hangs fixed",
+  "details": "Continuation of cathery's sys-ftpd. Fixes crashes from browsing multiple files and folders.\n\nAI use: Human-written.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/nyanpasu64/sys-ftpd",
+  "binary": "none",
+  "appCreated": "08/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

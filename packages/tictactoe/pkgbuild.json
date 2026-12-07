@@ -1,0 +1,15 @@
+{
+  "id": "tictactoe",
+  "title": "TicTacToe for NX",
+  "author": "SH3RLOCK",
+  "description": "Tic Tac Toe",
+  "details": "I developed an Alpha for a Tic Tac Toe on Nintendo Switch. Someone interested to try it out? I don't have a Switch with 3.0.",
+  "category": "game",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/alpha-tictactoe-for-nx.497196/",
+  "binary": "switch/ttt2.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

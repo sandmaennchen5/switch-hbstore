@@ -1,0 +1,15 @@
+{
+  "id": "libtransistor-examples",
+  "title": "libtransistor-examples",
+  "author": "ReSwitched",
+  "description": "Test NROs for libtransistor",
+  "details": "This pack contains a series of test programs from ReSwitched.\nHit the source button to find the source code and usage instructions and more info.",
+  "category": "concept",
+  "license": "ISC License",
+  "homepage": "https://github.com/reswitched/libtransistor",
+  "binary": "switch/test_am.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "picodrive",
+  "title": "Picodrive",
+  "author": "Retroarch",
+  "description": "A SEGA Retroarch Core",
+  "details": "A very beta version of this core , games play from the SD card.\nCurrent problems:\nScreen settings\nAnalog input.",
+  "category": "emu",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/",
+  "binary": "switch/picodrive.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

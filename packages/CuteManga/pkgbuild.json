@@ -1,0 +1,15 @@
+{
+  "id": "CuteManga",
+  "title": "CuteManga",
+  "author": "darkxex",
+  "description": "manga and comic reader",
+  "details": "manga and comic reader for Nintendo Switch.\n\nHow use\n\nCreate a folder in the root SD memory named \"CuteManga\" and put your \"Manga / Comic / Webtoon\" inside, if the folder has Latin characters (example: ñ, á, í) remove them first.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/darkxex/CuteManga/releases",
+  "binary": "switch/CuteManga/CuteManga.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

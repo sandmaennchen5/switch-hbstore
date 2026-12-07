@@ -1,0 +1,15 @@
+{
+  "id": "SwitchFTPClient",
+  "title": "Switch FTP Client",
+  "author": "cy33hc",
+  "description": "Simple FTP Client app for the switch",
+  "details": "A simple FTP Client app for the switch to connect to a remote FTP Server to transfer files back and forth.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/cy33hc/switch-ftp-client",
+  "binary": "switch/switch-ftp-client.nro",
+  "appCreated": "28/01/2023",
+  "channels": [
+    "4tu"
+  ]
+}

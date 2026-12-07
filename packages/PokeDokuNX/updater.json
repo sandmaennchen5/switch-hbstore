@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "Terremotixx",
+    "repo": "PokeDoku-NX",
+    "asset": "PokeDoku-NX-v*.zip"
+  },
+  "install": [
+    {
+      "from": "PokeDoku-NX-v2.1.0/",
+      "to": "/"
+    }
+  ]
+}

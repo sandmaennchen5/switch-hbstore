@@ -1,0 +1,15 @@
+{
+  "id": "femulti",
+  "title": "Fire Emblem Multiplayer",
+  "author": "nmattela",
+  "description": "Fire Emblem Multiplayer",
+  "details": "WORK IN PROGRESS\n\nThis is a game I made on Godot in my spare time in like a month so yea it's full of bugs and has an awful GUI :p. I'm willing to continue work on this if people are interested/willing to help, for now it's pretty much a proof of concept. Contact me if you have any questions, issues, ideas, or whatever. Discord tag is Scartlex#2761, or contact me via email on \n\nnicolas.mattelaer@gmail.com.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/nmattela/femulti",
+  "binary": "switch/femulti/femulti.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

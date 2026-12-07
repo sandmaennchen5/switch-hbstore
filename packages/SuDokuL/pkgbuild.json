@@ -1,0 +1,15 @@
+{
+  "id": "SuDokuL",
+  "title": "SuDokuL",
+  "author": "Mode8fx",
+  "description": "Sudoku made with SDL2",
+  "details": "A Sudoku game made with SDL2.\n\nFeatures:\n- Sudoku puzzle generator\n- Touch screen support\n- A scrolling background that lets you change the size, scroll speed and scroll direction\n- Those mini-numbers to help you keep track of harder puzzles\n- An optional cheat that auto-fills a cell (press X or Y 10 times)\n- 7 different MOD format songs",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Mode8fx/SuDokuL",
+  "binary": "switch/SuDokuL/SuDokuL.nro",
+  "appCreated": "09/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

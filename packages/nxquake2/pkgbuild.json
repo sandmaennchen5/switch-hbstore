@@ -1,0 +1,15 @@
+{
+  "id": "nxquake2",
+  "title": "nxquake2",
+  "author": "fgsfdsfgs",
+  "description": "Port of the Yamagi Quake II client",
+  "details": "This is the Yamagi Quake II Client, an enhanced version of id Software's Quake II with focus on offline and coop gameplay. Both the gameplay and the graphics are unchanged, but many bugs if the last official release were fixed and some nice to have features like widescreen support and a modern OpenGL 3.2 renderer were added.\n\nInstallation instructions\n\nCopy the baseq2 directory from your Quake 2 installation to /switch/nxquake2/. \n\nOGG music is supported and should be placed into /switch/nxquake2/baseq2/music/. See below for details.\n\nMission Packs and mods are not supported yet.\n\nIf the game crashes, check /switch/nxquake2/crash.log for details.\n\nTHIS DOWNLOAD INCLUDES THE DEMO VERSION OF THE GAME. For fuller instructions on running the full game with audio read here : https://github.com/fgsfdsfgs/nxquake2#full-versions.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/fgsfdsfgs/nxquake2/releases",
+  "binary": "switch/nxquake2/nxquake2.nro",
+  "appCreated": "21/12/2022",
+  "channels": [
+    "4tu"
+  ]
+}

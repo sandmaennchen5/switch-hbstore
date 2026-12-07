@@ -1,0 +1,15 @@
+{
+  "id": "HelloColours",
+  "title": "Hello Colours!",
+  "author": "Frankie A.",
+  "description": " Quick Application to test your NX.",
+  "details": "Hello Colours is an SDL Application that lets you cycle between 11 colours to test your Homebrew environment.\n\nPress (b) to cycle between colours\nPress (+) to exit",
+  "category": "_misc",
+  "license": "The Unlicense",
+  "homepage": "https://github.com/OkiStuff/hello_colours",
+  "binary": "switch/HelloColours/hello_colours.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

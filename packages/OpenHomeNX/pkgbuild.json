@@ -1,0 +1,15 @@
+{
+  "id": "OpenHomeNX",
+  "title": "OpenHomeNX",
+  "author": "JostenSyon",
+  "description": "Pokémon hub for Switch and R36S/ArkOS: ROM launcher with cover art scraper, cross-generation bank with self-trade evolution, multi-device save sync, and full backpack editing.",
+  "details": "OpenHomeNX is a Pokémon hub for Nintendo Switch homebrew and R36S/ArkOS, powered by OpenHome's Rust conversion core.\n\nWhat it does:\n- ROM launcher with a built-in cover art scraper: browse and launch your whole GBA/GB/GBC library from the app, with real 2D/3D box art downloaded automatically for every game\n- Local cross-generation bank with self-trade evolution: move any Pokémon between 13 stored formats (Gen 1-9), and evolve trade-only Pokémon (Kadabra, held-item lines...) with no second console needed\n- Multi-device save sync via a self-hosted server: pair once over LAN (mDNS auto-discovery), and every device you own stays in sync automatically at every boot\n- Backpack: full item editing across generations, not just Pokémon\n\nSupported games:\n- Gen 9: Scarlet / Violet, Legends: Z-A\n- Gen 8: Sword / Shield, Brilliant Diamond / Shining Pearl, Legends: Arceus\n- Gen 7: Let's Go Pikachu! / Eevee!, Sun / Moon, Ultra Sun / Ultra Moon\n- Gen 6: X / Y, Omega Ruby / Alpha Sapphire\n- Gen 5: Black / White / Black 2 / White 2 (save write-back)\n- Gen 4: Diamond / Pearl / Platinum / HeartGold / SoulSilver\n- Gen 3: FireRed / LeafGreen, Ruby / Sapphire / Emerald (imported saves)\n- Gen 2: Gold / Silver / Crystal\n- Gen 1: Red / Blue / Yellow\n\nAlso included:\n- Full party and box editing: species, level, IVs/EVs, nature, ability, moves, held item, ball, OT/met data, shininess, gender\n- Backpack editing across generations: Gen 1/2 GB bags, Gen 3 RSE/FRLG (tabbed catalog, atomic gifting, anomaly scan with journal and fixes), Gen 4/5 DS bags with per-game pockets and CRC-preserving writes\n- Multi-select / drag-and-drop, box view (ZL/ZR), search/filter, 7 themes, 9 languages\n- On-device launcher installer (Sphaira-based, NCA in RAM, no prod.keys), Stable/Beta update channels, auto-check at boot, in-app update with SHA256 verification\n- On-console save backup/restore with history, WonderCard injection, LED indicator, unified settings config\n- HOME-style UI (SDL2) with full touch support, gallery/classic view toggle, favorites, zoom stick, persistent reorderable dock\n- OpenHome Rust core via FFI for maximum generation support and legality (PKHeX parity)\n- Free, open source (GPL-3.0), powered by the OpenHome conversion core",
+  "category": "tool",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/JostenSyon/OpenHomeNX",
+  "binary": "switch/OpenHomeNX/OpenHomeNX.nro",
+  "appCreated": "28/09/2026",
+  "channels": [
+    "4tu"
+  ]
+}

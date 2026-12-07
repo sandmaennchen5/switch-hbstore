@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/SamMarg/samswitchsuite/releases/download/release/Sam.s.Switch.Suite.zip",
+    "version": "release"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "jaguar",
+  "title": "Virtual Jaguar",
+  "author": "Natehaxx",
+  "description": "Virtual Jaguar Emulator.",
+  "details": "Virtual Jaguar libretro core  a initial beta release.",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
+  "binary": "switch/Jaguar/Virtual_Jaguar.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

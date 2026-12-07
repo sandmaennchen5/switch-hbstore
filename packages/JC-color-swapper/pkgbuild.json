@@ -1,0 +1,15 @@
+{
+  "id": "JC-color-swapper",
+  "title": "JC-color-swapper",
+  "author": "HamletDuFromage",
+  "description": "Change the colors of you Joy-Cons",
+  "details": "A Nintendo Switch homebrew app to change the color of the Joy-Con controllers. Comes bundled with default themes but you can easily add your own.\n\n### Add custom themes\nYou can add custom themes by editing profiles.json. You can add new entries and modify existing ones, just make sure that you're using the exact same formatting.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/HamletDuFromage/JC-color-swapper/releases",
+  "binary": "switch/JC-color-swapper/JC-color-swapper.nro",
+  "appCreated": "12/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

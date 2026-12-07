@@ -1,0 +1,15 @@
+{
+  "id": "mame2003",
+  "title": "MAME",
+  "author": "Retroarch",
+  "description": "MAME 2003 Retroarch Core",
+  "details": "A very beta version of this core , games play from the SD card.\n\nnot working :\n\nScreen settings\nAnalog input.",
+  "category": "emu",
+  "license": "none listed",
+  "homepage": "https://gbatemp.net/threads/retroarch-switch.492920/",
+  "binary": "switch/mame2003.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

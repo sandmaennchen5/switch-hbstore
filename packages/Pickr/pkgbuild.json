@@ -1,0 +1,15 @@
+{
+  "id": "Pickr",
+  "title": "Pickr",
+  "author": "BernardoGiordano",
+  "description": "Port of the game Pickr3DS",
+  "details": "Pickr is a port of the game Pickr3DS by BernardoGiordano.\n\nThe original idea was founded by Sean M. Tracey.\n\n The objective of the game is to tap the odd colour found on the screen until you run out of lives.",
+  "category": "game",
+  "license": ".",
+  "homepage": "https://github.com/BernardoGiordano/Pickr/tree/master/switch",
+  "binary": "switch/Pickr.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

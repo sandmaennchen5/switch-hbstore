@@ -13,6 +13,18 @@ npm run all
 
 Danach liegen die veröffentlichbaren Dateien unter `site/`. Die Standardkonfiguration veröffentlicht sie auf `https://hbas.sandmaennchen5.de`; die Kanal-URL lautet beispielsweise `https://hbas.sandmaennchen5.de/stable/repo.json`. Zusätzlich enthält `https://hbas.sandmaennchen5.de/repo.json` alle Kanäle gemeinsam. Ein Paket, das mehreren Kanälen zugeordnet ist, kann darin als eigener Eintrag je Kanal vorkommen.
 
+## 4TU-Kanal
+
+Die importierten ForTheUsers-Pakete stehen unter `/4tu/repo.json`. Für Sphaira oder HB App Store ist `https://hbas.sandmaennchen5.de/4tu` die Basisadresse. Um ein Paket zu übernehmen, ändere in seiner `packages/<id>/pkgbuild.json` beispielsweise `"channels": ["4tu"]` auf `"channels": ["stable"]`. Beim nächsten Generieren erscheint das Paket im gewählten Kanal.
+
+Beim Generieren werden Versionen und Prüfsummen aus dem 4TU-Katalog gelesen. Logos, Banner und Screenshots im Paketordner werden mit der Website veröffentlicht. Für fehlende Bilder und Paketdownloads leiten die Apache-Regeln an das ForTheUsers-CDN weiter. Das Originalarchiv samt Installationsmanifest bleibt damit auch nach einem Kanalwechsel die Downloadquelle.
+
+Pakete aus offenen 4TU-Pull-Requests können bereits im Kanal `4tu` liegen. Ihre `updater.json` verweist auf die jeweilige Projektquelle, bis das Paket über den 4TU-Katalog bezogen wird.
+
+Unter **Actions → Compare 4TU catalog → Run workflow** lässt sich der veröffentlichte Katalog manuell mit dem ausgecheckten Repo vergleichen. Die Run-Zusammenfassung zeigt Pakete, die nur auf einer Seite stehen, und abweichende Build-Versionen. Lokal läuft derselbe Vergleich mit `node scripts/compare-4tu.mjs`.
+
+Wenn bei einem Sammelupdate ein Repository, Release oder Actions-Artefakt fehlt, protokolliert der Workflow eine Warnung und veröffentlicht die übrigen Pakete weiter. Ein zuvor gebautes Paket kann mit dem letzten erfolgreichen Stand weiter angeboten werden. Ein gezieltes `npm run update -- <id>` meldet den Fehler weiterhin mit einem Fehlercode.
+
 ## Paket anlegen
 
 Ein Paket besteht aus `packages/<id>/pkgbuild.json` (Store-Metadaten) und `updater.json` (Quelle/Installation). Für ein einzelnes NRO:

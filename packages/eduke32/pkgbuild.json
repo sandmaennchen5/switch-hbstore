@@ -1,0 +1,15 @@
+{
+  "id": "eduke32",
+  "title": "eduke32",
+  "author": "Cpasjuste fgsfdsfgs",
+  "description": "Duke Nukem 3D engine",
+  "details": "Here is a port of the excellent eduke32 engine to the switch.\n\nThis Download includes the Shareware version of the game.\n\nYou can however alter the game type by copying DUKE3D.GRP and DUKE.RTS to /switch/eduke32 folder\n\nFurther information on this can be found here : http://wiki.eduke32.com/wiki/Installation_and_configuration.",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/fgsfdsfgs/eduke32/releases",
+  "binary": "switch/eduke32/eduke32.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

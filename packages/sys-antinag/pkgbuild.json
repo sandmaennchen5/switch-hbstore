@@ -1,0 +1,13 @@
+{
+  "id": "sys-antinag",
+  "title": "SciLor's Antinag",
+  "author": "SciLor",
+  "description": "Removes the \"Please turn flight mode off\" popup that games show in flight mode",
+  "details": "Some games show a \"Please turn flight mode off. You can do this in Quick Settings.\" popup again and again while the console is in flight mode (airplane mode). SciLor's Antinag blocks exactly that popup, in every game, without any per-game setup. Every other network or error dialog keeps working.\n\nIt is an Atmosphere sysmodule that patches nifm in memory only (nothing on the system partition is modified; a reboot or switching it off restores everything), plus an overlay for Tesla-Menu / Ultrahand to switch it on and off live and to run a built-in self-test.\n\nRequirements: Atmosphere custom firmware. The overlay needs Ultrahand or Tesla-Menu with nx-ovlloader. Checked against nifm from firmware 17.0.1 to 23.5.0; tested on hardware with 23.0.1 and Atmosphere 1.12.1.\n\nAfter installing, reboot once. Then open the overlay: the status should say 'patched'. To verify: turn flight mode on, turn WiFi off and press 'Run test'.\n\nConfig: /config/sys-antinag/config.ini\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1082",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/SciLor/sys-antinag",
+  "channels": [
+    "4tu"
+  ]
+}

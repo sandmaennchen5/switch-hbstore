@@ -1,0 +1,15 @@
+{
+  "id": "NXoodles",
+  "title": "NXoodles!",
+  "author": "MrJPGames",
+  "description": "Noodles! clone for Nintendo Switch",
+  "details": "Looking for a relaxing, strategic and addictive puzzle? Find your Zen and become one with Noodles! Tap to spin and connect all the noodle pieces – once you solve a puzzle, figure out the strategy and beat your own score to get FIVE STARS!",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/MrJPGames/Noodles-/releases",
+  "binary": "switch/NXoodles/NXoodles.nro",
+  "appCreated": "18/06/2020",
+  "channels": [
+    "4tu"
+  ]
+}

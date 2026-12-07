@@ -1,0 +1,15 @@
+{
+  "id": "nso-icon-tool",
+  "title": "nso-icon-tool",
+  "author": "dslatt",
+  "description": "Create custom avatars using NSO icons",
+  "details": "nso-icon-tool allows you create custom avatars using icon elements used by NSO. You can also your own images to create avatars if desired.\n\nfeatures:\naccess to an NSO icon element cache to create custom avatars\nability to update element cache to access new additions\nuse custom images when creating avatars",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/dslatt/nso-icon-tool",
+  "binary": "switch/nso-icon-tool/nso-icon-tool.nro",
+  "appCreated": "29/11/2025",
+  "channels": [
+    "4tu"
+  ]
+}

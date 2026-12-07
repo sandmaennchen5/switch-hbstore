@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "goldingking",
+    "repo": "taskpoint",
+    "asset": "TaskPoint.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/taskpoint/TaskPoint.nro"
+    }
+  ]
+}

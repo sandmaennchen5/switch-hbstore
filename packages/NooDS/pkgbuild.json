@@ -1,0 +1,15 @@
+{
+  "id": "NooDS",
+  "title": "NooDS",
+  "author": "Hydr8gon",
+  "description": "A (hopefully!) speedy DS emulator",
+  "details": "The goal of NooDS is to be a fast and portable DS and GBA emulator. It features accurate software rendering with upscaling, and can take advantage of multiple cores for better performance.\n\nNooDS is available for Windows, macOS, Linux, Android, Switch, Wii U, and Vita. NooDS should be able to run most things without any setup. DS BIOS and firmware files must be provided to boot the system menu, a GBA BIOS file can be optionally provided.",
+  "category": "emu",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Hydr8gon/NooDS/releases",
+  "binary": "switch/noods.nro",
+  "appCreated": "30/04/2024",
+  "channels": [
+    "4tu"
+  ]
+}

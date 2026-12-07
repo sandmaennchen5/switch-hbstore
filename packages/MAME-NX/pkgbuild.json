@@ -1,0 +1,15 @@
+{
+  "id": "MAME-NX",
+  "title": "MAME-NX",
+  "author": "lantus",
+  "description": "MAME 0.72 for the Nintendo Switch",
+  "details": "MAME 0.72 for the Nintendo Switch",
+  "category": "emu",
+  "license": "none",
+  "homepage": "https://github.com/lantus/mame-nx/releases",
+  "binary": "switch/MAME-NX/mame.nro",
+  "appCreated": "18/04/2020",
+  "channels": [
+    "4tu"
+  ]
+}

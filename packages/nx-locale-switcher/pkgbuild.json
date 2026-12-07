@@ -1,0 +1,15 @@
+{
+  "id": "nx-locale-switcher",
+  "title": "nx-locale-switcher",
+  "author": "HamletDuFromage",
+  "description": "Changes the locale for specific titles on your Nintendo Switch",
+  "details": "A Nintendo Switch homebrew app that allows you to change the language and region of your games on a per-title basis, directly from your console. This makes use of Atmosphère's per-game settings overriding. As such, this WILL NOT work on any other CFW.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/HamletDuFromage/nx-locale-switcher/releases",
+  "binary": "switch/nx-locale-switcher/nx-locale-switcher.nro",
+  "appCreated": "13/12/2025",
+  "channels": [
+    "4tu"
+  ]
+}

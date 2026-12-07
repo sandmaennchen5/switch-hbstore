@@ -1,0 +1,14 @@
+{
+  "id": "NxNow",
+  "title": "NxNow",
+  "author": "KazaR-RooT",
+  "description": "NxNow – Native GeForce Now cloud gaming",
+  "details": "NxNow – Native GeForce Now cloud gaming client for Nintendo Switch (Homebrew .nro). Play cloud games directly on your Switch, without a PC or Moonlight.\n\nAI use: AI-assisted. AI also used for: description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1105",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/kazar-root/NxNow",
+  "binary": "switch/NxNow/NxNow.nro",
+  "channels": [
+    "4tu"
+  ]
+}

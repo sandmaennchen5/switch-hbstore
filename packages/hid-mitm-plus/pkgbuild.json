@@ -1,0 +1,15 @@
+{
+  "id": "hid-mitm-plus",
+  "title": "hid-mitm-plus",
+  "author": "PaskaPinishkes",
+  "description": "Use Gamepads over the network",
+  "details": "hid-mitm-plus: a hid-mitm fork to allow the Nintendo Switch to be playable through Parsec or Steam Remote Play\n\nhid-mitm-plus is a hid-mitm (by jakibaki) fork that allows for up to 4 controllers (and in the future 8) to be used on a Nintendo Switch from a PC using the network. The purpose for this is to allow the Nintendo Switch to be playable through services such as Parsec (tested and working!) or Steam Remote Play Together (if you somehow manage to and I would love to hear an explanation)\nCurrently, this sysmodule is still a WIP with a pre-release available as a lot of optimizations and testing must be made.\nMore details are available on the github repository and any kind of feedback is welcomed!\n\nRequirements:\n\nAtmosphere (ReiNX and SX OS are untested)\nPython 3\nIf you want to use a streaming service such as Parsec, you'll need either:\na) A capture card such as Elgato HD60 S or Pro; or\nb) SysDVR (https://gbatemp.net/threads/sysdvr-stream-gameplay-directly-to-a-pc.550616/)\n\nInstructions:\n\nGo to Settings > Internet and write down somewhere the IP Address, you'll need it\nOpen Command Prompt and go to the folder where you extracted the hid-mitm-plus pre-release\nDownload the input_pc.py from the source repo or after this download its on the SD.\nExecute \"py -3 -m pip install inputs\"\nExecute \"python3 input_pc.py [IP ADDRESS]\", replacing [IP ADDRESS] with the IP that appears on the Switch Internet Settings\nIf you have a controller connected, now the switch should detect it!\n",
+  "category": "advanced",
+  "license": "GPLv2",
+  "homepage": "https://github.com/PaskaPinishkes/hid-mitm-plus/releases",
+  "binary": "none",
+  "appCreated": "01/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

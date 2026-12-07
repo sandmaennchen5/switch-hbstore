@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "type0labs-dev",
+    "repo": "dink-smallwood-switch",
+    "asset": "DinkSmallwoodHD-Switch-PTBR-v*.zip"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

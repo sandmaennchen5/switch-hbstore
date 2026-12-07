@@ -1,0 +1,14 @@
+{
+  "id": "ArcanaSurvivors",
+  "title": "Arcana Survivors",
+  "author": "MrPowerUp82",
+  "description": "Arcana Survivors Port from Web",
+  "details": "Arcana Survivors ported to PSP, PS Vita and Nintendo Switch using C++ and SDL2, with platform-specific builds and optimizations.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/867",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/MrPowerUp82/wizard-coop-ports",
+  "binary": "switch/ArcanaSurvivors/arcana-survivors-v0.10.1-switch.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "JCToolbox",
+  "title": "JCToolBox",
+  "author": "CompSciOrBust",
+  "description": "Joycon ToolBox",
+  "details": "A Switch homebrew for setting joycon colours.\n\nConfig file\n\nThe config file should be placed in sdmc:/config/JCTB.cfg\n\nThe structure of the config file is Colour set name Left joycon body colour Left joycon buttons colour Right joycon body colour Right joycon buttons colour\n\nAll colours should be in RGB hexadecimal format.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/CompSciOrBust/JCToolBox/releases",
+  "binary": "switch/JCTB.nro",
+  "appCreated": "28/03/2020",
+  "channels": [
+    "4tu"
+  ]
+}

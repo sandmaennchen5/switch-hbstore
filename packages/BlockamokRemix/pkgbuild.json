@@ -1,0 +1,15 @@
+{
+  "id": "BlockamokRemix",
+  "title": "Blockamok Remix",
+  "author": "Mode8fx",
+  "description": "3D block-dodging action",
+  "details": "Fly through a 3D world of never-ending blocks and survive for as long as you can! Includes customization options for both gameplay and visuals, along with five music tracks.",
+  "category": "game",
+  "license": "MIT",
+  "homepage": "https://github.com/Mode8fx/blockamok",
+  "binary": "switch/BlockamokRemix/BlockamokRemix.nro",
+  "appCreated": "29/11/2025",
+  "channels": [
+    "4tu"
+  ]
+}

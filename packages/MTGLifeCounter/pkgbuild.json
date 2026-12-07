@@ -1,0 +1,15 @@
+{
+  "id": "MTGLifeCounter",
+  "title": "MTG Life Counter",
+  "author": " brenzodotdev",
+  "description": "Magic the gathering EDH life counter",
+  "details": "A touch-only Commander life counter for the Nintendo Switch, built with SDL2 and devkitPro. Made for handheld / tabletop mode.\nFeatures\n- Up to 6 players\n- Track commander damage for all players\n- Tap the right half of a tile to add life, the left half to subtract\n- The screen is always active while playing for convenience\n- See addition and deduction deltas while adding or removing life\n",
+  "category": "_misc",
+  "license": "n/a",
+  "homepage": "https://github.com/enzo-beltrami/switch-mtg-life-counter",
+  "binary": "switch/MTGLifeCounter/switch-mtg-life-counter.nro",
+  "appCreated": "17/05/2026",
+  "channels": [
+    "4tu"
+  ]
+}

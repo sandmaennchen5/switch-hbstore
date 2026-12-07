@@ -1,0 +1,15 @@
+{
+  "id": "hdr-launcher",
+  "title": "hdr-launcher",
+  "author": "HDR-Development",
+  "description": "Easily install/update/launch HDR!",
+  "details": "A dedicated application to seamlessly install/update/launch HDR, the gameplay overhaul mod for Smash Ultimate.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/techyCoder81/hdr-launcher-react",
+  "binary": "atmosphere/contents/01006A800016E000/romfs/skyline/plugins/hdr-launcher.nro",
+  "appCreated": "08/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

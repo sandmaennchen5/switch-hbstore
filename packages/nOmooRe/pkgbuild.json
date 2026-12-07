@@ -1,0 +1,15 @@
+{
+  "id": "nOmooRe",
+  "title": "nO mooRe",
+  "author": "TheLogicMaster",
+  "description": "One Room that doesn't change, time does",
+  "details": "One Room that doesn't change, but time does... Made in 48h for Ludum Dare 37.\n\nA short game about a girl who is not allowed to follow her dreams. Her name is Moore and her passion is drawing. She is in One Room that does not change, but time does...\n\nPort: TheLogicMaster\nGame: Christian DeTamble",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/nomoore",
+  "binary": "switch/nomoore.nro",
+  "appCreated": "21/06/2022",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "SwitchMX",
+  "title": "SwitchMX",
+  "author": "Farzin Abdi",
+  "description": "A modern media player",
+  "details": "A modern, touch-first media player for Nintendo Switch homebrew.\nFilms, series, music, live TV, pictures and e-books, in one fast and polished app.\n\nAI use: Co-written with AI. AI also used for: description text.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1135",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Farzin-Abdi/SwitchMX",
+  "binary": "switch/SwitchMX/SwitchMX.nro",
+  "channels": [
+    "4tu"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "DC-uLaunch_Updater",
+  "title": "DC-uLaunch_Updater",
+  "author": "Dcnigma",
+  "description": "Update application for installing and removing uLaunch",
+  "details": "Uses\n-Install/update uLaunch.\n-Remove uLaunch.\n-Install extra Themes.\n-In app update.\n-Reboot to payload.\n\nInstallation\nThis is very simple just download the DC-uLaunch_Updater.nro from my github page or on this page (but its a zip).\nCreate and place in your /switch/Ulaunch-update/ folder.\nAnd then your done launch from HBmenu or uLaunch.",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/Dcnigma/DC-uLaunch_Updater/releases",
+  "binary": "switch/DC-uLaunch_Updater/DC-uLaunch_Updater.nro",
+  "appCreated": "10/01/2025",
+  "channels": [
+    "4tu"
+  ]
+}

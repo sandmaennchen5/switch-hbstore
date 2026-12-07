@@ -1,0 +1,15 @@
+{
+  "id": "Chocolate-Doom-Launcher",
+  "title": "Chocolate-Doom-Launcher",
+  "author": "NicholeMattera",
+  "description": "WAD Manager for Chocolate Doom",
+  "details": "Built on top of MVG's port of Chocolate DOOM this will manage all of your DOOM games in one place. Also allows for the ability to run mods on top of your games. Simply drop the release on to your SD card and place all your IWADs and PWADs into the \"wads\" directory. (I've included a copy of DOOM Shareware with it.)\n\nIncludes Chocolate Doom NX",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://git.nicholemattera.com/NicholeMattera/Chocolate-Doom-Launcher/releases",
+  "binary": "switch/ChocolateDoomLauncher/ChocolateDoomNX.nro",
+  "appCreated": "07/02/2021",
+  "channels": [
+    "4tu"
+  ]
+}

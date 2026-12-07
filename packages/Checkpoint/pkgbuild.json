@@ -1,0 +1,15 @@
+{
+  "id": "Checkpoint",
+  "title": "Checkpoint",
+  "author": "FlagBrew",
+  "description": "Save Manager",
+  "details": "Why use Checkpoint?\n\nCheckpoint is created following ideas of simplicity and efficiency. The UI has been designed to condense as many options as possible, while keeping it simple to work with.\n\nMoreover, Checkpoint is extremely lightweight - while being packaged with a nice graphic user interface - and is built using the most recent libraries available.\n\nCheckpoint for Switch natively supports NAND saves for the titles you have played. Title information are loaded automatically.\n\nWorking path\n\nCheckpoint relies on the following folders to store the files it generates. Note that all the working directories are automatically generated on first launch (or when Checkpoint finds a new title that doesn't have a working directory yet).\n\n - sdmc:/switch/Checkpoint: root path\n - sdmc:/switch/Checkpoint/config.json: custom configuration file\n - sdmc:/switch/Checkpoint/saves/<title id> <game title>: root path for all the save backups for a generic game\n\nUsage\n\nCheckpoint for Switch only runs on homebrew launcher. Make sure you're running up-to-date payloads.\n\nThe first launch will take considerably longer than usual (usually 1-2 minutes depending on how many titles you have installed), due to the working directories being created - Checkpoint will be significatively faster upon launch from then on.\n\nYou can scroll between the title list with the DPAD/LR and target a title with A when the selector is on it. Now, you can use the DPAD or the touchscreen to select a target backup to restore/overwrite.",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/FlagBrew/Checkpoint",
+  "binary": "switch/Checkpoint/Checkpoint.nro",
+  "appCreated": "13/10/2026",
+  "channels": [
+    "4tu"
+  ]
+}

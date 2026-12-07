@@ -1,0 +1,15 @@
+{
+  "id": "Klooni1010",
+  "title": "Klooni 1010",
+  "author": "TheLogicMaster",
+  "description": "libGDX game based on the original 1010!",
+  "details": "Klooni 1010! is an open source copy of 1010! with the same game-play dynamics of the original game. In-app purchases and ads have been removed, and the UI and sound assets have been replaced.\n\nThis game has been ported to Switch using SwitchGDX.\n\nPort: TheLogicMaster\nRemake: LonamiWebs\nOriginal game: Gram Games",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/TheLogicMaster/Klooni1010",
+  "binary": "switch/Klooni1010.nro",
+  "appCreated": "21/06/2022",
+  "channels": [
+    "4tu"
+  ]
+}

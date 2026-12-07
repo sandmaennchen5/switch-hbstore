@@ -1,0 +1,15 @@
+{
+  "id": "SimpleModDownloader",
+  "title": "SimpleModDownloader",
+  "author": "PoloNX",
+  "description": "Download mods for your Switch!",
+  "details": "An easy tool to download mods for your switch!\nEver wish you didn't have to keep switching back and forth from your switch to your computer to download and install mods? Now you can download mods from your switch with this tool!\n(SimpleModManager needs to be installed to install mods)",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/PoloNX/SimpleModDownloader",
+  "binary": "switch/SimpleModDownloader.nro",
+  "appCreated": "07/12/2025",
+  "channels": [
+    "4tu"
+  ]
+}

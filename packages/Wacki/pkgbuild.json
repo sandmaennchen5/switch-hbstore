@@ -1,0 +1,14 @@
+{
+  "id": "Wacki",
+  "title": "Wacki",
+  "author": "szczuru",
+  "description": "A Polish point-and-click adventure",
+  "details": "A faithful, cross-platform port of Wacki: Kosmiczna rozgrywka (1998) — a Polish point-and-click adventure — reconstructed from the decompiled WACKI.EXE.\nDecompilation was done by mszula (https://github.com/mszula/wacki), ported using Claude by szczuru.\n\nAI use: AI-generated, not reviewed line by line.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1029",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/szczuru/wacki",
+  "channels": [
+    "4tu"
+  ],
+  "binary": "switch/Wacki/wacki.nro"
+}

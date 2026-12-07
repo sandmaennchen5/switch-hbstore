@@ -1,0 +1,15 @@
+{
+  "id": "AARebootApplet",
+  "title": "AA-Reboot Applet",
+  "author": "ThatFinn",
+  "description": "Applet for AA-Reboot",
+  "details": "This is an applet forwarder for the my AA-Reboot application, which reboots to a hekate.bin payload on the root of the sd card.\n\nTo use this applet forwarder, make sure you have AA-Reboot installed and a hekate.bin file on the root of your sd card. You need a linked/fakelinked user account too because otherwise the applet won't start.\n\nTip: If you have only one user, you can activate \"Skip Selection Screen\" in the settings, to start the AA-Reboot instantly.\n\nMariko and OLED variants are untested\n\nKnown Limitations:\nIt replaces LoginApplet, the ShareApplet and the LobbyApplet too because it's the same application. (This shouldn't matter since you are not accessing those applets while in CFW)",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/ThatFinnDev/AA-Reboot-APPLET",
+  "binary": "none",
+  "appCreated": "16/04/2023",
+  "channels": [
+    "4tu"
+  ]
+}

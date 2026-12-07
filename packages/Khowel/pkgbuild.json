@@ -1,0 +1,13 @@
+{
+  "id": "Khowel",
+  "title": "Khowel",
+  "author": "Fh1do",
+  "description": "Khowel enhance the audio experience!",
+  "details": "Khowel is a homebrew project for Nintendo Switch designed to enhance the console's audio experience by providing additional audio-related settings.\n\nDo you feel like your Switch doesn't sound loud enough? Khowel lets you push your console's audio further, so you can enjoy your favorite games with louder sound.\n\nAI use: AI-assisted. AI also used for: icon/banner art.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/1137",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/Fh1do/KFNS",
+  "channels": [
+    "4tu"
+  ]
+}

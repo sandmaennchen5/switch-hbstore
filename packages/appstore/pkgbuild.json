@@ -1,0 +1,15 @@
+{
+  "id": "appstore",
+  "title": "Homebrew App Store",
+  "author": "4TU Team",
+  "description": "Download and manage homebrew apps",
+  "details": "The Homebrew App Store is graphical frontend to the get package manager for downloading and managing homebrew on the Nintendo Switch. This is a replacement to the Wii U Homebrew App Store.\n\nFor further information you can visit source repo here : https://gitlab.com/4tu/hb-appstore",
+  "category": "tool",
+  "license": "GPLv3",
+  "homepage": "https://github.com/vgmoose/appstorenx",
+  "binary": "switch/appstore/appstore.nro",
+  "appCreated": "22/03/2023",
+  "channels": [
+    "4tu"
+  ]
+}

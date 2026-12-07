@@ -1,0 +1,15 @@
+{
+  "id": "NXCGOL",
+  "title": "NX-CGOL",
+  "author": "tbwcjw",
+  "description": "Conway's Game Of Life on the Switch",
+  "details": "An implementation of Conway's Game of Life for the Nintendo Switch. Conway's Game of Life is a cellular automaton where simple rules determine the birth, survival, or death of cells on a grid, creating complex evolving patterns over time.",
+  "category": "_misc",
+  "license": "MIT",
+  "homepage": "https://github.com/tbwcjw/nxcgol",
+  "binary": "switch/nxcgol/application.nro",
+  "appCreated": "07/06/2025",
+  "channels": [
+    "4tu"
+  ]
+}

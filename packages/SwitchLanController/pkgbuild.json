@@ -1,0 +1,15 @@
+{
+  "id": "SwitchLanController",
+  "title": "SwitchLanController",
+  "author": "Leandro Puentes Rivas",
+  "description": "Use N. Switch as a Wireless LAN joystick",
+  "details": "Use your Nintendo Switch as a wireless LAN joystick. \nSteps:\n1- Download and install the server on your PC (https://github.com/devnull-tech/SwitchLanController-Server)\n1.2- Just follow the repo's steps it will be more verbose in the future\n2- Install the SwitchLanController-Client (this app) on your switch\n3- Connect PC and Switch in the same network\n4- Run the server and then open the app\n5- Type your PC ip address and connect",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/devnull-tech/SwitchLanController-Client",
+  "binary": "switch/SwitchLanController/SwitchLanController.nro",
+  "appCreated": "02/05/2025",
+  "channels": [
+    "4tu"
+  ]
+}

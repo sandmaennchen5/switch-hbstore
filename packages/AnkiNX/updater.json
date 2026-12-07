@@ -1,0 +1,14 @@
+{
+  "source": {
+    "type": "github-release",
+    "owner": "lukasheber",
+    "repo": "AnkiNX",
+    "asset": "AnkiNX.nro"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/AnkiNX/AnkiNX.nro"
+    }
+  ]
+}

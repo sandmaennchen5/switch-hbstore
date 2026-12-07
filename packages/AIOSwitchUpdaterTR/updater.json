@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/pextechh/aio-switch-updatermod-tr/releases/download/pex/aio.nro",
+    "version": "pex"
+  },
+  "install": [
+    {
+      "from": "*.nro",
+      "to": "switch/AIOSwitchUpdaterTR/aio.nro"
+    }
+  ]
+}

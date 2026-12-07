@@ -1,0 +1,14 @@
+{
+  "id": "MAMENXReborn",
+  "title": "MAME NX Reborn",
+  "author": "Blaze414",
+  "description": "Standalone MAME2003-Plus arcade emulator",
+  "details": "MAME NX Reborn is a standalone MAME2003-Plus arcade emulator for Nintendo Switch, built specifically for native Switch homebrew. It combines the MAME 0.78/MAME2003-Plus core with a Switch-specific operating system layer and native frontend, without requiring RetroArch or libretro at runtime.\n\nFeatures include a game library with grid, compact and list views, search, favourites and recents; native save states; controller assignment; per-game controls; DIP switches; cheats; artwork support; performance management; thermal protection; frameskip; and Pearl and Midnight themes. The frontend also provides accessibility options including text scaling, high contrast, reduced motion, focus indicators, navigation sounds and vibration settings.\n\nThe project supports MAME2003-Plus-era arcade ROM sets and provides hardware-conscious memory and performance handling for Nintendo Switch. ROMs, BIOS files and other copyrighted game data are not included.\n\nVorgeschlagen für ForTheUsers in https://github.com/fortheusers/switch-hbas-repo/pull/802",
+  "category": "emu",
+  "license": "n/a",
+  "homepage": "https://github.com/Blaze414/mame-nx-reborn-MAME-2003-Plus",
+  "binary": "switch/mame.nro",
+  "channels": [
+    "4tu"
+  ]
+}

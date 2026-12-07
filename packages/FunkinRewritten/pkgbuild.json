@@ -1,0 +1,15 @@
+{
+  "id": "FunkinRewritten",
+  "title": "Funkin' Rewritten",
+  "author": "HTV04",
+  "description": "Rewrite of Friday Night Funkin'",
+  "details": "Friday Night Funkin' Rewritten is a rewrite of Friday Night Funkin' built on LÖVE and LÖVE Potion for Windows, macOS, and Linux, as well as previously unsupported platforms, like the Nintendo Switch!\n\nFriday Night Funkin' Rewritten features:\n* A rewritten engine focused on performance and playability\n* Much less memory usage than the original game\n* Controller support\n* Other cool features, like downscroll\n* And more to come!\n\nJoin the Discord server for updates: https://discord.gg/tQGzN2Wu48",
+  "category": "game",
+  "license": "GPLv3",
+  "homepage": "https://github.com/HTV04/funkin-rewritten",
+  "binary": "switch/funkin-rewritten/funkin-rewritten.nro",
+  "appCreated": "28/12/2024",
+  "channels": [
+    "4tu"
+  ]
+}

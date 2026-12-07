@@ -1,0 +1,15 @@
+{
+  "id": "sys-http",
+  "title": "sys-http",
+  "author": "zaksabeast",
+  "description": "Communicate with the Nintendo Switch using HTTP",
+  "details": "This is a sysmodule that allows communicating with the Nintendo Switch using http. This sysmodule brings a few advantages that don't currently exist:\n\nHTTP is a standardized protocol with well defined uses\nMost languages have at least one http library, so there's not a need to write a wrapper around raw TCP\nWeb browsers can use HTTP, but not raw TCP (without disabling security rules)\nPotential future use cases:\n\nRead Pokemon Sword/Shield den seeds directly into @Admiral-Fish's RaidFinder or @leanny's Seed Checker\nDisplay Animal Crossing turnip prices in a mobile app\nShow updating game values during a Twitch live stream\nSetup a PKHeX REST API and live edit Pokemon from a website\nCreate a Discord bot that allows users to interact with the console\n\nConnecting\nsys-http uses port 8080\nhttps is not currently used\nAvailable routes\nAll number query parameters will be in hex format for consistency.\n\nThese are the currently available routes:\n\n/ - Health check to see if the sysmodule is running\n/refreshMetadata - Refreshes the game metadata used to power other routes\n/titleId - Returns the title Id of the game\n/readHeap?offset=<hex>&size=<hex> - Read values from the heap",
+  "category": "advanced",
+  "license": "GPLv3",
+  "homepage": "https://github.com/zaksabeast/sys-http/releases",
+  "binary": "none",
+  "appCreated": "31/05/2020",
+  "channels": [
+    "4tu"
+  ]
+}

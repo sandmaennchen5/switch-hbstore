@@ -1,0 +1,13 @@
+{
+  "source": {
+    "type": "http",
+    "url": "https://github.com/jabatista14/switch-touch-overlay/releases/download/v0.1.4/TouchCursor-v0.1.4-SD.zip",
+    "version": "0.1.4"
+  },
+  "install": [
+    {
+      "from": "/",
+      "to": "/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "PacManNX",
+  "title": "PacManNX",
+  "author": "KranKRival",
+  "description": "PacMan Clone",
+  "details": "A Clone of original PacMan For The Nintendo Switch made in C++ using SDL2",
+  "category": "game",
+  "license": "GPLv2",
+  "homepage": "https://github.com/KranKRival/PacManNX/releases",
+  "binary": "switch/PacManNX/PacManNX.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}

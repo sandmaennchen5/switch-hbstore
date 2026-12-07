@@ -1,0 +1,15 @@
+{
+  "id": "pixel-painter",
+  "title": "Pixel Painter",
+  "author": "16BitWonder",
+  "description": "Create colorful pixel art",
+  "details": "My first Switch homebrew application, a port of my 3DS application Pixel-Painter.\nUses the hello-world template from libnx as a base.\nFeatures:\n- The ability to draw with six different colors on the screen\n- Controls and color information on the left side of the screen",
+  "category": "tool",
+  "license": "n/a",
+  "homepage": "https://github.com/16BitWonder/Pixel-Painter-Switch",
+  "binary": "switch/Pixel-Painter.nro",
+  "appCreated": "26/08/2020",
+  "channels": [
+    "4tu"
+  ]
+}

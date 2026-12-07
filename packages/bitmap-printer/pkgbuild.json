@@ -1,0 +1,15 @@
+{
+  "id": "bitmap-printer",
+  "title": "bitmap-printer",
+  "author": "HookedBehemoth",
+  "description": "bitmap-printer",
+  "details": "This system module captures the capture button event and instead of saving a compressed (jpeg) image on the sd card it stores an uncompressed RGB bitmap on the sd card.\n\nWhy does it need patches?\n\nThe IPC calls I use are caps:sc 1201-1203 that check a flag for debug mode. The patch makes the function call always return true.\n\nWorks on HOS versions 3.0.0-15.0.0 (2022.10.13).",
+  "category": "advanced",
+  "license": "n/a",
+  "homepage": "https://github.com/HookedBehemoth/bitmap-printer/releases",
+  "binary": "none",
+  "appCreated": "10/10/2024",
+  "channels": [
+    "4tu"
+  ]
+}

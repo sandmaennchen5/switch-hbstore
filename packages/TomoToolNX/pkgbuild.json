@@ -1,0 +1,15 @@
+{
+  "id": "TomoToolNX",
+  "title": "TomoToolNX",
+  "author": "miiazertyy",
+  "description": "Tools for Tomodachi life ltd directly on Switch",
+  "details": "Browse, preview, import and export textures either through a web browser on any device on the same network, or directly on the console. Automatically backs up your save before making any changes.",
+  "category": "tool",
+  "license": "MIT",
+  "homepage": "https://github.com/miiazertyy/TomoToolNX",
+  "binary": "switch/TomoToolNX/TomoToolNX.nro",
+  "appCreated": "20/11/2026",
+  "channels": [
+    "4tu"
+  ]
+}

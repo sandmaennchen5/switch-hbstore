@@ -1,0 +1,15 @@
+{
+  "id": "Tsukihime",
+  "title": "Tsukihime",
+  "author": "clamintus",
+  "description": "ONScripter Engine",
+  "details": "This package of ONScripter-NX is configured to automatically include some necessary files for running Tsukihime.\nSome files (i.e. assets packs) still need to be extracted from the original game in order to play Tsukihime with ONScripter-NX.\n\nInstructions:\nCopy the following files from an original copy of Tsukihime to your Switch's SD card:\n- arc.nsa\n- arc.sar\n- arc1.nsa\n- the CD folder\n\nGame files and folders must go in /switch/tsukihime/ or wherever the .nro application has been placed.\n\nJoy-Con Controls:\nA -> Enter (or advance text)\nB -> Go back (or advance text)\nX -> Right-click Menu\nY -> Toggle \"Draw full page at once\" mode\nD-Pad Up / L -> Scroll up Text Lookback\nD-Pad Down / R -> Scroll down Text Lookback\nHold ZL / ZR -> Skip text\nPlus -> Exit the game\n\nJoystick Controls:\nUp / Left -> Previous Element\nDown / Right -> Next Element\n\nTouch is supported too.",
+  "category": "tool",
+  "license": "GPLv2",
+  "homepage": "https://github.com/clamintus/onscripter-nx",
+  "binary": "switch/tsukihime/onscripter-nx-hd.nro",
+  "appCreated": "15/01/2026",
+  "channels": [
+    "4tu"
+  ]
+}

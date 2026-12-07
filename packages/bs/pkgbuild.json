@@ -1,0 +1,15 @@
+{
+  "id": "bs",
+  "title": "Bermuda Syndrome",
+  "author": "usineur",
+  "description": "Bermuda Syndrome engine reimplementation",
+  "details": "This program is a re-implementation of the engine used in the game Bermuda\nSyndrome made by Century Interactive and published by BMG in 1995. The original\ndata files are required (retail or demo versions).\n\nThis rewrite is based on the reversing of the original Windows executable.\n\nControls:\nKeys     \nArrow Keys    Move Jack\nA    Interact / Skip dialogues or cutscenes\nB    Run / Put away weapon\nX    Use weapon / Pull out weapon\nY    Display bag\n+    Open menu\n-    Toggle 1:1 / fullscreen\nL / R    Quick load / save\nZL / ZR    Decrease / Increase game state slot\n\nCredits:\n\nCyx (Grégory Montoir) for original reverse work and modern engine.",
+  "category": "game",
+  "license": "n/a",
+  "homepage": "https://github.com/usineur/bermuda/releases",
+  "binary": "switch/bs/bs.nro",
+  "appCreated": "29/02/2020",
+  "channels": [
+    "4tu"
+  ]
+}
