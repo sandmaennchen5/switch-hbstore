@@ -15,7 +15,7 @@
     "branch": "emby",
     "commits": 10
   },
-  "autoUpdate": false,
+  "autoUpdate": true,
   "install": [
     { "from": "*.nro", "to": "switch/Switchfin/Switchfin.nro" }
   ]
