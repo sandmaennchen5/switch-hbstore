@@ -1,0 +1,29 @@
+{
+  "id": "RSDKv5SonicMania",
+  "version": "1.0.0",
+  "changelog": [
+    "Le rôle du package : Le package fourni sur ton GitHub contient le moteur exécutable du jeu (RSDKv5.nro) et le fichier de configuration (Settings.ini). Il prépare l'emplacement sur la carte SD dans /switch/RSDKv5/.",
+    "Ce que fait le joueur : Une fois le package téléchargé via l'HB App Store, le joueur doit récupérer le fichier Data.rsdk depuis sa propre copie légale du jeu (sur PC/Steam) et le placer dans le dossier sdcard:/switch/RSDKv5/.",
+    "Le lancement : Dès que Data.rsdk est présent, le moteur charge les graphismes, musiques et niveaux originaux pour lancer le jeu directement depuis le Homebrew Menu.",
+    "🧩 Comment ajouter des Mods :",
+    "1. Créez un dossier nommé mods dans le répertoire du jeu : sdcard:/switch/ DOSSIER RSDKv5/mods/",
+    "2. Placez vos mods à l'intérieur du dossier mods.",
+    "3;Assurez-vous que l'option des mods est activée dans le fichier Settings.ini qui sera creer apres le premier lancement si vous l'avez fait(devMenu=y ou selon votre configuration)"
+  ],
+  "downloadedAt": "2026-12-07T23:47:09.833Z",
+  "updated": "11/10/2026",
+  "sourceUrl": "https://github.com/Kijijims/RSDKv5-Switch-Setup/releases/download/1.0.0/RSDKv5U.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/RSDKv5SonicMania/RSDKv5SonicMania-1.0.0.zip",
+  "size": 3116635,
+  "extractedSize": 7748589,
+  "installFiles": [
+    "switch/RSDKv5SonicMania/RSDKv5U.nro"
+  ],
+  "installManifest": [
+    "U: switch/RSDKv5SonicMania/RSDKv5U.nro"
+  ],
+  "finalized": true,
+  "buildKey": "f6dc9c5dbd4ca25decf1c19ecf38bbf272c67ee8d2f12a09bd393ddf3844b50c",
+  "md5": "209c48c78909ab544fb1bb228c1dcc7c",
+  "sha256": "ce39f462408b5214652e0474a3ad2530229888c71aa77893f9749731128c23e6"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "SwitchPin",
+  "version": "Homebrew",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:47:43.072Z",
+  "updated": "19/10/2026",
+  "sourceUrl": "https://github.com/CapiYTB/Switch-Code-Pin/releases/download/SwitchHomebrew/SwitchPin.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SwitchPin/SwitchPin-Homebrew.zip",
+  "size": 99417,
+  "extractedSize": 129090,
+  "installFiles": [
+    "atmosphere/contents/420000535750494E/exefs.nsp",
+    "atmosphere/contents/420000535750494E/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: atmosphere/contents/420000535750494E/exefs.nsp",
+    "U: atmosphere/contents/420000535750494E/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "26d7082209c752d9f5733494dd582bc6158f2816a3b357ffbce956107d90fb21",
+  "md5": "f7d8f74517f94f2ac6f2c3374048478b",
+  "sha256": "677188c27467cfd6de34318eefffa651b7a220a2ad0100411b0ae0fd3e498851"
+}

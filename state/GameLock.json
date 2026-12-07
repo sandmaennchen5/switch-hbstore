@@ -1,0 +1,42 @@
+{
+  "id": "GameLock",
+  "version": "v1.1.0",
+  "changelog": [
+    "O bloqueio volta sozinho depois do `B`, sem ninguém precisar reabrir o GameLock.",
+    "O problema que esta versão resolve",
+    "Abrir um jogo protegido com `B` tem que apagar os `.stub` dele, senão o loader",
+    "não cria o processo. E o `.nro` não consegue recriá-los: o",
+    "`appletRequestLaunchApplication` tira o foreground do GameLock e o processo dele",
+    "morre antes de poder gravar qualquer coisa. Resultado, até a 1.0.2: aquele",
+    "título ficava solto no menu HOME até a próxima vez que alguém abrisse o",
+    "GameLock.",
+    "O sysmodule de relock (opcional)",
+    "Um segundo binário, de 77 KB, que repõe o stub em dois momentos:",
+    "no boot**, para o caso de desligarem o console no meio da brincadeira;",
+    "quando uma aplicação entra em foreground**, repondo o stub *daquele* título.",
+    "O segundo gatilho chega atrasado de propósito. O loader lê o cartão durante a",
+    "criação do processo, e o `pm:dmnt` só reporta um pid depois que o processo já",
+    "existe — então, quando o relock age, os NSOs do jogo estão carregados há tempo. O",
+    "stub de volta não interrompe a partida em curso, só vale para o próximo launch.",
+    "Na prática a janela caiu de \"até alguém reabrir o GameLock\" para cerca de um",
+    "segundo, e com o jogo em foreground: ninguém está no HOME nesse instante.",
+    "Ele nunca cria stub novo e nunca escreve no `config.json`.** Só reaplica em",
+    "título que já está em `blocked_titles` — stub que o `.nro` criou e que o `.nro`"
+  ],
+  "downloadedAt": "2026-12-07T23:45:38.726Z",
+  "updated": "12/11/2026",
+  "sourceUrl": "https://github.com/Kazbonfim2/gamelock-nx/releases/download/v1.1.0/GameLock.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/GameLock/GameLock-v1.1.0.zip",
+  "size": 3806692,
+  "extractedSize": 9073273,
+  "installFiles": [
+    "switch/GameLock/GameLock.nro"
+  ],
+  "installManifest": [
+    "U: switch/GameLock/GameLock.nro"
+  ],
+  "finalized": true,
+  "buildKey": "fa51c318be6d9484254e9a491756571f69bcdc04d3211f79b44f341cdda260f8",
+  "md5": "5c244057530453089145882ed6ab00ad",
+  "sha256": "fb1529e1de7eb673fff1f18ff7dd17583afbe8671ea2d3190f687ab78866b382"
+}

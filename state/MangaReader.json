@@ -1,0 +1,32 @@
+{
+  "id": "MangaReader",
+  "version": "v0.1.0",
+  "changelog": [
+    "Primera versión de Manga Reader para Nintendo Switch / Switch Lite.",
+    "Formatos:** PDF, CBZ, ZIP, CBR, RAR, 7Z, CB7 e imágenes sueltas (JPG, PNG, WEBP, GIF, BMP).",
+    "Funciones:** explorador con carátulas, guarda tu página por archivo, modo manga (derecha a izquierda), zoom, rotación, filtros de color, brillo, contraste, fondo personalizable y control con botones y pantalla táctil.",
+    "Requisitos:** Switch con Atmosphere (CFW) y Homebrew Menu.",
+    "Instalación:**",
+    "1. Descarga `MangaReader-v0.1.0.zip`.",
+    "2. Extráelo en la raíz de tu tarjeta SD. Debe quedar `sd:/switch/MangaReader/MangaReader.nro`.",
+    "3. Ábrelo desde el Homebrew Menu. Se recomienda abrirlo manteniendo **R** al lanzar un juego instalado.",
+    "Para tener un icono en el menú HOME, crea tu propio forwarder con Sphaira. No uses forwarders hechos por otras personas.",
+    "Controles y más información en el README."
+  ],
+  "downloadedAt": "2026-12-07T23:46:12.198Z",
+  "updated": "29/11/2026",
+  "sourceUrl": "https://github.com/nicolay555d-png/MangaReaderSwitch/releases/download/v0.1.0/Manga.Reader.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/MangaReader/MangaReader-v0.1.0.zip",
+  "size": 31006638,
+  "extractedSize": 45640238,
+  "installFiles": [
+    "switch/MangaReader/MangaReader.nro"
+  ],
+  "installManifest": [
+    "U: switch/MangaReader/MangaReader.nro"
+  ],
+  "finalized": true,
+  "buildKey": "b1ed13fe5a79984b4cccfee0791954a9f8aaf5323341c60777d4c5d8184b8339",
+  "md5": "d894b9b30e9f09684688858398a0faf2",
+  "sha256": "96af66780cb27388dfd1886c731def032214efbf9f97acfc4f32a143ef99176c"
+}

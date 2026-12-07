@@ -1,0 +1,33 @@
+{
+  "id": "lanywhere",
+  "version": "v0.2.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:48:12.125Z",
+  "updated": "28/10/2026",
+  "sourceUrl": "https://github.com/augustocco/lanywhere/releases/download/v0.2.0/lanywhere-0.2.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/lanywhere/lanywhere-v0.2.0.zip",
+  "size": 1421854,
+  "extractedSize": 2826225,
+  "installFiles": [
+    "lanywhere-README.txt",
+    "switch/lanywhere.nro",
+    "switch/ldnmitm_config/ldnmitm_config.nro",
+    "switch/.overlays/ldnmitm_config.ovl",
+    "atmosphere/contents/4200000000000010/exefs.nsp",
+    "atmosphere/contents/4200000000000010/toolbox.json",
+    "atmosphere/contents/4200000000000010/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: lanywhere-README.txt",
+    "U: switch/lanywhere.nro",
+    "U: switch/ldnmitm_config/ldnmitm_config.nro",
+    "U: switch/.overlays/ldnmitm_config.ovl",
+    "U: atmosphere/contents/4200000000000010/exefs.nsp",
+    "U: atmosphere/contents/4200000000000010/toolbox.json",
+    "U: atmosphere/contents/4200000000000010/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "184557267d8417fbc9fc4b220071e8b2799b7e830f829d4f7184bfe0fbac2c65",
+  "md5": "44de4f844a1ca35ab6b7bc1eaefe02cb",
+  "sha256": "123495f57b744bf72711e4d160fcd48300cb98af0f95f6430759dadf54709779"
+}

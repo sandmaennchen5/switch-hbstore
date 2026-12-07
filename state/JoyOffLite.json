@@ -1,0 +1,21 @@
+{
+  "id": "JoyOffLite",
+  "version": "1.0.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:45:51.968Z",
+  "updated": "12/11/2026",
+  "sourceUrl": "https://github.com/bembee/JoyOffLite/releases/download/1.0.0/JoyOffLite.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/JoyOffLite/JoyOffLite-1.0.0.zip",
+  "size": 137271,
+  "extractedSize": 304229,
+  "installFiles": [
+    "switch/JoyOffLite.nro"
+  ],
+  "installManifest": [
+    "U: switch/JoyOffLite.nro"
+  ],
+  "finalized": true,
+  "buildKey": "7b3c7aa17420f2f6e08ab94f4816876863f71c3f12ae0e877d712cb81c7cec80",
+  "md5": "a70d396a3cc1623d7a3f556eaf90aa8c",
+  "sha256": "f204909e04eaeb506cac5d858a76d49579e1fb721e042a152042713c63f243f3"
+}

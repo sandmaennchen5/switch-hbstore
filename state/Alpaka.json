@@ -1,0 +1,23 @@
+{
+  "id": "Alpaka",
+  "version": ".0.5.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:44:26.076Z",
+  "updated": "01/10/2026",
+  "sourceUrl": "https://github.com/MineNiteYT/Switch-Alpaka/releases/download/v.0.5.0/alpaka-gui-0.5.0-sdcard.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Alpaka/Alpaka-.0.5.0.zip",
+  "size": 2184273,
+  "extractedSize": 5115277,
+  "installFiles": [
+    "switch/alpaka.nro",
+    "switch/llm/models/PUT_YOUR_GGUF_MODELS_HERE.txt"
+  ],
+  "installManifest": [
+    "U: switch/alpaka.nro",
+    "U: switch/llm/models/PUT_YOUR_GGUF_MODELS_HERE.txt"
+  ],
+  "finalized": true,
+  "buildKey": "411f39e5fc3697dcce479785323a66b43fe43b35e1d6400056e64cd368168eff",
+  "md5": "2cfbf00d90ad108eefbd06ba2d965245",
+  "sha256": "902cc09700c7c2b9fb699a1306590e893d8464d7f3d94c73b84c037c205bb074"
+}

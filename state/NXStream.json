@@ -1,0 +1,43 @@
+{
+  "id": "NXStream",
+  "version": "v1.0.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:46:37.710Z",
+  "updated": "14/11/2026",
+  "sourceUrl": "https://github.com/burlone0/NXStream/releases/download/switch-v1.0.0/NXStream-1.0.0-switch.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXStream/NXStream-v1.0.0.zip",
+  "size": 4596938,
+  "extractedSize": 10283242,
+  "installFiles": [
+    "switch/NXStream/nxstream.nro",
+    "atmosphere/contents/4200000000004E55/LICENSE.txt",
+    "atmosphere/contents/4200000000004E55/NOTICE.txt",
+    "atmosphere/contents/4200000000004E55/exefs.nsp",
+    "atmosphere/contents/4200000000004E55/toolbox.json",
+    "atmosphere/contents/4200000000004E54/LICENSE.txt",
+    "atmosphere/contents/4200000000004E54/NOTICE.txt",
+    "atmosphere/contents/4200000000004E54/exefs.nsp",
+    "atmosphere/contents/4200000000004E53/exefs.nsp",
+    "atmosphere/contents/4200000000004E53/nxstream.id",
+    "atmosphere/contents/4200000000004E53/toolbox.json",
+    "atmosphere/contents/4200000000004E53/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: switch/NXStream/nxstream.nro",
+    "U: atmosphere/contents/4200000000004E55/LICENSE.txt",
+    "U: atmosphere/contents/4200000000004E55/NOTICE.txt",
+    "U: atmosphere/contents/4200000000004E55/exefs.nsp",
+    "U: atmosphere/contents/4200000000004E55/toolbox.json",
+    "U: atmosphere/contents/4200000000004E54/LICENSE.txt",
+    "U: atmosphere/contents/4200000000004E54/NOTICE.txt",
+    "U: atmosphere/contents/4200000000004E54/exefs.nsp",
+    "U: atmosphere/contents/4200000000004E53/exefs.nsp",
+    "U: atmosphere/contents/4200000000004E53/nxstream.id",
+    "U: atmosphere/contents/4200000000004E53/toolbox.json",
+    "U: atmosphere/contents/4200000000004E53/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "835f7cf20a4d6037e2efe1d710b9890796ab583b0cdc944196c6779717604bf8",
+  "md5": "0a27cf12a4cb4de53b2cb806c57aba36",
+  "sha256": "85f108a784b08f90bd83e13691c9059757f56918ba4e7b2127ef5aac1cc06404"
+}

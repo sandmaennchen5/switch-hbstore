@@ -1,0 +1,43 @@
+{
+  "id": "PaperNx",
+  "version": "v0.9.4",
+  "changelog": [
+    "PaperNX v0.9.4 — Faster Covers, Smooth Library Navigation & Improved Controls",
+    "What's New & Fixed",
+    "Predictable Library Navigation (`BOOKS` & `HEADER` Zones):** Separated book cards and top navigation controls into logical zones inside the unified `FocusManager`. D-pad and left-stick inputs move cleanly one item at a time in both Grid and List views (selecting the nearest valid book on incomplete last rows), transition immediately to the header from the first row/item, jump directly to the header from lower rows via a ~600 ms Up hold without resetting scroll, and return to the exact prior book and scroll position on Down.",
+    "Safer Exit Flow (`B` Button & Confirmation Modal):** Pressing `B` in the `BOOKS` zone moves focus to `HEADER`; pressing `B` in `HEADER` or selecting **Exit** in the Quick Menu opens a localized confirmation dialog defaulting to **No**, preventing accidental exits.",
+    "Right-Stick Scrolling & Draggable Scrollbar:** Dedicated the right analog stick vertical axis on the Library screen to smooth, nonlinear continuous scrolling with immediate stop on release, paired with a reusable right-edge vertical scrollbar supporting touch drag and track taps across Grid, List, Landscape, and Portrait modes.",
+    "Faster Cover Pipeline & Editorial Fallback Covers:** Split thumbnail decoding (`thumbWorker_`) from disk-cache/metadata persistence (`persistMetaWorker_`), added scroll-aware `-1..+2` row prefetching, non-blocking texture uploads during touch scrolling, a `192 MiB / 2048`-entry O(1) disk cover cache, a session no-cover fingerprint ledger, and redesigned editorial offline placeholder covers.",
+    "SD Scanning, Focus & User Data Safety (from v0.9.4):** Preserves the Nintendo Switch `sdmc:/` filesystem adapter, fault-tolerant partial scanning with `library-discoveries.txt` overlay, single-authority `FocusManager` viewport clipping, and full preservation of existing `books/` and `data/` folders.",
+    "Upgrade & Installation",
+    "Upgrading from an earlier v0.9.4 or v0.9.3 build:** Back up `books/` and `data/` as a precaution, then extract `PaperNX-switch-v0.9.4.zip` to `sdmc:/` and manually replace `sdmc:/switch/PaperNX/PaperNX.nro`. Your existing library index, reading progress, bookmarks, settings, and Reading Journal are preserved.",
+    "Fresh installation:** Extract `PaperNX-switch-v0.9.4.zip` to the root of your Switch microSD card (`sdmc:/`), copy `.epub`, `.pdf`, `.cbz`, or `.cbr` files to `sdmc:/switch/PaperNX/books/`, and launch **PaperNX** from the Homebrew Menu.",
+    "Verification & Known Limitations",
+    "Verified:** Portable core CTest suite (`11/11`), packaging tests, native desktop CTest suite (`34/34`), ASan/UBSan sanitizers (`34/34`), app-level 100/500/1000-book cover benchmarks, and Switch AArch64 NRO / NACP `0.9.4` / distribution checks (`dirty: false` from commit `48002403ab056c64f0bef23f3aa40f20b8825ee5`).",
+    "Known Limitations:** Physical Nintendo Switch hardware testing has **not** been performed in this environment (`UNVERIFIED` on real console hardware)."
+  ],
+  "downloadedAt": "2026-12-07T23:46:55.839Z",
+  "updated": "18/11/2026",
+  "sourceUrl": "https://github.com/ysfbz/PaperNx/releases/download/v0.9.4/PaperNX-switch-v0.9.4.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/PaperNx/PaperNx-v0.9.4.zip",
+  "size": 33476050,
+  "extractedSize": 51456938,
+  "installFiles": [
+    "switch/PaperNX/PaperNX.nro",
+    "switch/PaperNX/fonts/NotoSans-Regular.ttf",
+    "switch/PaperNX/fonts/NotoSans-SemiBold.ttf",
+    "switch/PaperNX/fonts/NotoSerif-Regular.ttf",
+    "switch/PaperNX/fonts/OFL.txt"
+  ],
+  "installManifest": [
+    "U: switch/PaperNX/PaperNX.nro",
+    "U: switch/PaperNX/fonts/NotoSans-Regular.ttf",
+    "U: switch/PaperNX/fonts/NotoSans-SemiBold.ttf",
+    "U: switch/PaperNX/fonts/NotoSerif-Regular.ttf",
+    "U: switch/PaperNX/fonts/OFL.txt"
+  ],
+  "finalized": true,
+  "buildKey": "78556e7f16c6c3a14abc67b03979cfde8179f0ff7b8c3e5920ce857b6b147ab9",
+  "md5": "1c51368a16885a2fe6ce1f47e21c4bd2",
+  "sha256": "7843aeef0af95f7e3f1cd3e77250ca48084420b7c53e12cc8afd3562af2b005e"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "taskpoint",
+  "version": "v1.0",
+  "changelog": [
+    "nro文件，需要你的switch已经破解，通过长按R+某个游戏进入hbmenu，找到nro文件点击可以进入。",
+    "还可以通过转发的方式直接在首页访问，需要导出你机器上的prod.keys制作首页图标。"
+  ],
+  "downloadedAt": "2026-12-07T23:48:27.705Z",
+  "updated": "11/10/2026",
+  "sourceUrl": "https://github.com/goldingking/taskpoint/releases/download/v1.0/TaskPoint.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/taskpoint/taskpoint-v1.0.zip",
+  "size": 3467459,
+  "extractedSize": 8417280,
+  "installFiles": [
+    "switch/taskpoint/TaskPoint.nro"
+  ],
+  "installManifest": [
+    "U: switch/taskpoint/TaskPoint.nro"
+  ],
+  "finalized": true,
+  "buildKey": "c02726b5ea7d6f7285469ece2066b1a0796b4b5e3bf680acbf07245978d32511",
+  "md5": "69067564280ffb231e2ed8d094415cf6",
+  "sha256": "f6a004dff9607e4e3a967da86f1afdb6175edad9533b2289898350ae2390fcce"
+}

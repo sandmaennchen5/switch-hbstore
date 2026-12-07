@@ -1,0 +1,23 @@
+{
+  "id": "RadioNX",
+  "version": "v2.2.0",
+  "changelog": [
+    "Updated GTA Radio menu and added all the radio stations from GTA 6"
+  ],
+  "downloadedAt": "2026-12-07T23:47:13.851Z",
+  "updated": "24/11/2026",
+  "sourceUrl": "https://github.com/Muveeer/RadioNX/releases/download/v2.2.0/RadioNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/RadioNX/RadioNX-v2.2.0.zip",
+  "size": 22604682,
+  "extractedSize": 39046954,
+  "installFiles": [
+    "switch/RadioNX/RadioNX.nro"
+  ],
+  "installManifest": [
+    "U: switch/RadioNX/RadioNX.nro"
+  ],
+  "finalized": true,
+  "buildKey": "429bd0d821422501b206f59a4dbe972c1676a2a5ba716e567d4e7b848b9848d3",
+  "md5": "99f14730154444c4f764c0b6fb73e98a",
+  "sha256": "4f643fdddb6cdc8dc15fae4be1fdad05182907679aa2e82995927d4f6430580f"
+}

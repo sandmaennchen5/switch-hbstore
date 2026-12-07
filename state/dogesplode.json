@@ -1,0 +1,21 @@
+{
+  "id": "dogesplode",
+  "version": "v1.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:47:51.607Z",
+  "updated": "01/10/2026",
+  "sourceUrl": "https://github.com/Doohickey-corporations-presents/dogesplode/releases/download/switch/dogesplode.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/dogesplode/dogesplode-v1.0.zip",
+  "size": 2979384,
+  "extractedSize": 3657437,
+  "installFiles": [
+    "switch/dogesplode/dogesplode.nro"
+  ],
+  "installManifest": [
+    "U: switch/dogesplode/dogesplode.nro"
+  ],
+  "finalized": true,
+  "buildKey": "efcf9089c578ef0f43f025b0fd57f132c18f1b880af0c14e37adfb789bfebcf6",
+  "md5": "81913c38f2c4836e0537e30d6a369722",
+  "sha256": "e97d5f5fd32ce0305d433b85874ae9b3a5618e4072be3083faa8820e40a1af83"
+}

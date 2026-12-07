@@ -1,0 +1,21 @@
+{
+  "id": "AIOSwitchUpdaterTR",
+  "version": "pex",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:44:25.159Z",
+  "updated": "05/10/2026",
+  "sourceUrl": "https://github.com/pextechh/aio-switch-updatermod-tr/releases/download/pex/aio.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AIOSwitchUpdaterTR/AIOSwitchUpdaterTR-pex.zip",
+  "size": 4272474,
+  "extractedSize": 10672352,
+  "installFiles": [
+    "switch/AIOSwitchUpdaterTR/aio.nro"
+  ],
+  "installManifest": [
+    "U: switch/AIOSwitchUpdaterTR/aio.nro"
+  ],
+  "finalized": true,
+  "buildKey": "33ee74b5f4a5d6cc019293420bfba3ad445dbaf8a49af413c19f361106c24fcf",
+  "md5": "c036204ab4f9e76e23e1aca6c05f8fd9",
+  "sha256": "3b3be97c1188001aebf9df2fc2f89827c19dc4745af816f6e7d13a4e3add4a3d"
+}

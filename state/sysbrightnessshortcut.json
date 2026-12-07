@@ -1,0 +1,35 @@
+{
+  "id": "sysbrightnessshortcut",
+  "version": "v1.1.1",
+  "changelog": [
+    "Changes",
+    "Marks the sysmodule as **requiring a reboot** in `toolbox.json`: the on-screen bar only works when the sysmodule starts before the HOME menu, so enabling it at runtime from Ultrahand/ovl-sysmodules gave a shortcut without the bar.",
+    "Licensed under **MIT**.",
+    "No code changes since v1.1.0.",
+    "Install",
+    "1. Extract `sys-brightness-shortcut-v1.1.1.zip` to the SD card root.",
+    "2. If you had an older build installed under `atmosphere/contents/0100000000001337`, delete that folder.",
+    "3. Reboot.",
+    "Controls: **L + R + Up/Down** (hold to repeat)."
+  ],
+  "downloadedAt": "2026-12-07T23:48:26.395Z",
+  "updated": "09/11/2026",
+  "sourceUrl": "https://github.com/DiegoPagotto/sys-brightness-shortcut/releases/download/v1.1.1/sys-brightness-shortcut-v1.1.1.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/sysbrightnessshortcut/sysbrightnessshortcut-v1.1.1.zip",
+  "size": 87485,
+  "extractedSize": 112607,
+  "installFiles": [
+    "atmosphere/contents/0004000001EB3400/exefs.nsp",
+    "atmosphere/contents/0004000001EB3400/toolbox.json",
+    "atmosphere/contents/0004000001EB3400/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: atmosphere/contents/0004000001EB3400/exefs.nsp",
+    "U: atmosphere/contents/0004000001EB3400/toolbox.json",
+    "U: atmosphere/contents/0004000001EB3400/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "837ead7bc2e2614b0b8630d12c3050c1c5ea9fb933fdcea499d859b459a4589c",
+  "md5": "91bf3d85bd3fbd65bd7ea18432dc428c",
+  "sha256": "9570ef3d20af0ed0752910aecc6b1ccbf34cae97ffe1bbe7ea98ad2b4a2c3cb0"
+}

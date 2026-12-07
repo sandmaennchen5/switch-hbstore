@@ -1,0 +1,23 @@
+{
+  "id": "SwitchToypad",
+  "version": "1.0.0",
+  "changelog": [
+    "The release of the all in one toypad emulator on the switch."
+  ],
+  "downloadedAt": "2026-12-07T23:47:44.755Z",
+  "updated": "04/11/2026",
+  "sourceUrl": "https://github.com/Space-Raler/Switch-Toypad-Emu/releases/download/1.0.0/Toypad-Emu.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SwitchToypad/SwitchToypad-1.0.0.zip",
+  "size": 3558877,
+  "extractedSize": 8597956,
+  "installFiles": [
+    "switch/SwitchToypad/Toypad-Emu.nro"
+  ],
+  "installManifest": [
+    "U: switch/SwitchToypad/Toypad-Emu.nro"
+  ],
+  "finalized": true,
+  "buildKey": "47b2cdc68d72629011467304d2d31f7d6f7eec3fba7cbd0a96f303654d3c5222",
+  "md5": "732a83ff0d96fcb0739c3a8e4f4a7659",
+  "sha256": "27f0383d54bce5661e5c393bf27710687c4defd69aed5aa6fe2aa86577f5210c"
+}

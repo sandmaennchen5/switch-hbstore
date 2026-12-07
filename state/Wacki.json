@@ -1,0 +1,21 @@
+{
+  "id": "Wacki",
+  "version": "1.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:47:49.997Z",
+  "updated": "24/10/2026",
+  "sourceUrl": "https://github.com/szczuru/wacki/releases/download/Switch/wacki-switch.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Wacki/Wacki-1.0.zip",
+  "size": 2834037,
+  "extractedSize": 7226893,
+  "installFiles": [
+    "switch/Wacki/wacki.nro"
+  ],
+  "installManifest": [
+    "U: switch/Wacki/wacki.nro"
+  ],
+  "finalized": true,
+  "buildKey": "d8ba0f9672f96fb77e8ee277282153189e214904cdfa3b71df4f1ba5d91be8c7",
+  "md5": "aaa3df3c30c0c3f2868f2730d004bfd1",
+  "sha256": "669db6a48b5825daab164f757a605c4b77ce8d0c846b2b5a16a867ee4429efba"
+}

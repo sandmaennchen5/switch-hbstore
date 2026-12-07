@@ -1,0 +1,21 @@
+{
+  "id": "BIWTHNX",
+  "version": "homie",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:44:59.305Z",
+  "updated": "28/09/2026",
+  "sourceUrl": "https://github.com/CamiliaDoesStuff/Blending-in-with-the-Homies-NX/releases/download/homie/blendingIn-switch.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/BIWTHNX/BIWTHNX-homie.zip",
+  "size": 172427974,
+  "extractedSize": 180142663,
+  "installFiles": [
+    "switch/BlendingIn.nro"
+  ],
+  "installManifest": [
+    "U: switch/BlendingIn.nro"
+  ],
+  "finalized": true,
+  "buildKey": "c92a69bef06757a51b374e1bd153505108890e3ddb50b4817e22b20650dddbe0",
+  "md5": "7ba61c49144d0d09e6ef0d515fd56008",
+  "sha256": "6c2545c60e585e8faae3bec89a4de7bcba88f0edb78f90a2bf623a38d82d0dc2"
+}

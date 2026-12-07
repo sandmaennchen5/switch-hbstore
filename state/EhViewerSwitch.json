@@ -1,0 +1,32 @@
+{
+  "id": "EhViewerSwitch",
+  "version": "v0.5.3",
+  "changelog": [
+    "New in 0.5.3**",
+    "Reader: Android-style tap guide (left/right turn pages, top middle opens the menu, bottom middle opens the progress bar, hold a page for the page menu). Reader menu, progress bar, page menu (reload, re-download this page, save to SD card, page info), clock and battery in the status bar, and auto page turning.",
+    "Gallery details: preview thumbnails (ZR). Pick a page to start reading from there.",
+    "Built-in updater in Settings → About: checks the update server first, then GitHub.",
+    "Install: extract the zip to the SD card root. Existing users can just replace `switch/EhViewerSwitch/EhViewerSwitch.nro`.",
+    "阅读器操作引导、菜单、进度条、长按页面菜单、时钟和电量、自动翻页；详情页预览缩略图；内置更新（先查更新服务器，再查 GitHub）。"
+  ],
+  "downloadedAt": "2026-12-07T23:45:35.642Z",
+  "updated": "06/10/2026",
+  "sourceUrl": "https://github.com/Schweik7/EhViewer-Switch/releases/download/v0.5.3/EhViewerSwitch-0.5.3.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/EhViewerSwitch/EhViewerSwitch-v0.5.3.zip",
+  "size": 4553631,
+  "extractedSize": 10721306,
+  "installFiles": [
+    "switch/EhViewerSwitch/EhViewerSwitch.nro",
+    "config/EhViewerSwitch/cacert.pem",
+    "config/EhViewerSwitch/cookies.ini.example"
+  ],
+  "installManifest": [
+    "U: switch/EhViewerSwitch/EhViewerSwitch.nro",
+    "U: config/EhViewerSwitch/cacert.pem",
+    "U: config/EhViewerSwitch/cookies.ini.example"
+  ],
+  "finalized": true,
+  "buildKey": "3f676e8620c39f6e9359f340921956ec1be8018110d114e5db50a5fab691260a",
+  "md5": "fa03287cca9bd213717fd84c6c485b7a",
+  "sha256": "9665f48e12c734c97b05d869c697857d385ee7e26472b014bb4e1f5c6b319640"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "pilots_re",
+  "version": "v1.0",
+  "changelog": [
+    "Готовые сборки",
+    "Каждая платформа — один архив: бинарники, необходимые для запуска, `README.md` и `LICENSE`.",
+    "| Платформа | Архив релиза |",
+    "|---|---|",
+    "| Windows x64 | `pilots-re_1.0_windows_amd64.zip` |",
+    "| Windows x86 | `pilots-re_1.0_windows_386.zip` |",
+    "| Linux x86_64 | `pilots-re_1.0_linux_amd64.tar.gz` |",
+    "| Linux x86 (32 бит) | `pilots-re_1.0_linux_386.tar.gz` |",
+    "| macOS 10.13–10.14, Intel | `pilots-re_1.0_macos_i386.tar.gz` |",
+    "| Nintendo Switch | `pilots-re_1.0_nintendo_switch.zip` |",
+    "Проще всего — через установщик:** <https://kasru.github.io/pilots-installer/> скачивает нужный",
+    "архив из этого релиза, добавляет туда вашу копию игры и отдаёт готовый пакет с суффиксом `-full`",
+    "(например `pilots-re_1.0_windows-full_amd64.zip`) — всё в браузере, образ диска никуда не",
+    "отправляется. Вручную: распакуйте архив и положите рядом оригинальный `PILOTS.EXE` и папку `MOVIES`.",
+    "Что внутри",
+    "Windows — exe + `SDL2.dll`** в одной папке архива. Оба бинарника разные (x64 и x86), но",
+    "внутри архива каждая версия лежит под своим именем, так что путаницы не бывает.",
+    "Linux x86_64 — самодостаточный файл.** SDL2 и ffmpeg вшиты, поэтому `libSDL2-2.0.so.0` и",
+    "`libav*` ставить не нужно: нужны glibc 2.31 и новее (Debian 11, Ubuntu 20.04 и всё, что новее) да",
+    "графическая сессия X11 или Wayland с обычным ALSA/PulseAudio. После распаковки — `chmod +x"
+  ],
+  "downloadedAt": "2026-12-07T23:48:20.396Z",
+  "updated": "03/11/2026",
+  "sourceUrl": "https://github.com/kasru/pilots_re/releases/download/v1.0/PILOTS_RE.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/pilots_re/pilots_re-v1.0.zip",
+  "size": 9862189,
+  "extractedSize": 21177454,
+  "installFiles": [
+    "switch/pilots/PILOTS_RE.nro"
+  ],
+  "installManifest": [
+    "U: switch/pilots/PILOTS_RE.nro"
+  ],
+  "finalized": true,
+  "buildKey": "a31a0a6236d557e4efb5233ba9509c21bed9219519e7c4f6a676dbdc5d8a3c28",
+  "md5": "6ca8f5cbf2c40983db65d0aaf3fae355",
+  "sha256": "6b2b2fb0faf5aaa303e5cfd301f8de3b2c9e2f4ea4e873f12962c7d34e9ca8c0"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "karafin",
+  "version": "v1.0.6",
+  "changelog": [
+    "Karafin v1.0.6",
+    "New",
+    "New look.** A new Open Frame jellyfish icon with a violet glow, and a new \"karafin\" wordmark with a jellyfish holding the \"i\". The wordmark appears in the header, on the server screen, in the + menu and in Settings > About.",
+    "Animated splash screen.** The jellyfish swims in place while Karafin starts.",
+    "+ opens the app menu.** Jump to Home, Libraries, Search, Downloads or Settings from anywhere outside the player. The menu also has Reconnect to server (offline), a controls guide and Quit.",
+    "X opens the actions menu.** It lists actions for the selected item and the current page:",
+    "Posters and episodes: play, play next episode, details, mark watched or unwatched.",
+    "Downloads: play, open, mark watched or unwatched, delete.",
+    "Libraries: lock, unlock or remove the lock, and scan the library (admins).",
+    "Library pages: sort, filter and jump to letter.",
+    "Also: search and clear search, the Home banner, forgetting a saved sign-in and removing a server.",
+    "Changed",
+    "Y and − no longer do anything outside the player; their actions moved to the X menu. The player controls are unchanged.",
+    "Fixed",
+    "More detailed logging around startup and sign-in, to help diagnose crashes.",
+    "Install",
+    "Download `karafin.nro` below and copy it to `sdmc:/switch/karafin/karafin.nro`. Start it from the Homebrew Menu through title override (hold R while starting a game)."
+  ],
+  "downloadedAt": "2026-12-07T23:48:06.486Z",
+  "updated": "17/11/2026",
+  "sourceUrl": "https://github.com/Doomtrain14/karafin/releases/download/v1.0.6/karafin.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/karafin/karafin-v1.0.6.zip",
+  "size": 14667952,
+  "extractedSize": 31232293,
+  "installFiles": [
+    "switch/karafin/karafin.nro"
+  ],
+  "installManifest": [
+    "U: switch/karafin/karafin.nro"
+  ],
+  "finalized": true,
+  "buildKey": "1f31f732deaf322f93540bee52080bce0b06ad71302b1568616128ea53a1c22c",
+  "md5": "d15d4d65e7630a37be18ba4b96a5136c",
+  "sha256": "7c529d7fc93ce5e4d5f5d72813715d68a64d5851a998f3addd3127ef96de620a"
+}

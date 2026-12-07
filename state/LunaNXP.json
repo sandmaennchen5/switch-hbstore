@@ -1,0 +1,42 @@
+{
+  "id": "LunaNXP",
+  "version": "v4.0.0",
+  "changelog": [
+    "LunaNX 4.0.0 — Nintendo Switch 2 and an on-screen keyboard for games",
+    "A new version: LunaNX 4.0.0 runs on Nintendo Switch 2 as well as Switch, and its on-screen",
+    "keyboard works in games. Created by **KazaR-RooT**.",
+    "Which file?",
+    "LunaNX.nro**: Nintendo Switch, Switch OLED and Switch Lite.",
+    "LunaNX-Switch2.nro**: Nintendo Switch 2. Copy it to **sdmc:/switch/LunaNX/LunaNX.nro**.",
+    "The two consoles need different files: the Switch 2 version is built with another homebrew",
+    "library (libounce) and draws with Vulkan instead of deko3d.",
+    "New",
+    "Nintendo Switch 2 version.** 1080p stream by default, 720p in **Settings › Stream",
+    "resolution**. HOME Menu shortcuts are not available on Switch 2.",
+    "30 FPS by default** on both consoles, the most stable choice. 4.0.0 switches every console",
+    "to 30 FPS once; **60 FPS** is in **Settings › Frame rate**, and is kept once chosen.",
+    "An on-screen keyboard that works in games**, the same as LunaONE's. Games such as",
+    "Fallout 4 ask you to type a name or other details during play. Press **L + ZL + R + ZR**",
+    "together: a keyboard in your language appears over the game, and each key reaches the game",
+    "as soon as it is typed. **A** types, **B** deletes, **X** is a space, **Y** is Shift, **+** sends Enter and",
+    "closes it. On the console's screen, tap the keys. **Settings › Virtual keyboard** turns it off",
+    "for games that use that combination.",
+    "Previous and next pages beside PLAY**: **‹ 10 previous** and **10 next ›** turn the"
+  ],
+  "downloadedAt": "2026-12-07T23:46:01.750Z",
+  "updated": "07/12/2026",
+  "sourceUrl": "https://github.com/kazar-root/LunaNX/releases/download/v4.0.0/LunaNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LunaNXP/LunaNXP-v4.0.0.zip",
+  "size": 8590720,
+  "extractedSize": 17337811,
+  "installFiles": [
+    "switch/LunaNXP/LunaNX.nro"
+  ],
+  "installManifest": [
+    "U: switch/LunaNXP/LunaNX.nro"
+  ],
+  "finalized": true,
+  "buildKey": "987600bdeccccb0ffb9b0d77290d15a3c218418ded1568bcc2b28f7c562da84c",
+  "md5": "8333efe16cd696848d159c352d3b3c45",
+  "sha256": "4b745e37bd233ee517444c389a98c6b914c52bc1f4dba65a73f6493e5ccba137"
+}

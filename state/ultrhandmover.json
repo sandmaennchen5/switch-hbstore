@@ -1,0 +1,21 @@
+{
+  "id": "ultrhandmover",
+  "version": "1.0.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:48:28.887Z",
+  "updated": "27/08/2026",
+  "sourceUrl": "https://github.com/miyqwx-dev/ultrahand-mover/releases/download/build/ultrahand-mover.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/ultrhandmover/ultrhandmover-1.0.0.zip",
+  "size": 3696883,
+  "extractedSize": 8677104,
+  "installFiles": [
+    "switch/ultrahand-mover.nro"
+  ],
+  "installManifest": [
+    "U: switch/ultrahand-mover.nro"
+  ],
+  "finalized": true,
+  "buildKey": "b475b1ac7d09c036ed8a72a90f0f8f2cf98c2a2d9985f27e3815e1dd41acbeb1",
+  "md5": "daeae31d054b20b55f517d8dda4996e6",
+  "sha256": "579477a9c6727007a7a825381c4d6e4c3583f8f0fa671c679b3116b76c379509"
+}

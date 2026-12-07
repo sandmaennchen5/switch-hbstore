@@ -1,0 +1,41 @@
+{
+  "id": "SwitchMX",
+  "version": "v1.0.0",
+  "changelog": [
+    "The first public release of SwitchMX: a touch-first media player for Nintendo Switch homebrew.",
+    "Highlights",
+    "Video up to 4K** with the Switch's hardware decoder: H.264, HEVC (including 10-bit and HDR), VP9 and more. 4K films get a faster CPU clock and lighter scaling automatically for smooth playback.",
+    "Built for touch**: double-tap to skip, swipe to scrub, edge swipes for brightness and volume, pinch to zoom, hold to fast-forward. Every control also works with buttons.",
+    "Resume everywhere**: films, episodes, songs and books continue where you left off.",
+    "Music player** with cover art and 18 visualizers; **picture viewer**; **e-book and comic reader** (EPUB, PDF, CBZ and more).",
+    "IPTV and streams** (HLS, M3U playlists), **SMB and FTP** shares, **USB drives** (FAT32, exFAT, NTFS, EXT).",
+    "Wi-Fi transfer** from any browser, protected by a PIN.",
+    "13 languages**, with full right-to-left layouts for Persian and Arabic.",
+    "Install",
+    "1. You need a Switch with custom firmware (Atmosphère) and the Homebrew Menu.",
+    "2. Download **SwitchMX.nro** below and copy it to `sdmc:/switch/SwitchMX/SwitchMX.nro`.",
+    "3. Open it from the Homebrew Menu. For full memory (large or 4K files), start the Homebrew Menu by holding **R** while opening a game.",
+    "Future versions install from inside the app: *Settings → About*.",
+    "Good to know",
+    "4K H.264 at 60 fps is beyond the Switch's video decoder and plays below full speed. 4K HEVC and VP9 play smoothly.",
+    "4K playback uses more battery.",
+    "Checksum",
+    "SHA-256 of SwitchMX.nro: `23df12d6013a25f9f7ba86de7471f1cb687d066cf3b6928f97531305ed24c551`"
+  ],
+  "downloadedAt": "2026-12-07T23:47:42.525Z",
+  "updated": "18/11/2026",
+  "sourceUrl": "https://github.com/Farzin-Abdi/SwitchMX/releases/download/v1.0.0/SwitchMX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SwitchMX/SwitchMX-v1.0.0.zip",
+  "size": 25862317,
+  "extractedSize": 51432644,
+  "installFiles": [
+    "switch/SwitchMX/SwitchMX.nro"
+  ],
+  "installManifest": [
+    "U: switch/SwitchMX/SwitchMX.nro"
+  ],
+  "finalized": true,
+  "buildKey": "5c8cf2d4e70e8168ea0ce783fc31b24b09603973b9611cb7d6e38398ed456819",
+  "md5": "229e0177f83cc6f0245f4b6492036623",
+  "sha256": "aaf6cd2209ac2dcaff0b20fad67e26a38e2724acc10b504547b0c05ebf9de378"
+}

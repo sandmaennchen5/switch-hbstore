@@ -1,0 +1,24 @@
+{
+  "id": "SEHubSaveEditor",
+  "version": "v1.0.0",
+  "changelog": [
+    "• Bản đầu tiên: xem, tải và cập nhật các app SE sửa save (BotW, TotK, D2R...)",
+    "• First release: browse, install and update the SE save editors"
+  ],
+  "downloadedAt": "2026-12-07T23:47:15.362Z",
+  "updated": "03/12/2026",
+  "sourceUrl": "https://github.com/lehoaian/se-hub/releases/download/v1.0.0/se-hub.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SEHubSaveEditor/SEHubSaveEditor-v1.0.0.zip",
+  "size": 4135296,
+  "extractedSize": 9848077,
+  "installFiles": [
+    "switch/SEHubSaveEditor/se-hub.nro"
+  ],
+  "installManifest": [
+    "U: switch/SEHubSaveEditor/se-hub.nro"
+  ],
+  "finalized": true,
+  "buildKey": "3f48832d15a58d93860df54c167d65c1d8b598e42a805da950765eb39e749e50",
+  "md5": "c0920bf88733b0f2659821107f32d1c2",
+  "sha256": "16eaae064829879a730619c1c7071c61f6402eefcec372f8a3bc110d575e1ae1"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "StremioSwitch",
+  "version": "v0.5.0",
+  "changelog": [
+    "First Stremio-only release.",
+    "Stremio sign-in, library, Continue Watching, movies, shows and search",
+    "Addon drill-down: season → episode → addon → source",
+    "Torrent sources streamed on-device; direct HTTP(S) (debrid) sources play too",
+    "Rebranded from NX Torrent Player: the Local tab, .torrent folder scanning and magnet list are gone"
+  ],
+  "downloadedAt": "2026-12-07T23:47:28.930Z",
+  "updated": "08/11/2026",
+  "sourceUrl": "https://github.com/kepatotorica/stremio-switch/releases/download/v0.5.0/stremio-switch-0.5.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/StremioSwitch/StremioSwitch-v0.5.0.zip",
+  "size": 14894277,
+  "extractedSize": 32563838,
+  "installFiles": [
+    "switch/stremio-switch/LICENSE",
+    "switch/stremio-switch/README.md",
+    "switch/stremio-switch/stremio-switch.nro"
+  ],
+  "installManifest": [
+    "U: switch/stremio-switch/LICENSE",
+    "U: switch/stremio-switch/README.md",
+    "U: switch/stremio-switch/stremio-switch.nro"
+  ],
+  "finalized": true,
+  "buildKey": "bb183f3b588846f0e3269ee4cacd9646c7906c04c8068a82f7c0082313c8683a",
+  "md5": "71a92f6d9d3527f86fbef4dd66e957c5",
+  "sha256": "65bc09d52e9f93f0f123300914ea6e1bfc1ef30e3f2aed70189d871b2d72a6d3"
+}

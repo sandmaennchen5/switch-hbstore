@@ -1,0 +1,28 @@
+{
+  "id": "NXStationB",
+  "version": "v1.1.1",
+  "changelog": [
+    "First boot now opens the window before the heavy work, then shows splash text and a progress bar:",
+    "Starting NXStation B…",
+    "Preparing folders… / Installing config…",
+    "Installing theme: Simple_Life (then Minimal, Simple) — bar updates as files copy",
+    "Loading arcade names… (the big arcaderoms.xml parse)",
+    "Loading system config… (ROM lists — this is the later step)"
+  ],
+  "downloadedAt": "2026-12-07T23:46:36.071Z",
+  "updated": "04/09/2026",
+  "sourceUrl": "https://github.com/jiraiya78/NXStationB/releases/download/v1.1.1/NXStationB.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXStationB/NXStationB-v1.1.1.zip",
+  "size": 43320875,
+  "extractedSize": 73822051,
+  "installFiles": [
+    "switch/NXStationB.nro"
+  ],
+  "installManifest": [
+    "U: switch/NXStationB.nro"
+  ],
+  "finalized": true,
+  "buildKey": "b97e4339e5cf344b071c1cfd180721d44fbb3ad169a06621ee45cb7ac8683dab",
+  "md5": "338565a3f9597dc7017004158b297aca",
+  "sha256": "a8e63d9e534ade6a77435480ad2a60c1230cbc79c31063a15b79171b46b44137"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "NXMusic",
+  "version": "v0.8.1",
+  "changelog": [
+    "NXMusic v0.8.1",
+    "Changes",
+    "Applet mode is now detected: a persistent **Applet Mode** badge appears in the top bar, plus a startup warning that some features may be limited in applet mode.",
+    "The warning recommends launching NXMusic through **title override or a forwarder** for the full experience.",
+    "Toast messages now wrap and show their full text instead of ending with \"…\".",
+    "The search bar now resizes with the top bar, so the clock and status badges no longer overlap it.",
+    "Translations updated for English, Turkish, German and Spanish.",
+    "Installation",
+    "Download `nxmusic.zip` below and extract it to the **root** of your SD card, merging with the existing folders. Restart the console so the background service starts."
+  ],
+  "downloadedAt": "2026-12-07T23:46:21.003Z",
+  "updated": "03/12/2026",
+  "sourceUrl": "https://github.com/emirluau/NXMusic/releases/download/v0.8.1/nxmusic.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXMusic/NXMusic-v0.8.1.zip",
+  "size": 12839482,
+  "extractedSize": 26690344,
+  "installFiles": [
+    "switch/nxmusic/nxmusic.nro",
+    "switch/.overlays/nxmusic.ovl",
+    "config/nxmusic/README-cookies.txt",
+    "atmosphere/contents/420000000000594D/exefs.nsp",
+    "atmosphere/contents/420000000000594D/toolbox.json",
+    "atmosphere/contents/420000000000594D/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: switch/nxmusic/nxmusic.nro",
+    "U: switch/.overlays/nxmusic.ovl",
+    "U: config/nxmusic/README-cookies.txt",
+    "U: atmosphere/contents/420000000000594D/exefs.nsp",
+    "U: atmosphere/contents/420000000000594D/toolbox.json",
+    "U: atmosphere/contents/420000000000594D/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "064fc566beef411a11936debdd463ccb56a8d4daf2128d7f6d62ff49bd38284b",
+  "md5": "4bafed9df27be73e726848847f5992d9",
+  "sha256": "21c6aec4e84522a2f92c5fd600bd7974d85b856dc11160c7caa0eb3d342c4fd2"
+}

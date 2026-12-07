@@ -1,0 +1,30 @@
+{
+  "id": "console-gyro-bridge",
+  "version": "v0.6.10-r2",
+  "changelog": [
+    "Packaging update / Обновление архива.** This revision adds DonationAlerts to the English and Russian installation guide. If 0.6.10 is installed, no update on the console is needed. В инструкции появилась ссылка на DonationAlerts. Установленная версия 0.6.10 уже содержит тот же модуль.",
+    "English.** When a game uses buttons and sticks without requesting motion, the bridge now skips repeated gyro resets and checks of already empty input buffers. The input update rate stays the same. On ARM64 we checked idle operation, motion stop/resume, Zelda → Mario → Zelda, and replayed 8,696 recorded Switch OLED samples. This exact binary was installed on an OLED SD card. An in-game playtest of 0.6.10 is pending.",
+    "Русский.** Пока игре нужны только кнопки и стики, модуль пропускает повторные сбросы гироскопа и проверки уже пустых буферов ввода. Частота обновления управления прежняя. На ARM64 проверены простой, остановка и повторный запуск гироскопа, переход Zelda → Mario → Zelda и 8 696 отсчётов с Switch OLED. Этот бинарник установлен на SD-карту OLED. Проверка 0.6.10 в игре ещё предстоит.",
+    "Download the ZIP below and follow the bilingual offline installation guide. / Скачайте ZIP ниже и откройте двуязычную инструкцию по установке.",
+    "[Telegram / Канал](https://t.me/ConsoleGyroBridge) · [Feedback / Обратная связь](https://t.me/ConsoleGyroBridge?direct) · [Support on DonationAlerts / Поддержать разработку](https://www.donationalerts.com/r/pianist13r)",
+    "ZIP SHA-256: 1949eae11fc6f0c9e55d05f1cb11ea0d4cdad7fcfaf43e96672a457df6ade5a2"
+  ],
+  "downloadedAt": "2026-12-07T23:47:50.806Z",
+  "updated": "28/11/2026",
+  "sourceUrl": "https://github.com/Pianist13r/console-gyro-bridge/releases/download/v0.6.10-r2/Console-Gyro-Bridge-0.6.10-r2.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/console-gyro-bridge/console-gyro-bridge-v0.6.10-r2.zip",
+  "size": 73535,
+  "extractedSize": 92855,
+  "installFiles": [
+    "atmosphere/contents/4200000000475952/exefs.nsp",
+    "atmosphere/contents/4200000000475952/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: atmosphere/contents/4200000000475952/exefs.nsp",
+    "U: atmosphere/contents/4200000000475952/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "107f3804184d2a0b0ae1dad044603bf6ec475371bffc8fd9de0836c397feabb9",
+  "md5": "8e16bc996d30af8b990b0413256f7e96",
+  "sha256": "a226791197e94b9df4eaca3f1466f8b8a8dee1e38a4fbe2a46140e23e8287a5b"
+}

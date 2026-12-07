@@ -1,0 +1,27 @@
+{
+  "id": "nCloud",
+  "version": "1.1.1",
+  "changelog": [
+    "Changes",
+    "fix toggle stream install of `.nsp` & `.xci` files",
+    "flatten persisted directories when downloading files",
+    "optimize stream install `.nsp` & `.xci` files for increased speed",
+    "add speed indicator(MBps) to download/install dialogs"
+  ],
+  "downloadedAt": "2026-12-07T23:48:14.552Z",
+  "updated": "20/07/2026",
+  "sourceUrl": "https://github.com/rjojjr/ncloud/releases/download/1.1.1/ncloud.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/nCloud/nCloud-1.1.1.zip",
+  "size": 5306578,
+  "extractedSize": 10706247,
+  "installFiles": [
+    "switch/nCloud/ncloud.nro"
+  ],
+  "installManifest": [
+    "U: switch/nCloud/ncloud.nro"
+  ],
+  "finalized": true,
+  "buildKey": "0efe73fae4192d8d5dd300175d461f223fb66d5405c2686fb24cadf270a17328",
+  "md5": "f9c904ba01e8ab4c1fa027baf03a470b",
+  "sha256": "c971f7e1fd9730189af720cf24f3e7d739471ce6ce6373215941d50ba8d55059"
+}

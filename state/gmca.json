@@ -14,10 +14,10 @@
     "on Switch 1. Switch 1 updates never pick the Switch 2 build.",
     "![download](https://img.shields.io/github/downloads/thcolin/gamepad-media-center-aggregator/v1.5.0/total?label=Downloads)"
   ],
-  "downloadedAt": "2026-12-07T22:14:51.346Z",
+  "downloadedAt": "2026-12-07T23:47:57.847Z",
   "updated": "19/11/2026",
   "sourceUrl": "https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA.nro",
-  "archiveFile": ".cache/gmca/gmca-v1.5.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/gmca/gmca-v1.5.0.zip",
   "size": 15550827,
   "extractedSize": 30812313,
   "installFiles": [
@@ -28,6 +28,6 @@
   ],
   "finalized": true,
   "buildKey": "34bbecaee75c5431b326aa15b7814383d5dd2613a2438bb2e33f21b76185344b",
-  "md5": "a7bbc3c523090e17c46064f2debaed5d",
-  "sha256": "048a0d85ce4a0f56f234b9283cc1017f0d3d9d5c6fc9e895f0f2eeee0340f500"
+  "md5": "1879abc657fc57c444e064d86e404e2d",
+  "sha256": "9530cd693bc1a37b9e7cd610237ec67b1190c5c55eae9b91424edcfe509b1de3"
 }

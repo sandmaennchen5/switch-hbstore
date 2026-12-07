@@ -1,0 +1,34 @@
+{
+  "id": "sys-antinag",
+  "version": "v0.1.1",
+  "changelog": [
+    "Added",
+    "`toolbox.json` in the sysmodule folder now carries the version (from the git tag), author, repository URL and license,",
+    "so the version is visible in the release files and in sysmodule-manager overlays that read it.",
+    "Changed",
+    "README: screenshots cropped to the popup and the overlay panel, with readable sizes.",
+    "Store package (`hbas/`): wide banner, updated to 0.1.1."
+  ],
+  "downloadedAt": "2026-12-07T23:48:25.892Z",
+  "updated": "14/11/2026",
+  "sourceUrl": "https://github.com/SciLor/sys-antinag/releases/download/v0.1.1/sys-antinag.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/sys-antinag/sys-antinag-v0.1.1.zip",
+  "size": 421858,
+  "extractedSize": 741494,
+  "installFiles": [
+    "switch/.overlays/sys-antinag.ovl",
+    "atmosphere/contents/420000BADBEE0000/exefs.nsp",
+    "atmosphere/contents/420000BADBEE0000/toolbox.json",
+    "atmosphere/contents/420000BADBEE0000/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: switch/.overlays/sys-antinag.ovl",
+    "U: atmosphere/contents/420000BADBEE0000/exefs.nsp",
+    "U: atmosphere/contents/420000BADBEE0000/toolbox.json",
+    "U: atmosphere/contents/420000BADBEE0000/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "836e9be56bb8395935ba6dad43bf6f327c0d57268f4d858cea749ac830990451",
+  "md5": "4dc60600f991ec24268f2fd5318344a1",
+  "sha256": "dfdb527afad83451b10744ecd3b1e943e5ca0e5b06a45bd94d428dc4b35ccb35"
+}

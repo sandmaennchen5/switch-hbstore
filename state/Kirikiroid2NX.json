@@ -1,0 +1,39 @@
+{
+  "id": "Kirikiroid2NX",
+  "version": "v1.0.1",
+  "changelog": [
+    "Kirikiroid2-NX v1.0.1** — compatibility fixes.",
+    "What's new",
+    "windowEx plugin** added (the Android APK has it built in). Games that call `Window.registerExEvent()` and other windowEx methods no longer stop with *Member \"registerExEvent\" does not exist* — e.g. **Ninki Seiyuu: How to Make a Pop Voice Actress** (#1).",
+    "Modal dialogs close properly.** A dialog opened with `showModal()` is now hidden when it closes. Before, a game's own dialog (e.g. Ninki Seiyuu's language selection) stayed on screen, or left the game on a black screen.",
+    "No more black bars on 16:9 games.** The screen was set up as 960×640 internally, so 16:9 games (most of them) got thin black bars at the top and bottom and the UI was slightly squashed. It now uses the real 1280×720.",
+    "The log file is saved to the SD card once a second, so it is kept even when you close the app with HOME.",
+    "Install / update",
+    "1. Download `Kirikiroid2-NX.nro` below and copy it to `sdmc:/switch/` (replace the old one).",
+    "2. Open the Homebrew Menu in **title-takeover mode** (hold **R** while launching a game) and start Kirikiroid2-NX. Applet mode (from the Album) does not have enough memory for most games.",
+    "3. Copy your game folder to the SD card as you would for Kirikiroid2 on Android and open `data.xp3` from the file selector.",
+    "Known issues",
+    "Yes/No system message boxes always pick the first button.",
+    "Plugins not ported yet: KAGParserEx, E-mote/motion player, scriptsEx, layerExRaster, layerExMosaic, shrinkCopy and others.",
+    "Exiting a game may show \"The software was closed because an error occurred\".",
+    "Software renderer only.",
+    "Logs for bug reports are written to `sdmc:/switch/kirikiroid2/` (`k2s_boot.txt`, `k2s_log.txt`, `k2s_log.prev.txt`, `k2s_crash.txt`) — please attach them to issues.",
+    "No game data is included. Use only games you legally own. `LICENSE` and `THIRD_PARTY_LICENSES.md` apply to the binary."
+  ],
+  "downloadedAt": "2026-12-07T23:45:57.848Z",
+  "updated": "18/10/2026",
+  "sourceUrl": "https://github.com/Erige005/Kirikiroid2-NX/releases/download/v1.0.1/Kirikiroid2-NX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Kirikiroid2NX/Kirikiroid2NX-v1.0.1.zip",
+  "size": 18743258,
+  "extractedSize": 42338934,
+  "installFiles": [
+    "switch/Kirikiroid2NX/Kirikiroid2-NX.nro"
+  ],
+  "installManifest": [
+    "U: switch/Kirikiroid2NX/Kirikiroid2-NX.nro"
+  ],
+  "finalized": true,
+  "buildKey": "de542fc8ddf59475e8d267527310796ea9d8c11011217548c7864cea2b93feb0",
+  "md5": "5096ce605ba77478d03eae7e6902eee4",
+  "sha256": "aaf2233b0f53f1ecb1e15456eb1f013012e795995e82b42744e978b333a8f1cf"
+}

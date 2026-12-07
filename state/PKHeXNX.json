@@ -1,0 +1,37 @@
+{
+  "id": "PKHeXNX",
+  "version": "0.9.3-beta",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:46:50.863Z",
+  "updated": "29/08/2026",
+  "sourceUrl": "https://github.com/cbreezy210/PKHeX-NX/releases/download/v0.9.3-beta/PKHeX-NX-Beta-v0.9.3.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/PKHeXNX/PKHeXNX-0.9.3-beta.zip",
+  "size": 187041,
+  "extractedSize": 439988,
+  "installFiles": [
+    "README.txt",
+    "switch/PKHeX-NX/PKHeX-NX.nro",
+    "pkhex-nx-assets/abilities.txt",
+    "pkhex-nx-assets/growth.txt",
+    "pkhex-nx-assets/learnsets.bin",
+    "pkhex-nx-assets/moves.txt",
+    "pkhex-nx-assets/pp.txt",
+    "pkhex-nx-assets/species.txt",
+    "pkhex-nx-assets/stats.txt"
+  ],
+  "installManifest": [
+    "U: README.txt",
+    "U: switch/PKHeX-NX/PKHeX-NX.nro",
+    "U: pkhex-nx-assets/abilities.txt",
+    "U: pkhex-nx-assets/growth.txt",
+    "U: pkhex-nx-assets/learnsets.bin",
+    "U: pkhex-nx-assets/moves.txt",
+    "U: pkhex-nx-assets/pp.txt",
+    "U: pkhex-nx-assets/species.txt",
+    "U: pkhex-nx-assets/stats.txt"
+  ],
+  "finalized": true,
+  "buildKey": "5a8d8e42c40e189893f911159a5c7709731b375f0cbf074053f77c84d3615bcc",
+  "md5": "481b0981dfbefcc2f06ec252bb8c8e67",
+  "sha256": "6e0114dabff0f7abd0e72a9e25e8d360e06c6d4988b1df498ed538861b98b763"
+}

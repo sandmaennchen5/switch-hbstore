@@ -1,0 +1,33 @@
+{
+  "id": "NXUploader",
+  "version": "2.5.0",
+  "changelog": [
+    "Highlights since 2.2.0",
+    "Uploads stream to a temp file and commit via rename: a cancelled or failed upload never lands under the real name, and an overwrite no longer destroys the existing file.",
+    "Overwrite prompt in the browser before replacing a file.",
+    "Folder upload, with subfolders created automatically.",
+    "Rename/move and recursive folder delete.",
+    "Free space readout on screen and in the browser, and uploads are refused early when they will not fit.",
+    "Optional config file: port, root sandbox, upload_dir, read-only, allow delete, HTTP Basic auth, request log.",
+    "Optional HTTP Basic auth.",
+    "Port fallback 8080..8083, and a send timeout so a stalled client cannot wedge the server.",
+    "Parser handles boundaries split across tiny TCP reads, and path traversal in upload names is neutralized.",
+    "Faster boundary scan, host unit tests (make test), and a GitHub Actions build."
+  ],
+  "downloadedAt": "2026-12-07T23:46:38.841Z",
+  "updated": "05/10/2026",
+  "sourceUrl": "https://github.com/samedog/NX-Uploader/releases/download/2.5.0/NXUploader.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXUploader/NXUploader-2.5.0.zip",
+  "size": 145265,
+  "extractedSize": 357189,
+  "installFiles": [
+    "switch/NXUploader/NXUploader.nro"
+  ],
+  "installManifest": [
+    "U: switch/NXUploader/NXUploader.nro"
+  ],
+  "finalized": true,
+  "buildKey": "c6e1d6e7429741b9a547cb2621607690c7771145e626d1bae560c5c7d7c5ff65",
+  "md5": "b502de1c8719620d79e39927664c5e94",
+  "sha256": "54f9bed61319997aa889a0e4575c65fdd546b01f4010dec20769bbc15d325a66"
+}

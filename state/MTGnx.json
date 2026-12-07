@@ -1,0 +1,41 @@
+{
+  "id": "MTGnx",
+  "version": "1.0.0",
+  "changelog": [
+    "We are excited to announce the first release of **MTG Companion** for the Nintendo Switch! 🎉",
+    "This homebrew application turns your Switch into the ultimate life tracking companion for your Magic: The Gathering commander nights. Built with a sleek interface and immersive HD Rumble feedback, it is designed to keep your focus on the game.",
+    "✨ Features included in this release:",
+    "Multiplayer Support:** Dynamic layouts supporting 2, 3, or 4 players on a single screen.",
+    "Life & Commander Damage Tracking:** Easily add or subtract life with touch screen inputs. Toggle Commander Damage view from the tools menu to track damage dealt by specific opponents.",
+    "Built-in Tools:**",
+    "Tap the center orb to access the Tools Menu.",
+    "D20 Roller:** Never lose your dice again. Includes special visual and rumble feedback for Natural 20s!",
+    "Coin Flipper:** Instantly resolve 50/50 effects.",
+    "Immersive Experience:**",
+    "Beautiful visual effects including CRT post-processing, floating damage numbers, neon glowing borders, and particle systems.",
+    "HD Rumble feedback when taking damage or rolling a critical hit.",
+    "Satisfying sound effects for healing, taking damage, and rolling dice (can be muted from the tools menu).",
+    "🛠 Installation:",
+    "1. Ensure your Nintendo Switch is capable of running homebrew.",
+    "2. Download the `MTG_Companion.nro` file attached below.",
+    "3. Place the `.nro` file into the `/switch/` folder on your SD card.",
+    "4. Launch the application via the Homebrew Menu!",
+    "Note for developers: The `MTG_Companion.elf` file is also provided below for debugging purposes (crash dumps).*"
+  ],
+  "downloadedAt": "2026-12-07T23:46:08.032Z",
+  "updated": "20/08/2026",
+  "sourceUrl": "https://github.com/lostmaguss/MTGnx/releases/download/1.0.0/MTG_Companion.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/MTGnx/MTGnx-1.0.0.zip",
+  "size": 4080591,
+  "extractedSize": 9428992,
+  "installFiles": [
+    "switch/MTG_Companion.nro"
+  ],
+  "installManifest": [
+    "U: switch/MTG_Companion.nro"
+  ],
+  "finalized": true,
+  "buildKey": "d2f20493cf33172cf5a5d7446e5eb8a9b0f0818584aff107f8408dcbd935d05a",
+  "md5": "486aa4a47bb498f2c45e5036449480d2",
+  "sha256": "9d6b78fb61421768dce153bd1ed5911d6cc67c06742d28267c7b9e47ea7f207f"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "MAMENXReborn",
+  "version": "1.1.0",
+  "changelog": [
+    "Save states that survive the load, a UI you can read from the couch, and ROM housekeeping.",
+    "Save and load states now work on Midway DCS games",
+    "Mortal Kombat, Mortal Kombat II, Mortal Kombat 3, Ultimate MK3, NBA Jam and the rest of the T-unit and Wolf-unit line could write a save state, but loading one gave you a silent, mute or permanently looping machine. That was five separate faults stacked on top of each other, each only visible once the one above it was fixed:",
+    "the TMS34010 video processor registered its shift register **before** the memory behind it was allocated, which quietly disqualified around 123 games from saving at all;",
+    "the ADSP2105 sound CPU and the DCS sound board never registered their state, so a loaded game came back with a sound processor holding someone else's registers;",
+    "the sound board was being held in reset by the load itself — `dcs_reset_w(0)` **asserts** reset rather than clearing it;",
+    "MAME's scheduler is not part of a save state, so a machine saved while a speed hack had a CPU parked in an idle loop came back with nothing left to wake it, and both processors sat waiting on a handshake neither could complete;",
+    "the DCS sample timer was never re-armed after a load, so sample generation never restarted.",
+    "Along the way this also fixed the protection chips, CMOS write-enables, serial PICs and I/O ASIC state that these boards keep outside the CPUs.",
+    "Tested on the Mortal Kombat romsets including `umk3`.",
+    "Games that genuinely cannot serialise now say so by name on the States page instead of showing an empty list with no explanation.",
+    "Interface",
+    "Interface text now defaults to 150 %.** The layout was authored at 100 %, which is only comfortable held close — on a 6.2 in handheld panel that is roughly 14 arcminutes of visual angle, under the ~16 arcminute floor for comfortable reading. 150 % clears it and puts the frontend at about the same size as the Switch's own system UI.",
+    "Making that usable meant fixing everything that was a fixed-size box holding scaled text — a box that stops containing its contents the moment the scale moves:",
+    "the clock's date ran up through the time;",
+    "the battery percentage hung over the bottom of its plate;",
+    "pause-menu help lines overlapped the labels above them;",
+    "the settings page collided with its own \"N of M\" readout;",
+    "the rail label sat on top of the artwork;",
+    "the accent bar struck through the game title's descenders;"
+  ],
+  "downloadedAt": "2026-12-07T23:46:06.525Z",
+  "updated": "26/08/2026",
+  "sourceUrl": "https://github.com/Blaze414/mame-nx-reborn-MAME-2003-Plus/releases/download/1.1.0/mame.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/MAMENXReborn/MAMENXReborn-1.1.0.zip",
+  "size": 10508433,
+  "extractedSize": 37430067,
+  "installFiles": [
+    "switch/mame.nro"
+  ],
+  "installManifest": [
+    "U: switch/mame.nro"
+  ],
+  "finalized": true,
+  "buildKey": "bbde6e6e48af248a3f2e7194418c113cfdd17a2a6b08836b12cae5a80111a5c8",
+  "md5": "81a99b6b5249746c8f790ff21c14d1c4",
+  "sha256": "f19fbb6b9ce798b9624015b946e9436081a303d112557055656a142472eb7171"
+}

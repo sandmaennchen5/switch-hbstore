@@ -1,0 +1,32 @@
+{
+  "id": "NXGameHide",
+  "version": "v0.1.0",
+  "changelog": [
+    "Hide and restore Nintendo Switch HOME menu games through Tesla without deleting games or saves. Download the ZIP below, extract it to the SD card root, and fully reboot. See the README for requirements, usage and troubleshooting.",
+    "Full Changelog**: https://github.com/chuthree/nx-gamehide/commits/v0.1.0"
+  ],
+  "downloadedAt": "2026-12-07T23:46:18.143Z",
+  "updated": "13/10/2026",
+  "sourceUrl": "https://github.com/chuthree/nx-gamehide/releases/download/v0.1.0/NX-GameHide-v0.1.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXGameHide/NXGameHide-v0.1.0.zip",
+  "size": 302183,
+  "extractedSize": 617209,
+  "installFiles": [
+    "switch/.overlays/nx-gamehide.ovl",
+    "atmosphere/contents/00FF48474D000001/LICENSE",
+    "atmosphere/contents/00FF48474D000001/NOTICE.txt",
+    "atmosphere/contents/00FF48474D000001/exefs.nsp",
+    "atmosphere/contents/00FF48474D000001/flags/boot2.flag"
+  ],
+  "installManifest": [
+    "U: switch/.overlays/nx-gamehide.ovl",
+    "U: atmosphere/contents/00FF48474D000001/LICENSE",
+    "U: atmosphere/contents/00FF48474D000001/NOTICE.txt",
+    "U: atmosphere/contents/00FF48474D000001/exefs.nsp",
+    "U: atmosphere/contents/00FF48474D000001/flags/boot2.flag"
+  ],
+  "finalized": true,
+  "buildKey": "c0d1c840446a278bf78dbecfc580360098b76224369e229fc59da2cf5023c16a",
+  "md5": "ec480ac47c7f3d1732f1501be0e8e877",
+  "sha256": "a9a3a414934d3be393dbf69bd400b0fd4f3685a8d1f7e35f4852e6f979866e8f"
+}

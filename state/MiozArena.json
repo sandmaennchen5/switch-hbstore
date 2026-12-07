@@ -1,0 +1,25 @@
+{
+  "id": "MiozArena",
+  "version": "v1.0",
+  "changelog": [
+    "Hello everyone! I am a beginner in game development and this is my very first release (v1.0).",
+    "The game takes place on a green field with a few trees and small zombies chasing you. Movement works, though there is a small bug: the joystick vertical axis is inverted (pushing forward moves backward, and vice versa).",
+    "If any developers are passing by and would like to help me fix this or improve the game, your help is very welcome! Thank you!"
+  ],
+  "downloadedAt": "2026-12-07T23:46:13.588Z",
+  "updated": "19/11/2026",
+  "sourceUrl": "https://github.com/miozwalis-ai/mioz-arena-switch/releases/download/v1.0/mioz-arena-switch.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/MiozArena/MiozArena-v1.0.zip",
+  "size": 2631310,
+  "extractedSize": 6737920,
+  "installFiles": [
+    "switch/MiozArena/mioz-arena-switch.nro"
+  ],
+  "installManifest": [
+    "U: switch/MiozArena/mioz-arena-switch.nro"
+  ],
+  "finalized": true,
+  "buildKey": "b91ada6ef04a172cf70c7cead590bd9c809306217c0f662eede7b958cf70cd5b",
+  "md5": "619a5b27f8f4d8296d09ae321ec822c8",
+  "sha256": "234136d15cde668df48874b38b948f2ab39d12776dd5835562531ae8200761e0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "IPTVPlayerMG",
+  "version": "v1.3.1",
+  "changelog": [
+    "What's new",
+    "Favorites look like the lists:** movies and series show as posters, channels as channel cards. With favorites of several kinds, a chip per kind (Live TV, Movies, Series) picks what is shown; L and R change it.",
+    "A series, not its episodes:** the heart of the player and X in the history add the series of an episode. Episodes added by an earlier version turn into their series.",
+    "All changes: [CHANGELOG.md](https://github.com/murat303/iptv-player/blob/main/CHANGELOG.md)",
+    "Install or update",
+    "Copy `iptv-player.nro` to `sdmc:/switch/iptv-player/iptv-player.nro` (replace the old one) and start it from the Homebrew Menu or a launcher such as Sphaira. Your settings, favorites, history and saved lists stay.",
+    "`SHA256SUMS.txt` holds the file's checksum."
+  ],
+  "downloadedAt": "2026-12-07T23:45:51.318Z",
+  "updated": "29/09/2026",
+  "sourceUrl": "https://github.com/murat303/iptv-player/releases/download/v1.3.1/iptv-player.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/IPTVPlayerMG/IPTVPlayerMG-v1.3.1.zip",
+  "size": 16924289,
+  "extractedSize": 35342844,
+  "installFiles": [
+    "switch/iptv-player/iptv-player.nro"
+  ],
+  "installManifest": [
+    "U: switch/iptv-player/iptv-player.nro"
+  ],
+  "finalized": true,
+  "buildKey": "840741243684b82613ee9fcf64d06c208153611105c5ee3dee262c2ff9605a0f",
+  "md5": "08c94ce18c1fb079f8583b3d5a993f34",
+  "sha256": "0634d832b7639db8ec75e6034767b66b34faa66f7f39177a61544479c4c9fc98"
+}

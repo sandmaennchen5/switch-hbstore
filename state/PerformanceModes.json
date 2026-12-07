@@ -1,0 +1,52 @@
+{
+  "id": "PerformanceModes",
+  "version": "v1.0",
+  "changelog": [
+    "Performance Modes v1.0",
+    "Initial public release of **Performance Modes**, an Ultrahand package for Horizon OC.",
+    "Features",
+    "Battery Mode ↔ OC Mode switching",
+    "Automatic saving of the outgoing profile",
+    "Full Horizon OC `config.ini` stored separately for each mode",
+    "Separate `hoc.kip` for Battery Mode and OC Mode",
+    "Horizon OC per-game profiles switch automatically with the selected mode",
+    "Automatic ReverseNX-RT folder save/restore",
+    "Manual **Save Settings** checkpoints for Battery Mode and OC Mode",
+    "Reset Battery app profiles to stock/default clocks",
+    "Safety Backup / Restore",
+    "Protection against overwriting profiles when the current state is unknown",
+    "Check Files** reports `All 4 files: OK` when both profiles are complete",
+    "Battery Mode",
+    "Battery Mode is intended as a **stock-clock undervolting / efficiency profile**, while OC Mode can retain the voltage and memory headroom needed for higher clocks.",
+    "On the development OLED (Speedo 1659/1677/1720, Ram NEE), Red Dead Redemption was tested at the same stock game clocks/settings with 50% display brightness, 0% volume and Flight Mode on:",
+    "| Setting | Stock  | OC Mode | Battery Mode |",
+    "| --- | ---: | ---: | ---: |",
+    "| VDD2 | 1175 mV | 1087.5 mV | 912.5 mV |"
+  ],
+  "downloadedAt": "2026-12-07T23:46:56.514Z",
+  "updated": "20/10/2026",
+  "sourceUrl": "https://github.com/retrotendo/Ultrahand-Performance-Modes/releases/download/v1.0/Performance-Modes-v1.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/PerformanceModes/PerformanceModes-v1.0.zip",
+  "size": 7168,
+  "extractedSize": 17760,
+  "installFiles": [
+    "switch/.packages/Performance Modes/README.txt",
+    "switch/.packages/Performance Modes/boot_package.ini",
+    "switch/.packages/Performance Modes/package.ini",
+    "switch/.packages/Performance Modes/reset_template.ini",
+    "switch/.packages/Performance Modes/OCMode/_PROFILE_FOLDER.txt",
+    "switch/.packages/Performance Modes/Battery/_PROFILE_FOLDER.txt"
+  ],
+  "installManifest": [
+    "U: switch/.packages/Performance Modes/README.txt",
+    "U: switch/.packages/Performance Modes/boot_package.ini",
+    "U: switch/.packages/Performance Modes/package.ini",
+    "U: switch/.packages/Performance Modes/reset_template.ini",
+    "U: switch/.packages/Performance Modes/OCMode/_PROFILE_FOLDER.txt",
+    "U: switch/.packages/Performance Modes/Battery/_PROFILE_FOLDER.txt"
+  ],
+  "finalized": true,
+  "buildKey": "64c4572c6fd739a0bae933307443c4e8c68746f441cc3cbef402a89b1f3054e7",
+  "md5": "cd24f47537c2f4a368b9265dfa2eb1d8",
+  "sha256": "98bf7fa667d45b96f01211b962fb457bab9952281dd0131bcedf42392903f38f"
+}

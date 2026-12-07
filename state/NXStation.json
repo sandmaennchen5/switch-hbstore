@@ -1,0 +1,29 @@
+{
+  "id": "NXStation",
+  "version": "v1.1",
+  "changelog": [
+    "What's new",
+    "Scrape Library** (systems **Y** menu) — batch-scrape every real system in one run",
+    "Minus** starts the screensaver from the system browser and game list",
+    "Screensaver **keeps the screen bright for 30 minutes**, then sleep can resume",
+    "List-style system art falls back to the **carousel JPG** when no `-list` file exists",
+    "Missing game descriptions stay **empty** (no lorem ipsum text)",
+    "Y** menu no longer scrolls the system list behind the popup"
+  ],
+  "downloadedAt": "2026-12-07T23:46:27.900Z",
+  "updated": "06/09/2026",
+  "sourceUrl": "https://github.com/jiraiya78/NXStation/releases/download/v1.1/NXStation.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NXStation/NXStation-v1.1.zip",
+  "size": 56212892,
+  "extractedSize": 80713884,
+  "installFiles": [
+    "switch/NXStation.nro"
+  ],
+  "installManifest": [
+    "U: switch/NXStation.nro"
+  ],
+  "finalized": true,
+  "buildKey": "ebc0f363af4983a9ce5e26373e51d8f04adfaf3a4b7d37e3dd3fe9825f384a91",
+  "md5": "7aef7d4b6f8d20d76d4315b4ce0d3dbd",
+  "sha256": "cf4185ee27809f6c92ca54f10672bec4e71888cc87f221e4a61a349530665efd"
+}

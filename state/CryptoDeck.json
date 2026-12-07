@@ -1,0 +1,35 @@
+{
+  "id": "CryptoDeck",
+  "version": "v1.0.0",
+  "changelog": [
+    "First release.",
+    "Copy `cryptodeck.nro` to `/switch/` on the SD card and launch it from the homebrew menu. Requires custom firmware and a Wi-Fi connection.",
+    "What it does**",
+    "Grid of 23 coins, 16 per screen, each card tinted by its 24-hour direction",
+    "Sorting by 24-hour change, or your own order",
+    "Charts from 1 hour to 7 days, with the high and low marked",
+    "Per-coin alerts, based on each coin's own 24-hour range",
+    "Add any Binance pair by ticker; icons are downloaded and cached",
+    "USD, EUR and RUB at a real daily exchange rate",
+    "Halted pairs are detected and reported instead of showing a frozen price",
+    "The screen never dims; burn-in is handled by slow drift",
+    "Light and dark themes, true black in dark mode",
+    "Known issue:** sleeping and waking the console can crash it. The fault is in the nx.js native runtime, not in this app's JavaScript — see the README for the crash reports. Reported upstream."
+  ],
+  "downloadedAt": "2026-12-07T23:45:19.820Z",
+  "updated": "14/08/2026",
+  "sourceUrl": "https://github.com/DanilKhmyrov/CryptoDeck/releases/download/v1.0.0/cryptodeck.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/CryptoDeck/CryptoDeck-v1.0.0.zip",
+  "size": 22058336,
+  "extractedSize": 56611927,
+  "installFiles": [
+    "switch/cryptodeck.nro"
+  ],
+  "installManifest": [
+    "U: switch/cryptodeck.nro"
+  ],
+  "finalized": true,
+  "buildKey": "d3496505b8418a5645f307db9e3ec2be90707695d71fa5514e4a4bfb80bf8090",
+  "md5": "e9fccc00f3cb3c4a5462cecdce1a44fa",
+  "sha256": "abf64acac503dfe9a88e420313cb2dd1131106074c79ea0181cef8ea6b9a6e15"
+}

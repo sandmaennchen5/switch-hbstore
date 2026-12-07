@@ -1,0 +1,23 @@
+{
+  "id": "IPTVPlayer",
+  "version": "v1.0.8",
+  "changelog": [
+    "Ajusta o diálogo de progresso do download pra preencher bem o espaço (a caixa dos diálogos tem largura fixa; a v1.0.7 tinha encolhido demais o conteúdo, deixando vazio ao redor)."
+  ],
+  "downloadedAt": "2026-12-07T23:45:46.576Z",
+  "updated": "09/08/2026",
+  "sourceUrl": "https://github.com/gomprime/switchiptv/releases/download/v1.0.8/IptvPlayerSwitch.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/IPTVPlayer/IPTVPlayer-v1.0.8.zip",
+  "size": 17249957,
+  "extractedSize": 36158469,
+  "installFiles": [
+    "switch/IPTVPlayer/IptvPlayerSwitch.nro"
+  ],
+  "installManifest": [
+    "U: switch/IPTVPlayer/IptvPlayerSwitch.nro"
+  ],
+  "finalized": true,
+  "buildKey": "aa3a9bb79e1b7f20f60870883f134423d52a3e14672421b07ab29bae4131280a",
+  "md5": "d69274b8b579eec7adf16e84f466a8d7",
+  "sha256": "4812b00cd40a60815717e9d9826c1bd75e5d74e7de74c10eefc59fe091bb5ff8"
+}

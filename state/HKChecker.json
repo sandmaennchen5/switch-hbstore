@@ -1,0 +1,42 @@
+{
+  "id": "HKChecker",
+  "version": "v1.0",
+  "changelog": [
+    "HKChecker v1.0.0",
+    "🇬🇧 **English** | 🇪🇸 **Español**",
+    "🇬🇧 English",
+    "First public release of **HKChecker**, an offline Nintendo Switch homebrew application to track your **Hollow Knight** save file progress toward **112% completion**.",
+    "✨ Highlights",
+    "Direct Save Reading:** Automatically detects and mounts internal Switch save slots (`user1.dat` – `user4.dat`) or reads backups from the SD card (e.g., `sdmc:/JKSV/`).",
+    "8 Complete Tabs:** `MAIN`, `ESSENTIALS`, `JOURNAL`, `COLLECTIBLES`, `GEO CACHES`, `SECRETS`, `GODMASTER`, and `STATISTICS`.",
+    "Anti-Spoiler System:** Hides uncollected item names and locations by default; reveal them individually or toggle all with `Y`.",
+    "Bilingual Interface:** Instant switching between English and Spanish with `-` (auto-detects console language on startup).",
+    "Hybrid Controls:** Full support for Joy-Con / Pro Controller buttons, analog sticks, and touch screen.",
+    "📥 Installation",
+    "1. Download `HKChecker.nro` attached below.",
+    "2. Copy it to your SD card at:",
+    "`sdmc:/switch/HKChecker/HKChecker.nro`",
+    "3. Launch the Homebrew Menu via **Title Override** (hold `R` while launching any game) so the app can access internal Switch save memory.",
+    "🇪🇸 Español",
+    "Primera versión pública de **HKChecker**, una aplicación homebrew offline para Nintendo Switch que analiza tus partidas de **Hollow Knight** y rastrea tu progreso hacia el **112% de completado**.",
+    "✨ Novedades principales",
+    "Lectura directa de partidas:** Detecta y monta automáticamente los slots internos de la Switch (`user1.dat` – `user4.dat`) o lee copias de seguridad en la SD (como `sdmc:/JKSV/`).",
+    "8 pestañas completas:** `MAIN`, `ESENCIALES`, `DIARIO`, `COLECCIONABLES`, `ALIJOS GEO`, `SECRETOS`, `GODMASTER` y `ESTADÍSTICAS`."
+  ],
+  "downloadedAt": "2026-12-07T23:45:41.858Z",
+  "updated": "17/11/2026",
+  "sourceUrl": "https://github.com/gasu95/HK-Checker/releases/download/v1.0/HKChecker.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/HKChecker/HKChecker-v1.0.zip",
+  "size": 5131167,
+  "extractedSize": 11305607,
+  "installFiles": [
+    "switch/HKChecker/HKChecker.nro"
+  ],
+  "installManifest": [
+    "U: switch/HKChecker/HKChecker.nro"
+  ],
+  "finalized": true,
+  "buildKey": "59d52d809621cd416fced3ec135eafda26e019ceb4757a73590bc360c060f9d1",
+  "md5": "557b29e498688aeb3fe6f2d6e83080a6",
+  "sha256": "62fec0b4be84ae16a33e5640e324ff1747b871d89f441189a5df56e0ad2d334c"
+}

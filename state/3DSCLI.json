@@ -1,0 +1,40 @@
+{
+  "id": "3DSCLI",
+  "version": "5.3.2",
+  "changelog": [
+    "Install",
+    "1. Download `3ds_cli.zip` below and extract it.",
+    "2. Copy `Image` to the root of your SD card.",
+    "3. Copy your console's file from the zip:",
+    "| Console | Copy this | To here |",
+    "|---|---|---|",
+    "| 3DS | `3ds/3ds-cli.3dsx` | `sdmc:/3ds/3ds-cli/` |",
+    "| Wii U | `wiiu/3ds-cli.wuhb` | `sd:/wiiu/apps/` |",
+    "| Switch | `switch/3ds-cli.nro` | `sdmc:/switch/` |",
+    "| Wii | `wii/3ds-cli.dol` | `sd:/apps/3ds-cli/boot.dol` |",
+    "| PSP | `psp/EBOOT.PBP` | `ms0:/PSP/GAME/3ds-cli/` |",
+    "| PS Vita | `vita/3ds-cli.vpk` | install with VitaShell |",
+    "| GameCube | `gamecube/3ds-cli.dol` | anywhere Swiss can reach |",
+    "| PS3 | `ps3/3ds-cli.pkg` | install it from the XMB |",
+    "That's it. The other zips below are for the Homebrew App Store",
+    "to install from, not for copying by hand."
+  ],
+  "downloadedAt": "2026-12-07T23:44:22.232Z",
+  "updated": "22/11/2026",
+  "sourceUrl": "https://github.com/cmdada/3DS-CLI/releases/download/5.3.2/hbas-switch-3ds-cli.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/3DSCLI/3DSCLI-5.3.2.zip",
+  "size": 56199837,
+  "extractedSize": 60538295,
+  "installFiles": [
+    "Image",
+    "switch/3ds-cli.nro"
+  ],
+  "installManifest": [
+    "U: Image",
+    "U: switch/3ds-cli.nro"
+  ],
+  "finalized": true,
+  "buildKey": "e692a3bd74f21d7f3565e8c19344ca05a323ee1c0029cca8772966c284a61564",
+  "md5": "1646c359eab50fa92e40e8ba4fb1664b",
+  "sha256": "dc4fab7dca7e5ed59610979872292f5eb91cf9b8a3b8cb8a5e3ad494dd03cc0c"
+}

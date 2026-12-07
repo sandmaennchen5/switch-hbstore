@@ -1,0 +1,21 @@
+{
+  "id": "NestBox",
+  "version": "v0.9.17",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:46:43.794Z",
+  "updated": "21/08/2026",
+  "sourceUrl": "https://github.com/mnnobre/NestBox/releases/download/v0.9.17/nestbox.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NestBox/NestBox-v0.9.17.zip",
+  "size": 38472629,
+  "extractedSize": 42911915,
+  "installFiles": [
+    "switch/nestbox.nro"
+  ],
+  "installManifest": [
+    "U: switch/nestbox.nro"
+  ],
+  "finalized": true,
+  "buildKey": "5b2b72c533d8b969f937a021daa8381f5985d088147fe5b863dbf152b7c9e62f",
+  "md5": "9942920cb3398dff75844d5538d30f6d",
+  "sha256": "c416d5708411a07f19a95e4c38d5a85a7f0ca56ff798f09e6f812411825cc085"
+}

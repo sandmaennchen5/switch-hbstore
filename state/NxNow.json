@@ -1,0 +1,42 @@
+{
+  "id": "NxNow",
+  "version": "v0.2.4",
+  "changelog": [
+    "NxNow v0.2e — New logo and small visual improvements",
+    "A small update with a **new logo for the application**, consistent header branding and a cleaner game-launch layout. All v0.2d keyboard and streaming fixes are included.",
+    "What's changed",
+    "NxNow V3 app icon** for hbmenu, startup/loading, temporary image placeholders and this GitHub page.",
+    "The **NxNow Externe cloud logo** in app headers, including game details, sign-in, game launch and stream status, with **NxNow written in white** in the menu, details, launch and stream-status headers.",
+    "A compact **54 × 54 menu logo**, aligned with the navigation buttons.",
+    "Long launch titles use at most two lines.** The font adapts when needed; exceptionally long names end in an ellipsis. Instructions, requested settings and cancellation stay clear.",
+    "Play, type and tune your stream",
+    "These existing tools remain available in v0.2e:",
+    "Type text in games and launcher fields:** focus a chat or text field and press **ZR + R3** to open or close the native Switch virtual keyboard.",
+    "Switch input modes:** press **L3 + R3** to switch between gamepad and mouse/keyboard controls.",
+    "See live performance:** press **− and + together** to show or hide FPS, bitrate, ping, battery and input mode.",
+    "Choose your next stream:** adjust profiles, resolution, FPS, bitrate, codec, server location and controls in Settings or the game's Next stream panel. Changes are saved automatically for the next session.",
+    "Eight interface languages:** English, Simplified Chinese, Spanish, Russian, Italian, French, Polish and Ukrainian, with automatic console-language selection. Game language is configured separately and depends on the game's support.",
+    "Screenshots",
+    "![The NxNow library and new cloud logo](https://raw.githubusercontent.com/kazar-root/NxNow/v0.2.4/docs/screenshots/v0.2e/library-world-of-warcraft.jpg)",
+    "![In-game chat and live performance on Nintendo Switch](https://raw.githubusercontent.com/kazar-root/NxNow/v0.2.4/docs/screenshots/v0.2e/in-game-chat-performance.jpg)",
+    "![Choose your interface language](https://raw.githubusercontent.com/kazar-root/NxNow/v0.2.4/docs/screenshots/v0.2e/interface-languages.jpg)",
+    "[See all eight new screenshots, settings and the Switch keyboard photo](https://github.com/kazar-root/NxNow/blob/v0.2.4/README.md#screenshots).",
+    "The supplied captures were taken on 0.2.3, before the final v0.2e header-branding adjustments."
+  ],
+  "downloadedAt": "2026-12-07T23:46:48.899Z",
+  "updated": "17/11/2026",
+  "sourceUrl": "https://github.com/kazar-root/NxNow/releases/download/v0.2.4/NxNow.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NxNow/NxNow-v0.2.4.zip",
+  "size": 18994525,
+  "extractedSize": 36135295,
+  "installFiles": [
+    "switch/NxNow/NxNow.nro"
+  ],
+  "installManifest": [
+    "U: switch/NxNow/NxNow.nro"
+  ],
+  "finalized": true,
+  "buildKey": "bbbf97fedd7cab6105b326172805c9dba6a1a36ae9f0f3072e3de0191250114b",
+  "md5": "3ff1ebed6862cd33cf92261d373471de",
+  "sha256": "971eb4d75a202835305c86a04bbd0b56265f9b9f293af4f3f03c72ba6c42cf38"
+}

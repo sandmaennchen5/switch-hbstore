@@ -1,0 +1,44 @@
+{
+  "id": "StupidZombiesNX",
+  "version": "v1.0.2",
+  "changelog": [
+    "Stupid Zombies NX v1.0.2",
+    "Compatibility update for **Stupid Zombies NX**.",
+    "Changes",
+    "Fixed touchscreen input when homebrew is reported as docked.",
+    "Fixed touch and controller interaction at 1920×1080.",
+    "Fixed Store and Settings hitboxes at 1080p.",
+    "Fixed Settings back input at 1080p.",
+    "Improved compatibility with forced docked/1080p homebrew modes.",
+    "Added the proper Stupid Zombies NX icon to the build.",
+    "Controls",
+    "Left Stick — Move cursor / aim",
+    "R3 — Toggle gyroscope aiming",
+    "A / ZL / ZR — Touch / fire",
+    "Minus — Show / hide cursor",
+    "Plus — Pause / resume",
+    "Installation",
+    "A legally obtained copy of **Stupid Zombies 3.4.5 for Android** is required.",
+    "Original game files are not included. See the README for installation instructions."
+  ],
+  "downloadedAt": "2026-12-07T23:47:30.126Z",
+  "updated": "11/11/2026",
+  "sourceUrl": "https://github.com/Terremotixx/Stupid-Zombies-NX/releases/download/v1.0.2/Stupid-Zombies-NX-v1.0.2.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/StupidZombiesNX/StupidZombiesNX-v1.0.2.zip",
+  "size": 2709701,
+  "extractedSize": 6743632,
+  "installFiles": [
+    "switch/stupidzombies/cursor_grab.png",
+    "switch/stupidzombies/cursor_pointer.png",
+    "switch/stupidzombies/stupidzombies_nx.nro"
+  ],
+  "installManifest": [
+    "U: switch/stupidzombies/cursor_grab.png",
+    "U: switch/stupidzombies/cursor_pointer.png",
+    "U: switch/stupidzombies/stupidzombies_nx.nro"
+  ],
+  "finalized": true,
+  "buildKey": "e7b5d3200a20d74d866f5604cfd53323db1f4c7e0f08c6132801652017a11bab",
+  "md5": "539ce0bc8e3d23886d8ea4b46a508c06",
+  "sha256": "dc1af04685032680257cb9ab1878922e742a2abba535cc588c016e8c5fff154e"
+}

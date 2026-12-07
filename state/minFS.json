@@ -1,0 +1,29 @@
+{
+  "id": "minFS",
+  "version": "v1.0.0",
+  "changelog": [
+    "Initial release 🚀"
+  ],
+  "downloadedAt": "2026-12-07T23:48:12.931Z",
+  "updated": "24/09/2026",
+  "sourceUrl": "https://github.com/minbbb/minFS/releases/download/v1.0.0/minFS_v1.0.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/minFS/minFS-v1.0.0.zip",
+  "size": 259471,
+  "extractedSize": 498758,
+  "installFiles": [
+    "switch/minFS/minFS.nro",
+    "switch/.packages/minFS/package.ini",
+    "atmosphere/contents/420000000007E5AC/exefs.nsp",
+    "atmosphere/contents/420000000007E5AC/toolbox.json"
+  ],
+  "installManifest": [
+    "U: switch/minFS/minFS.nro",
+    "U: switch/.packages/minFS/package.ini",
+    "U: atmosphere/contents/420000000007E5AC/exefs.nsp",
+    "U: atmosphere/contents/420000000007E5AC/toolbox.json"
+  ],
+  "finalized": true,
+  "buildKey": "847781823a4efad81d3ffc4b5f536bd5be11e5f166d11dacd46512b54f1fc033",
+  "md5": "135509a8eb8eaad165b48e7752342307",
+  "sha256": "6a633f949a2ed1bf82bab948495fd09e3b6c3903f5165544e5973e9627a465f1"
+}

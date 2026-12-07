@@ -1,0 +1,23 @@
+{
+  "id": "Battleship",
+  "version": "v0.1.0",
+  "changelog": [
+    "Full Changelog**: https://github.com/game-implementations/Battleship/commits/v0.1.0"
+  ],
+  "downloadedAt": "2026-12-07T23:45:00.550Z",
+  "updated": "28/09/2026",
+  "sourceUrl": "https://github.com/game-implementations/Battleship/releases/download/v0.1.0/Battleship.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Battleship/Battleship-v0.1.0.zip",
+  "size": 107019,
+  "extractedSize": 259915,
+  "installFiles": [
+    "switch/Battleship/Battleship.nro"
+  ],
+  "installManifest": [
+    "U: switch/Battleship/Battleship.nro"
+  ],
+  "finalized": true,
+  "buildKey": "5708376e10b98f111ee2b676458b0755a6583df63527c505bec68a0d5df4b04a",
+  "md5": "5d05c92e2c80d5b32a65eafdd6492b79",
+  "sha256": "2b9d2939d6c36feb1c3d2ef6b6d1dd1b5155f7c7db69ba0a5c803ddf651ce91e"
+}

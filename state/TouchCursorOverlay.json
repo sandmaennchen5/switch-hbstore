@@ -1,0 +1,25 @@
+{
+  "id": "TouchCursorOverlay",
+  "version": "0.1.4",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:47:46.602Z",
+  "updated": "18/10/2026",
+  "sourceUrl": "https://github.com/jabatista14/switch-touch-overlay/releases/download/v0.1.4/TouchCursor-v0.1.4-SD.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/TouchCursorOverlay/TouchCursorOverlay-0.1.4.zip",
+  "size": 315080,
+  "extractedSize": 606640,
+  "installFiles": [
+    "INSTALL.md",
+    "LICENSE",
+    "switch/.overlays/touch_cursor.ovl"
+  ],
+  "installManifest": [
+    "U: INSTALL.md",
+    "U: LICENSE",
+    "U: switch/.overlays/touch_cursor.ovl"
+  ],
+  "finalized": true,
+  "buildKey": "680752435cdc89ddd19eff6ca66ea47a48b7a9b661fabca574e7ae6a57bef975",
+  "md5": "53db92a082a198a76dc4fe26301a0ff7",
+  "sha256": "7da31174ba61eccfb09c3acfdde05d2242af2164f2c374543aedc2a2a89f9e86"
+}

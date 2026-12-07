@@ -1,0 +1,42 @@
+{
+  "id": "DSRSaveEditor",
+  "version": "v1.0.0",
+  "changelog": [
+    "<html>",
+    "<body>",
+    "<!--StartFragment--><html><head></head><body><h1>DSR Save Editor v1.0.0</h1>",
+    "<p>A full rewrite of the interface. The editor now has a proper graphical screen instead of a text console, and adding items is much easier.</p>",
+    "<h2>What's new</h2>",
+    "<ul>",
+    "<li><strong>Graphical interface</strong> with Stats, Items and Add tabs, rounded panels, and a confirmation dialog that lists exactly what will be written before it saves.</li>",
+    "<li><strong>Add screen:</strong> category tabs, name search (system keyboard), Owned / Missing / Staged status for every item, and an amount you choose for stackable items instead of always adding a full stack.</li>",
+    "<li><strong>Item icons</strong> (optional): put your own extracted icons in <code>sdmc:/switch/DSRSaveEditor/icons/</code> and the lists show them. The game's artwork is not included in this release.</li>",
+    "<li><strong>Better controls:</strong> hold Up/Down to scroll, hold Left/Right to speed up value changes (1, then 10, then 100 per step), and both sticks work.</li>",
+    "<li>Safety checks from earlier versions are unchanged: a verified backup on the SD card before every write, a check that the save is unchanged since it was loaded, and a read-back check afterwards.</li>",
+    "</ul>",
+    "<h2>Controls</h2>",
+    "Button | Action",
+    "| --",
+    "ZL / ZR (or -) | Switch between Stats, Items and Add",
+    "Up / Down, left stick | Move. Hold to repeat",
+    "Left / Right | Change the value (hold to speed up). On Add: the amount to add",
+    "L / R | Stats: -1000 / +1000. Add: previous / next category",
+    "Right stick | Add: scroll a page, or change category"
+  ],
+  "downloadedAt": "2026-12-07T23:45:21.838Z",
+  "updated": "17/11/2026",
+  "sourceUrl": "https://github.com/DavidBarscheski/DSR-Switch-Save-Editor/releases/download/v1.0.0/DSRSaveEditor.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/DSRSaveEditor/DSRSaveEditor-v1.0.0.zip",
+  "size": 3820297,
+  "extractedSize": 9166189,
+  "installFiles": [
+    "switch/DSRSaveEditor/DSRSaveEditor.nro"
+  ],
+  "installManifest": [
+    "U: switch/DSRSaveEditor/DSRSaveEditor.nro"
+  ],
+  "finalized": true,
+  "buildKey": "1ca7cb836817c50aa4d622f8832d4c673c64756051fa60079f4f46a267843d8c",
+  "md5": "3276379ac30bb6185d7f3f3bdd4a9c7e",
+  "sha256": "bb1bf46d25ee39b0c109717140924f4440ba352bd601b746b8cbb56f6d171c41"
+}

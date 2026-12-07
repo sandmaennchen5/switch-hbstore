@@ -1,0 +1,42 @@
+{
+  "id": "ChessNX",
+  "version": "v2",
+  "changelog": [
+    "Chess NX v2",
+    "This update introduces improvements to the Lichess online experience and overall interface readability.",
+    "This build has been severely tested on swich hardware a lot of times.",
+    "I tested everything except the \"Challenge a friend mode\" because i have no friends :c but it should work well",
+    "I tested the online feature of lichess with a token that allows everything, but only challenge:read, challenge:write and challenge:bulk should be enough",
+    "What's New",
+    "Added Lichess personal API token authentication.",
+    "Simplified the account connection process.",
+    "Improved online gameplay integration.",
+    "Improvements",
+    "Improved text readability throughout the application.",
+    "Increased font sizes across menus, dialogs, settings, and online screens.",
+    "Adjusted interface layouts to better accommodate larger text.",
+    "Compatibility",
+    "Preserved existing offline gameplay and functionality.",
+    "Maintained support for custom texture packs.",
+    "Improved the Nintendo Switch handheld experience.",
+    "Notes",
+    "Chess NX is an unofficial homebrew application and is not affiliated with or endorsed by Lichess or Nintendo.",
+    "Homebrew Appstore admins, you can see the source code in the main repository so you can review it and put it in HBA"
+  ],
+  "downloadedAt": "2026-12-07T23:45:07.027Z",
+  "updated": "05/12/2026",
+  "sourceUrl": "https://github.com/DanyBOMB/Chess-NX/releases/download/v2/chess-nx.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/ChessNX/ChessNX-v2.zip",
+  "size": 5124591,
+  "extractedSize": 10827329,
+  "installFiles": [
+    "switch/ChessNX/chess-nx.nro"
+  ],
+  "installManifest": [
+    "U: switch/ChessNX/chess-nx.nro"
+  ],
+  "finalized": true,
+  "buildKey": "376ad1a7d51db1f079e4b13dd87b9c85aa97c7de9ab8b7372ed4b613830dbefc",
+  "md5": "57aa9891a101e2ecbc2741f089b1c545",
+  "sha256": "7bf6e22fc9475b1b8247a8e7a6433eed2f544a5031c065d8fc48c51fb8e837f3"
+}

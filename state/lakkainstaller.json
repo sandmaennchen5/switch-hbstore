@@ -1,0 +1,23 @@
+{
+  "id": "lakkainstaller",
+  "version": "v1.0.1",
+  "changelog": [
+    "Fixes"
+  ],
+  "downloadedAt": "2026-12-07T23:48:11.557Z",
+  "updated": "21/03/2026",
+  "sourceUrl": "https://github.com/etonedemid/lakka-installer-nx/releases/download/v1.0.1/lakka-install-nx.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/lakkainstaller/lakkainstaller-v1.0.1.zip",
+  "size": 3356627,
+  "extractedSize": 8098456,
+  "installFiles": [
+    "switch/lakkainstaller/lakka-install-nx.nro"
+  ],
+  "installManifest": [
+    "U: switch/lakkainstaller/lakka-install-nx.nro"
+  ],
+  "finalized": true,
+  "buildKey": "5c6926950ccfab7068716021c6d7528cb3a66ccceebe47b00181326e9c5cf818",
+  "md5": "6d1733f2327b791e14cdcac8bf8025fd",
+  "sha256": "73f143f635ba790c3d0b5ee8da1a8d6ac7e4fdf69d31b18ceb7291673772dfd2"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "MonHex",
+  "version": "v1.0.0",
+  "changelog": [
+    "First release of MonHex, a Pokémon save editor for the Nintendo Switch built on PKSM-Core.",
+    "Supported games",
+    "Sword / Shield",
+    "Let's Go, Pikachu! / Eevee!",
+    "Legends: Arceus",
+    "Scarlet / Violet",
+    "Legends: Z-A",
+    "FireRed / LeafGreen (Switch release) — **experimental, not yet tested on hardware**",
+    "Features",
+    "Boxes and party with Pokémon summary, stats radar and HOME renders",
+    "Pokémon editor: species, nickname, level, nature, ability, held item, ball, moves, IVs/EVs, shiny, and more",
+    "Create Pokémon in empty slots; move, clone, release, export and import",
+    "Bag editor with item icons and TM moves",
+    "Bank shared across games, with search",
+    "Automatic save backups before every write (configurable limit) and restore",
+    "English, Portuguese, Spanish and French",
+    "Install",
+    "1. Copy `monhex.nro` to `sd:/switch/`.",
+    "2. Open it from the Homebrew Menu. Launching through a game (hold R) gives the app more memory, but the Album works too.",
+    "Always keep a backup of your saves. MonHex makes one before each write in `sd:/switch/monhex/backups`."
+  ],
+  "downloadedAt": "2026-12-07T23:46:17.480Z",
+  "updated": "13/11/2026",
+  "sourceUrl": "https://github.com/9cs/MonHex/releases/download/v1.0.0/monhex.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/MonHex/MonHex-v1.0.0.zip",
+  "size": 35469755,
+  "extractedSize": 44499563,
+  "installFiles": [
+    "switch/MonHex/monhex.nro"
+  ],
+  "installManifest": [
+    "U: switch/MonHex/monhex.nro"
+  ],
+  "finalized": true,
+  "buildKey": "2ad1cc48e442ffe21b5040109cfc06bdd34909d13404fd1680d8e90ae727815b",
+  "md5": "6454d77aed1078b1c785b85ac9015cff",
+  "sha256": "5661e7752ed1a0ce91ffe8b4209086d2ce3afdc82015fe603f3d8a1373b7226d"
+}

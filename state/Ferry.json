@@ -1,0 +1,27 @@
+{
+  "id": "Ferry",
+  "version": "v1.0.3",
+  "changelog": [
+    "Path handling fixes, one of them contributed.",
+    "Absolute paths.** WinSCP sends `DELE` with an absolute path, and `localPath()` resolved it against the client's current directory as well — so the server looked for the file underneath itself and answered `550 Could not delete file`. Uploads were unaffected only because WinSCP changes into the folder first and sends a bare filename. Fixed in #1 by @DaneStack, who found it, built the project and sent the patch.",
+    "Paths climbing out of their root.** Nothing folded `.` and `..` out of a name. For the SD and NAND roots that changed nothing — the prefix is a device and there is nothing above it — but under **Installed Games** the writable `Installs` folder is a prefix inside the card, and `../../../boot.dat` resolved onto the card's root and was writable from there. That root's documented promise is that `Installs` is the one writable place in it; it now holds. Paths are folded and clamped at their root.",
+    "CWD inside Installs.** `changeDirectory()` worked out the root prefix separately from `localPath()` and never learned about `Installs`, so it checked `sdmc:` plus the path instead — a different directory, which could be missing when the real one exists or exist when it doesn't. Both now share one code path.",
+    "Verified by compiling the real folding function on the host and running every root and escape attempt through it."
+  ],
+  "downloadedAt": "2026-12-07T23:45:37.425Z",
+  "updated": "23/10/2026",
+  "sourceUrl": "https://github.com/DanilKhmyrov/Ferry-Switch/releases/download/v1.0.3/Ferry.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Ferry/Ferry-v1.0.3.zip",
+  "size": 4037460,
+  "extractedSize": 9638971,
+  "installFiles": [
+    "switch/Ferry.nro"
+  ],
+  "installManifest": [
+    "U: switch/Ferry.nro"
+  ],
+  "finalized": true,
+  "buildKey": "b25e74a3b3abcee03e805e3f2b33fa370358d36022feebfb5a88646ec3912e32",
+  "md5": "88292c5114a85bc832c5d0430ab40c68",
+  "sha256": "7cd915938fd1010fa282d52b5e42725fb215b27f6560dad76e697d399bcc06ca"
+}

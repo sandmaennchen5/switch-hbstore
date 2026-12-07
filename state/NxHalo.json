@@ -1,0 +1,23 @@
+{
+  "id": "NxHalo",
+  "version": "0.1.1-build14",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:46:44.544Z",
+  "updated": "05/10/2026",
+  "sourceUrl": "https://github.com/Jmesmykil/NxHalo-Releases/releases/download/v0.1.1-build14/Halo_CE_Runtime.nsp",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NxHalo/NxHalo-0.1.1-build14.zip",
+  "size": 7884902,
+  "extractedSize": 7895520,
+  "installFiles": [
+    "switch/install/Halo_CE_Runtime.nsp",
+    "switch/NxHalo/README.txt"
+  ],
+  "installManifest": [
+    "U: switch/install/Halo_CE_Runtime.nsp",
+    "U: switch/NxHalo/README.txt"
+  ],
+  "finalized": true,
+  "buildKey": "cf6d583cad28482fe7d0c03d64d205cbe9b4de12f703b10e186754346aed119a",
+  "md5": "53f29585705ddfadb03bb114403ef099",
+  "sha256": "71f8547f2f8fa95d3579507dc8189d5f69389785f850c043c26db2e3ec1dadfe"
+}

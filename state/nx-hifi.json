@@ -1,0 +1,40 @@
+{
+  "id": "nx-hifi",
+  "version": "v2.1.0",
+  "changelog": [
+    "NX Hi-Fi v2.1.0",
+    "Collections and metadata",
+    "Added support for multi-disc albums stored in disc subfolders, with correct disc and track ordering.",
+    "Added manual album and track metadata editing through the web interface, including artwork URLs and image uploads. Corrections are saved without modifying your music files.",
+    "Improved **Fix match** with clearly labelled artist and album-title fields, suggested editions, and an explicit **Apply match** action.",
+    "Manual corrections and selected matches are preserved when refreshing albums.",
+    "Playlists and sorting",
+    "Added an option to use playlist artwork in the mini and fullscreen players, with a general preference and per-playlist overrides. Playlist artwork also acts as a fallback when a track has no artwork.",
+    "Added alphabetical, time-added, and custom sorting for playlists and albums within collections.",
+    "Added custom reordering with save/cancel controls, including full D-pad support in grid view. Custom orders are preserved when switching between sort modes.",
+    "Added whole-album imports to playlists, including disc subfolders.",
+    "Files actions now adapt to the selection: tracks offer **Add track to playlist**, while folders offer the two album actions.",
+    "Web interface and fixes",
+    "Added permanently visible creation buttons for SMB shares, collections, playlists, and radio stations.",
+    "Added web reordering with drag-and-drop, move buttons, and position controls.",
+    "Temporary error messages now disappear automatically.",
+    "Disabled seeking during live radio playback.",
+    "For existing multi-disc collection albums, use Refresh album folders once to include their disc subfolders.**"
+  ],
+  "downloadedAt": "2026-12-07T23:48:17.488Z",
+  "updated": "02/11/2026",
+  "sourceUrl": "https://github.com/Anime0t4ku/NX-HI-FI/releases/download/v2.1.0/nx-hifi.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/nx-hifi/nx-hifi-v2.1.0.zip",
+  "size": 12104176,
+  "extractedSize": 25799639,
+  "installFiles": [
+    "switch/nx-hifi/nx-hifi.nro"
+  ],
+  "installManifest": [
+    "U: switch/nx-hifi/nx-hifi.nro"
+  ],
+  "finalized": true,
+  "buildKey": "e167f44aba4fb425c751e2115d7e8eb5c029fbfa322de7bf6830768cef0766c8",
+  "md5": "8b59fe78a417f6c9cf060a1abcc3cc5d",
+  "sha256": "06d6a2abaf9808b86419a346d14b9cbdd102c912203cf44fb887981f8167aab9"
+}

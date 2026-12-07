@@ -1,0 +1,42 @@
+{
+  "id": "AnyCloud",
+  "version": "v2.4.27",
+  "changelog": [
+    "AnyCloud 更新说明",
+    "2.4.27",
+    "这一版把 Switch 变成能看、能听、也能读的媒体中心：新增本地书架与漫画阅读器，「最近」升级为视频 / 音乐 / 书籍统一时间线，SMB 视频会自动匹配海报，实时字幕的语音模型也换成了国内加速下载。",
+    "新增",
+    "本地书架**：自动扫描 `sdmc:/switch/AnyCloud/books` 与下载完成的书籍，支持 EPUB / TXT / MD / PDF / CBZ / CBR / CB7；自动生成封面、记录阅读进度，支持「全部 / 在读 / 未读 / 漫画」筛选、搜索与多种排序",
+    "漫画阅读器**：CBZ / CBR / CB7 逐页阅读，可切换从右到左、缩放适应、输入页码跳转，退出后从书架继续阅读",
+    "全新「最近」页**：视频、音乐、书籍合并成一条时间线，以封面墙展示，可直接续播、移除或清空记录",
+    "SMB 视频自动刮削封面**：优先豆瓣，iTunes / Bangumi 兜底；自动清洗文件名里的季集、分辨率与字幕组信息，`47.mp4` 这类文件名会用所在文件夹名匹配",
+    "书架「最近收听」**：有声书与专辑按上次位置继续，显示曲目数与收听时间",
+    "性能信息浮窗**：设置 → 通用中开启，右上角显示帧率、帧时间、CPU / 内存与解码信息",
+    "实时字幕模型国内加速**：语音模型改由 ecfun.cc 分发，下载从数十分钟缩短到几十秒，并显示下载百分比与解压状态",
+    "改进",
+    "书架筛选栏支持摇杆导航，书架选中框样式与其它页面统一",
+    "音乐封面刮削加入进程内缓存，来回切歌不再重复请求",
+    "PDF 与漫画的阅读进度会自动同步到书架",
+    "隐藏的标签页不再被 LB / RB 选中",
+    "SMB 播放关闭 mpv 的自动重连，避免 4K 文件断流重开时崩溃",
+    "修复",
+    "修复实时字幕首次下载模型后崩溃",
+    "修复百度网盘下载文件返回 403"
+  ],
+  "downloadedAt": "2026-12-07T23:44:44.559Z",
+  "updated": "06/12/2026",
+  "sourceUrl": "https://github.com/xbw12138/AnyCloud/releases/download/v2.4.27/cloud.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnyCloud/AnyCloud-v2.4.27.zip",
+  "size": 25171276,
+  "extractedSize": 52977968,
+  "installFiles": [
+    "switch/AnyCloud/cloud.nro"
+  ],
+  "installManifest": [
+    "U: switch/AnyCloud/cloud.nro"
+  ],
+  "finalized": true,
+  "buildKey": "19588fc47e08a92f37e13279b3621daefd4f6d6b624b90175373c17412957e57",
+  "md5": "cea08dbf4cc8a501c6d10cee1b6f21ba",
+  "sha256": "3df383cb2655dd5cefa67df3b1c46830f1e08c9eb2a924140256c3470425cde8"
+}

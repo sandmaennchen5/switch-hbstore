@@ -1,0 +1,25 @@
+{
+  "id": "SwitchIPTV",
+  "version": "v0.2.0",
+  "changelog": [
+    "New version with channel search and sorting, XMLTV/XMLTV.GZ support, improved favorites and category navigation, enhanced playback controls, and sanitized packaging without private playlists or configuration files."
+  ],
+  "downloadedAt": "2026-12-07T23:47:36.226Z",
+  "updated": "18/10/2026",
+  "sourceUrl": "https://github.com/ComputingVictor/Switch_IPTV/releases/download/v0.2.0/SwitchIPTV-v0.2.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SwitchIPTV/SwitchIPTV-v0.2.0.zip",
+  "size": 14857270,
+  "extractedSize": 28180130,
+  "installFiles": [
+    "switch/SwitchIPTV/SwitchIPTV.nro",
+    "switch/SwitchIPTV/config/settings.example.ini"
+  ],
+  "installManifest": [
+    "U: switch/SwitchIPTV/SwitchIPTV.nro",
+    "U: switch/SwitchIPTV/config/settings.example.ini"
+  ],
+  "finalized": true,
+  "buildKey": "1f67ab1ba74a09d3e3ffd2cd2034dec2f7536dcf8b9de62042bae9245c1b55c4",
+  "md5": "88064832dc64d77ba1c2e8b4684c3224",
+  "sha256": "2323aa0c1319fd85109533d72c3ae822c3cd4b010d0dcf70200765769278a15b"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sillydoom",
+  "version": "0.1",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:48:23.232Z",
+  "updated": "13/04/2026",
+  "sourceUrl": "https://github.com/sewerfilth/sillydoom/releases/download/reference/sillydoom.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/sillydoom/sillydoom-0.1.zip",
+  "size": 939926,
+  "extractedSize": 2107975,
+  "installFiles": [
+    "switch/sillydoom.nro"
+  ],
+  "installManifest": [
+    "U: switch/sillydoom.nro"
+  ],
+  "finalized": true,
+  "buildKey": "3df896de8e3ed81ef15902cd312f1309320883b10db0cba585b7fd0c36e908cc",
+  "md5": "bbd01b2a3e58e7a76dfcbc47b91a8b17",
+  "sha256": "fead14eae754cf302b196f5f7eccf1038424262e0b87c0ec3f58efd4a0b51568"
+}

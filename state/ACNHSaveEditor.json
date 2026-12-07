@@ -1,0 +1,27 @@
+{
+  "id": "ACNHSaveEditor",
+  "version": "1.4.0",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:44:23.614Z",
+  "updated": "28/08/2026",
+  "sourceUrl": "https://github.com/cbreezy210/ACNH-Save-Editor/releases/download/v.1.4.0/acnh_editor_v1.4.0.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/ACNHSaveEditor/ACNHSaveEditor-1.4.0.zip",
+  "size": 3627576,
+  "extractedSize": 8828283,
+  "installFiles": [
+    "switch/acnh_editor/acnh_editor.nro",
+    "switch/acnh_editor/font.ttf",
+    "switch/acnh_editor/icon.png",
+    "switch/acnh_editor/items.txt"
+  ],
+  "installManifest": [
+    "U: switch/acnh_editor/acnh_editor.nro",
+    "U: switch/acnh_editor/font.ttf",
+    "U: switch/acnh_editor/icon.png",
+    "U: switch/acnh_editor/items.txt"
+  ],
+  "finalized": true,
+  "buildKey": "3e86101659037bbd567d84adbf1dceda0ce766c97c40f7a7080b8b5479bdac36",
+  "md5": "21746a84767b99be285d9a8c9b9dce4b",
+  "sha256": "064ce259b7cbbac563bd2458bf476780953ae081d25a29d3d25ecd85daa853d1"
+}

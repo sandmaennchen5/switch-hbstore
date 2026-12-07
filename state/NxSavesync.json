@@ -1,0 +1,42 @@
+{
+  "id": "NxSavesync",
+  "version": "v5.4",
+  "changelog": [
+    "Lo que arregla esta versión",
+    "En reposo ya se sincroniza solo.** Era el fallo gordo: dejabas la consola",
+    "durmiendo, jugabas en el emulador, la despertabas y no pasaba nada — pero",
+    "bastaba abrir NX Save Sync, *aunque no llegara a cargar la interfaz*, para que",
+    "se pusiera al día al instante.",
+    "La causa eran dos servicios que un sysmodule tiene que pedir a mano, y ninguno",
+    "de los dos se queja cuando falta:",
+    "Sin el servicio de tiempo**, `time()` devolvía siempre 0. Eso dejaba el",
+    "registro sin horas, la fecha de la última sincronización a cero, el intervalo",
+    "del repaso periódico sin respetar (repasaba cada 5 segundos) y cualquier cuenta",
+    "de tiempo transcurrido muerta por dentro.",
+    "Sin nifm** no se podía *pedir* la red. Al despertar, la consola deja el wifi",
+    "apagado hasta que alguien lo pide, y quien lo pedía era la app al arrancar. De",
+    "ahí el síntoma exacto.",
+    "Ahora la red se pide solo cuando toca, se esperan hasta 10 segundos a tener IP y",
+    "se suelta al terminar, para no gastar batería. Se mira la **IP** y no el estado",
+    "de internet a propósito: con CFW mucha gente bloquea los servidores de Nintendo.",
+    "Además",
+    "Cada arranque apunta en `fondo.log` **la fecha de compilación**. Dos versiones",
+    "distintas pueden hablar el mismo protocolo, y sin eso no había forma de saber"
+  ],
+  "downloadedAt": "2026-12-07T23:46:50.473Z",
+  "updated": "01/08/2026",
+  "sourceUrl": "https://github.com/Angelpro09xd/nxsavesync/releases/download/v5.4/nxsavesync.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/NxSavesync/NxSavesync-v5.4.zip",
+  "size": 4341131,
+  "extractedSize": 10008994,
+  "installFiles": [
+    "switch/nxsavesync.nro"
+  ],
+  "installManifest": [
+    "U: switch/nxsavesync.nro"
+  ],
+  "finalized": true,
+  "buildKey": "243ae953e2a9ac5fffc2ff749e4aa24f7be53cace0cfe1505e3dd4f63e72e711",
+  "md5": "e1430931171071d3d06766e90c0ccec9",
+  "sha256": "e7e9638965a9e376135825d5349f8d53bcd720b853ec2147a99f634c8dad492e"
+}

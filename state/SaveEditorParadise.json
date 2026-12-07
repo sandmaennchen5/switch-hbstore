@@ -1,0 +1,33 @@
+{
+  "id": "SaveEditorParadise",
+  "version": "v1.6.1",
+  "changelog": [
+    "Save Editor Paradise 1.6.1",
+    "A clearer map screen in Breath of the Wild and Tears of the Kingdom.",
+    "Fixed",
+    "The map's controls are no longer cut off:** the line at the top only shows the slot now, and the map's controls (move, zoom, search, clear filters, show, and layer in Tears of the Kingdom) sit in their own line under the map.",
+    "Y shows where it goes:** the bar at the bottom shows **Y Categories** on the map and **Y Map** in the category list, along with **A**, **X Options** and the left stick for Link. Match the save and the other map actions are in **X Options**.",
+    "<!-- lang:pt-BR -->",
+    "Save Editor Paradise 1.6.1",
+    "Uma tela de mapa mais clara no Breath of the Wild e no Tears of the Kingdom.",
+    "Correções",
+    "Os controles do mapa não ficam mais cortados:** a linha do topo agora só mostra o slot, e os controles do mapa (mover, zoom, buscar, limpar filtros, mostrar e, no Tears of the Kingdom, camada) ficam numa linha própria abaixo do mapa.",
+    "O Y mostra para onde vai:** a barra de baixo mostra **Y Categorias** no mapa e **Y Mapa** na lista de categorias, junto com o **A**, o **X Opções** e o analógico esquerdo para o Link. Igualar ao save e as outras ações do mapa ficam em **X Opções**."
+  ],
+  "downloadedAt": "2026-12-07T23:47:17.508Z",
+  "updated": "02/11/2026",
+  "sourceUrl": "https://github.com/eduardo-santos/switch-save-editor-paradise-releases/releases/download/v1.6.1/save-editor-paradise.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SaveEditorParadise/SaveEditorParadise-v1.6.1.zip",
+  "size": 4449461,
+  "extractedSize": 10911691,
+  "installFiles": [
+    "switch/SaveEditorParadise/save-editor-paradise.nro"
+  ],
+  "installManifest": [
+    "U: switch/SaveEditorParadise/save-editor-paradise.nro"
+  ],
+  "finalized": true,
+  "buildKey": "cf2f4f598dcc87b86866d2ccb7e58c11a4068596acde7039ff1d4327cb39b0b2",
+  "md5": "8ddd0634ac50bed43c233ac91b2dad52",
+  "sha256": "f394161ae248dc5045bccff0e8a27a5eac1c5fb106be185ffabba6e73575644a"
+}

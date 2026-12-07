@@ -1,0 +1,23 @@
+{
+  "id": "SamsSwitchSuite",
+  "version": "release",
+  "changelog": [],
+  "downloadedAt": "2026-12-07T23:47:15.750Z",
+  "updated": "16/05/2026",
+  "sourceUrl": "https://github.com/SamMarg/samswitchsuite/releases/download/release/Sam.s.Switch.Suite.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SamsSwitchSuite/SamsSwitchSuite-release.zip",
+  "size": 85720,
+  "extractedSize": 427510,
+  "installFiles": [
+    "switch/switchsuite/SamSwitchSuite.nro",
+    "switch/switchsuite/bg_pixels.bin"
+  ],
+  "installManifest": [
+    "U: switch/switchsuite/SamSwitchSuite.nro",
+    "U: switch/switchsuite/bg_pixels.bin"
+  ],
+  "finalized": true,
+  "buildKey": "1cc902ac1943641fa48332e82df75706a091372c4b9984fdbcd7c36ffbd096ce",
+  "md5": "1cc129424beb4f9b179a2db31690e9a4",
+  "sha256": "c131a6e61199c31c52c21e4183ea073ff637e1a880b74a1331bf8e24d48a23a1"
+}
