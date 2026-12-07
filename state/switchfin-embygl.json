@@ -1,24 +1,24 @@
 {
   "id": "switchfin-embygl",
-  "version": "2278",
+  "version": "2394",
   "changelog": [
-    "0801fd8 feats: Compatible with emby api",
-    "5bb26a3 feat: update curl 8.21.0 and harfbuzz 14.4.0",
-    "c50f0ab fix: lunasvg font loading when USE_LIBROMFS",
-    "b032c04 bump version 0.9.4",
-    "6c2f223 fix: improve websocket receive loop to handle stop condition correctly",
-    "0c69a88 feat: add unplayed item count badge to media cards",
-    "cfe867d feat: update harfbuzz to version 14.3.1 and add uchardet build support",
-    "803de97 feat: add EBookView for reading eBooks with MuPDF support",
-    "a433947 Add libmupdf build script",
-    "e08be0d refactor: remove unused selected variable from MenuItem and simplify lambda in VideoView"
+    "c54136f feats: Compatible with emby api",
+    "63bee2b gallery: add image zoom and pan support",
+    "3b09db0 feat(gallery): browse multiple images with L/R paging",
+    "9eb5403 fix(websocket): abort blocking receive on exit to prevent hang",
+    "1eba4c9 Fix progress slider pointer not following drag",
+    "05b5825 flatpak: bump runtime to 26.08",
+    "1e609d7 ci(android): pin JDK 17 for Gradle",
+    "6c1d893 build(android): bump Gradle 8.11.1 and AGP 8.7.3",
+    "1ab1007 bump version 0.9.5",
+    "8387221 docs: document debug mode and MPV log options"
   ],
-  "downloadedAt": "2026-09-01T08:39:48.962Z",
-  "updated": "01/09/2026",
-  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/9791999507.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embygl/switchfin-embygl-2278.zip",
-  "size": 42332780,
-  "extractedSize": 69504850,
+  "downloadedAt": "2026-12-07T21:00:09.349Z",
+  "updated": "11/11/2026",
+  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/13872275571.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embygl/switchfin-embygl-2394.zip",
+  "size": 43719469,
+  "extractedSize": 71610434,
   "installFiles": [
     "switch/Switchfin/Switchfin.nro"
   ],
@@ -27,6 +27,6 @@
   ],
   "finalized": true,
   "buildKey": "70d8de6108b43e1bd7423d0af7df262ccd31e031f263906445682eeeee2e98fc",
-  "md5": "d34eafd0769f0796881284dbcc9c964d",
-  "sha256": "a3a1ef2959d2e636eb1efb80a270cec8c852c3d92d43ce96763afff03355d250"
+  "md5": "302f5b8c3a2f7af5bfbf279021525132",
+  "sha256": "313e7e2cce0485852944c0a3d3441829ab59cd3b0260ee5fd96041e035b2d8b8"
 }
