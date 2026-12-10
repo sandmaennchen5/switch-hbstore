@@ -1,24 +1,24 @@
 {
   "id": "switchfin-embygl",
-  "version": "2394",
+  "version": "2588",
   "changelog": [
-    "c54136f feats: Compatible with emby api",
-    "63bee2b gallery: add image zoom and pan support",
-    "3b09db0 feat(gallery): browse multiple images with L/R paging",
-    "9eb5403 fix(websocket): abort blocking receive on exit to prevent hang",
-    "1eba4c9 Fix progress slider pointer not following drag",
-    "05b5825 flatpak: bump runtime to 26.08",
-    "1e609d7 ci(android): pin JDK 17 for Gradle",
-    "6c1d893 build(android): bump Gradle 8.11.1 and AGP 8.7.3",
-    "1ab1007 bump version 0.9.5",
-    "8387221 docs: document debug mode and MPV log options"
+    "49db1c7 feats: Compatible with emby api",
+    "cca86ce Fix exit crash by dropping pending sync tasks and guarding texture creation",
+    "b329a59 refactor(player): move chapter state out of VideoView into PlayerView",
+    "88b345b refactor: use CustomEvent singleton",
+    "cb7c259 update borealis submodule",
+    "ab78bd3 fix(ui): theme SVG icons",
+    "b3bc2b6 fix(mpv): sync deko3d fbo size with window size",
+    "1702788 fix(view): prevent repeated next-page requests",
+    "9fdb904 bump version 1.0.0",
+    "d839ecd mpv: backport late subtitle auto-selection"
   ],
-  "downloadedAt": "2026-12-07T21:00:09.349Z",
-  "updated": "11/11/2026",
-  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/13872275571.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embygl/switchfin-embygl-2394.zip",
-  "size": 43719469,
-  "extractedSize": 71610434,
+  "downloadedAt": "2026-12-10T18:09:26.487Z",
+  "updated": "10/12/2026",
+  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/16368597004.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embygl/switchfin-embygl-2588.zip",
+  "size": 18869442,
+  "extractedSize": 38503578,
   "installFiles": [
     "switch/Switchfin/Switchfin.nro"
   ],
@@ -27,6 +27,6 @@
   ],
   "finalized": true,
   "buildKey": "70d8de6108b43e1bd7423d0af7df262ccd31e031f263906445682eeeee2e98fc",
-  "md5": "302f5b8c3a2f7af5bfbf279021525132",
-  "sha256": "313e7e2cce0485852944c0a3d3441829ab59cd3b0260ee5fd96041e035b2d8b8"
+  "md5": "eae2b0292784630094ca484faff5ec7f",
+  "sha256": "ff7af68a249870ab444f0680e9580c1f5ea92d623fad0e40a853374fe74f81ad"
 }

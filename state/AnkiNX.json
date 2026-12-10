@@ -1,24 +1,25 @@
 {
   "id": "AnkiNX",
-  "version": "v0.12.5",
+  "version": "v0.12.6",
   "changelog": [
-    "A smoother start and easier-to-read deck lists.",
+    "A dependable start, a larger heatmap and fewer sync messages.",
     "Changed",
-    "A smooth start.** AnkiNX shows a loading screen until the deck list, its counts and the forest are ready, then fades it in, instead of the list jumping into place. The opening sync runs behind it, and its messages appear once the list is up.",
-    "Easier-to-read counts.** Over a forest, deck names, the New, Learn and Due counts and the status line get a soft shadow, and the column colours are adjusted to stand out on every scenery.",
+    "A larger heatmap.** In **Statistics**, Memory Forest's heatmap uses the screen's whole width, at about twice its earlier size.",
+    "Fewer media messages.** \"Media sync complete\" shows only when files were downloaded, uploaded or deleted. Media sync errors are still reported.",
     "Fixed",
-    "Menus no longer show battery, Wi-Fi and clock** in their corner, for example when choosing the forest's scenery.",
+    "The deck list is ready when the loading screen closes.** With a slow opening sync, the loading screen could close before the list had loaded, and the list then appeared on its own. The list now loads before the sync starts.",
+    "Deck overview buttons appear together.** **Custom study** and **Options** no longer show up after the other buttons.",
     "Good to know",
-    "Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.3-fsrs7**.",
+    "Using the FSRS-7 edition (`AnkiNX-fsrs7.nro`)?** The same changes are in **0.13.4-fsrs7**.",
     "How to update",
     "In AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one."
   ],
-  "downloadedAt": "2026-12-09T16:46:41.311Z",
-  "updated": "08/12/2026",
-  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.5/AnkiNX.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.5.zip",
-  "size": 46655258,
-  "extractedSize": 98632642,
+  "downloadedAt": "2026-12-10T18:08:21.881Z",
+  "updated": "10/12/2026",
+  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.6/AnkiNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.6.zip",
+  "size": 35111930,
+  "extractedSize": 85616434,
   "installFiles": [
     "switch/AnkiNX/AnkiNX.nro"
   ],
@@ -27,6 +28,6 @@
   ],
   "finalized": true,
   "buildKey": "9e3322e085dcff0c59e67b6f80fa99fc1b8be156544e00a6615b75023e302835",
-  "md5": "c6a13706185f266527d2acde876fbdbf",
-  "sha256": "610965cbbaa4838539c472f0f3116121506fa4393032ea814a4276a866b282e4"
+  "md5": "1cd9227ea5d63728d85f442e022331fa",
+  "sha256": "a4c670d4ddcd0465ed0b3733231722edb36504cc7eb9905e5e991cf7b56cca8e"
 }

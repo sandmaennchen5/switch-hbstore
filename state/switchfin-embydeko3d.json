@@ -1,24 +1,24 @@
 {
   "id": "switchfin-embydeko3d",
-  "version": "2394",
+  "version": "2588",
   "changelog": [
-    "c54136f feats: Compatible with emby api",
-    "63bee2b gallery: add image zoom and pan support",
-    "3b09db0 feat(gallery): browse multiple images with L/R paging",
-    "9eb5403 fix(websocket): abort blocking receive on exit to prevent hang",
-    "1eba4c9 Fix progress slider pointer not following drag",
-    "05b5825 flatpak: bump runtime to 26.08",
-    "1e609d7 ci(android): pin JDK 17 for Gradle",
-    "6c1d893 build(android): bump Gradle 8.11.1 and AGP 8.7.3",
-    "1ab1007 bump version 0.9.5",
-    "8387221 docs: document debug mode and MPV log options"
+    "49db1c7 feats: Compatible with emby api",
+    "cca86ce Fix exit crash by dropping pending sync tasks and guarding texture creation",
+    "b329a59 refactor(player): move chapter state out of VideoView into PlayerView",
+    "88b345b refactor: use CustomEvent singleton",
+    "cb7c259 update borealis submodule",
+    "ab78bd3 fix(ui): theme SVG icons",
+    "b3bc2b6 fix(mpv): sync deko3d fbo size with window size",
+    "1702788 fix(view): prevent repeated next-page requests",
+    "9fdb904 bump version 1.0.0",
+    "d839ecd mpv: backport late subtitle auto-selection"
   ],
-  "downloadedAt": "2026-12-07T21:00:00.672Z",
-  "updated": "11/11/2026",
-  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/13870044595.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embydeko3d/switchfin-embydeko3d-2394.zip",
-  "size": 42381876,
-  "extractedSize": 67806706,
+  "downloadedAt": "2026-12-10T18:09:20.071Z",
+  "updated": "10/12/2026",
+  "sourceUrl": "https://nightly.link/dragonflylee/switchfin/actions/artifacts/16369187017.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin-embydeko3d/switchfin-embydeko3d-2588.zip",
+  "size": 17525543,
+  "extractedSize": 34769506,
   "installFiles": [
     "switch/Switchfin/Switchfin.nro"
   ],
@@ -27,6 +27,6 @@
   ],
   "finalized": true,
   "buildKey": "88fce6dd1aee6903f52847d3fde87961631c6d760811fef628fab7ce37ebd51e",
-  "md5": "e142deecaf76cec5151a8cb543d702f7",
-  "sha256": "64641a54cff5973565fae0d7df46720982024845dc83e8c4537c7181bcafa243"
+  "md5": "8bacedd45d87d3b33409de13fb91e81f",
+  "sha256": "6a924b29e7d06f985c5101c6d98db7b78d8ed65bbb14ca1deebfa856c8247c18"
 }
