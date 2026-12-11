@@ -3,7 +3,7 @@
   "version": "v1.1.0",
   "changelog": [
     "THE FOLLOWING FEATURES HAVE BEEN ADDED FOR USERS:**",
-    "Support for **HOS 23.5.0** and lower",
+    "Support for **HOS 23.6.0** and lower",
     "The name NX-AudioControl was changed to Khowel.",
     "A feature has been added that allows the previously saved master volume to be restored when the console is powering on.",
     "A dynamic volume icon has been added; it will change depending on the selected level.",
@@ -23,7 +23,7 @@
     "A sysmodule was created so that Khowel can restore the previously saved Master Volume while the console is booting up.",
     "The library used by the program has been updated; it now uses Libultrahand v2.5.4 instead of Libtesla. This update was made to provide more elements for future aesthetic enhancements."
   ],
-  "downloadedAt": "2026-12-07T23:45:52.647Z",
+  "downloadedAt": "2026-12-11T19:31:52.132Z",
   "updated": "21/11/2026",
   "sourceUrl": "https://github.com/Fh1do/KFNS/releases/download/v1.1.0/KFNS-v1.1.0.zip",
   "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/Khowel/Khowel-v1.1.0.zip",
@@ -53,6 +53,6 @@
   ],
   "finalized": true,
   "buildKey": "ae1a29a5295a7766e627dcb295eeb653f60ff9aa4886c54a93f40bfed335d7a6",
-  "md5": "15434a74eb485080e77cddfac44e79a5",
-  "sha256": "abb2dd6052ecf16db91f8efff49f052b4923134a96ef24e37ce81b69dc3602c4"
+  "md5": "992cc6e94a433008f89c81850e9667f0",
+  "sha256": "8ed6201831edb4cdeab080c0ee7d4966719e8c4d497e2ae439d8d78b55d698a6"
 }

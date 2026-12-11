@@ -1,34 +1,21 @@
 {
   "id": "AnyCloud",
-  "version": "2.4.30",
+  "version": "2.4.32",
   "changelog": [
-    "AnyCloud 2.4.30",
-    "这一版新增「收藏」栏目：文件和文件夹都能收藏，跨网盘统一查看。",
-    "新增",
-    "新增「收藏」tab**：位于「全部文件」与「传输」之间，没有收藏时自动隐藏",
-    "一键收藏**：文件列表按 X，在「重命名 / 删除 / 移动 / 下载」之后新增「收藏」；已收藏时显示「取消收藏」，重复收藏会把条目移到最前",
-    "跨盘聚合**：收藏支持文件与文件夹，夸克 / 阿里云盘 / 115 / 百度 / SMB / WebDAV 统一列出，缩略图左上角标注来源网盘",
-    "直达原位**：点收藏的文件夹直接进入该网盘对应目录，按 B 逐级返回并回到收藏列表",
-    "收藏即播放**：点收藏的视频 / 音乐 / 图片直接播放或查看，同网盘的收藏项自动组成播放队列",
-    "收藏管理**：收藏页按 X 可取消单条收藏或清空全部",
-    "配置备份**：导出 / 导入现在包含收藏数据",
+    "这一版修复最近记录错标网盘导致的无法播放，并解决下载大文件时设备自动息屏中断下载的问题。",
     "修复",
-    "修复从收藏文件夹返回时界面停留在文件夹内容、无法回到收藏列表的问题",
-    "安装",
-    "1. 下载下方 `cloud.nro`",
-    "2. 放到 SD 卡的 `switch/` 目录",
-    "3. 用 hbmenu 启动",
-    "已安装旧版本的机器可直接在应用内「设置 → 检查更新」升级到 2.4.30，或从 [ecfun.cc](https://ecfun.cc) 商店更新。",
-    "校验",
-    "文件：`cloud.nro`",
-    "大小：52,859,012 字节"
+    "修复从「收藏」进入其它网盘文件夹播放后，「最近」里该视频被标成当前网盘、点击无法播放的问题。原因是各网盘列表接口不返回来源字段，最近记录在缺失时误用「当前网盘」兜底；现在列表加载时统一打上真实来源，历史错标记录会在启动时按同目录的正确记录自动纠正",
+    "修复下载大文件时设备自动息屏（黑屏）导致下载中断：下载器原本没有像播放器那样阻止系统睡眠，屏灭后系统挂起下载线程、断开网络，连接超时后失败。现在有任务在排队或下载时保持设备唤醒，队列清空后自动恢复",
+    "优化",
+    "下载、播放的「保持设备唤醒」改为引用计数，二者可同时进行、互不干扰，一个结束不会误关另一个的常亮",
+    "下载 `cloud.nro` 放入 SD 卡 `switch/` 目录，或直接在商店更新：https://ecfun.cc/apps/cloud"
   ],
-  "downloadedAt": "2026-12-10T18:08:28.339Z",
-  "updated": "09/12/2026",
-  "sourceUrl": "https://github.com/xbw12138/AnyCloud/releases/download/2.4.30/cloud.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnyCloud/AnyCloud-2.4.30.zip",
-  "size": 25142756,
-  "extractedSize": 52859012,
+  "downloadedAt": "2026-12-11T19:31:46.391Z",
+  "updated": "11/12/2026",
+  "sourceUrl": "https://github.com/xbw12138/AnyCloud/releases/download/2.4.32/cloud.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnyCloud/AnyCloud-2.4.32.zip",
+  "size": 25153015,
+  "extractedSize": 52928132,
   "installFiles": [
     "switch/AnyCloud/cloud.nro"
   ],
@@ -37,6 +24,6 @@
   ],
   "finalized": true,
   "buildKey": "19588fc47e08a92f37e13279b3621daefd4f6d6b624b90175373c17412957e57",
-  "md5": "a534187a0666753cce5aa85934c49fad",
-  "sha256": "8c80d2a2f195ba4814306e50197128129560a1215e1e19e7577fa1bdac4ad5e5"
+  "md5": "f4e37a0869676eb5f66ef69fb1be6e31",
+  "sha256": "b896a6fe8f44531581546b65c1c86af0ffbb800c873373c36b0e4787c05744cc"
 }
