@@ -1,34 +1,22 @@
 {
   "id": "switchfin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "changelog": [
     "Added",
-    "favorite: add a \"Favorites\" tab, grouped by media type (#298)",
-    "movie/series: complete detail page with metadata, crew, original title, tagline, tags, studios, provider links (IMDb/TMDB/TVDB) and stream info",
-    "album: show track count, total duration and genres",
-    "player: support remote control back and media keys (play/pause, prev, next, stop) as playback controls and bindable shortcuts",
-    "player: make mpv `video-latency-hacks` configurable (#296) @NotTimm",
-    "danmaku: smooth scrolling text with subpixel NanoVG rendering",
-    "theme: load JSON theme files, tint icons and color the bottom bar by theme (#300, #309) @NotTimm",
-    "psv: follow the player quality menu for max resolution (#295) @NotTimm",
+    "i18n: add Italian and Polish translations, complete es/pt/ko wording and new install hints",
     "Fixed",
-    "http: reuse connections between requests to speed up image and API loading",
-    "image: request artwork at the laid-out size, snapped to 32 px to reuse cache",
-    "detail: keep poster and logo aspect ratio, add a 720p layout, route D-pad down from action buttons to the cast row and use a shorter card height for home video libraries",
-    "player: map mpv track ids in the subtitle/audio selectors (#290) @NotTimm",
-    "player: honour the server's default audio/subtitle track on direct play",
-    "mpv: read the system language on Switch and Vita",
-    "vita: report storage space via `sceAppMgrGetDevInfo` on `ux0:`",
-    "Performance",
-    "psv/mpv: pool CDRAM blocks for the hw decoder, render mpv frames before the UI frame on GXM (#288) and pass `BLOCK_FOR_TARGET_TIME=0` to all render backends @NotTimm",
-    "![download](https://img.shields.io/github/downloads/dragonflylee/switchfin/1.0.0/total?label=Downloads)"
+    "player: attach external audio/subtitle tracks via `loadfile` sub/audio-files options, auto-select them and honour the server's default tracks (#319)",
+    "view: cancel pending next-page requests to avoid repeated loads",
+    "view: fix exit crash by dropping pending sync tasks and guarding texture creation",
+    "ui: fix theme SVG icon rendering",
+    "![download](https://img.shields.io/github/downloads/dragonflylee/switchfin/1.0.1/total?label=Downloads)"
   ],
-  "downloadedAt": "2026-12-08T14:26:41.172Z",
-  "updated": "08/12/2026",
-  "sourceUrl": "https://github.com/dragonflylee/switchfin/releases/download/1.0.0/Switchfin.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin/switchfin-1.0.0.zip",
-  "size": 17516160,
-  "extractedSize": 34732087,
+  "downloadedAt": "2026-12-14T19:12:26.033Z",
+  "updated": "14/12/2026",
+  "sourceUrl": "https://github.com/dragonflylee/switchfin/releases/download/1.0.1/Switchfin.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/switchfin/switchfin-1.0.1.zip",
+  "size": 17539907,
+  "extractedSize": 34773859,
   "installFiles": [
     "switch/Switchfin/Switchfin.nro"
   ],
@@ -37,6 +25,6 @@
   ],
   "finalized": true,
   "buildKey": "5ad03c61d858d1b2c32201e438dbbd814936d98942db24bd0ace1bfb3fd67dc5",
-  "md5": "7d65d0e85b8d34764406aaa88b2f368a",
-  "sha256": "9a8ebe0d8f79d8ccd64c956627c2414672428cd8ecea142ed2ead7e47c7ea04c"
+  "md5": "b5e7cecd24502deca5bc8a557c1e997e",
+  "sha256": "76c76163a2ee7e9753d82eb20d74a62769a3efff406b7c9ab0b53984144d8d0f"
 }

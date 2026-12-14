@@ -1,24 +1,22 @@
 {
   "id": "AnkiNX",
-  "version": "v0.12.9",
+  "version": "v0.12.10",
   "changelog": [
-    "AnkiNX now keeps itself up to date, and deck options get an FSRS section that can optimize your parameters on the console.",
-    "Updates",
-    "Automatic updates.** When a new version is out, AnkiNX downloads it in the background and installs it when you exit the app. A message says when it is ready, and **Settings › About › Updates** shows the progress. It is on by default; turn off **Download and install updates automatically** to be asked first, as before.",
-    "Studying comes first.** The download pauses while you study and while the FSRS optimizer runs, and carries on afterwards. If the connection drops or you close AnkiNX, it continues where it stopped next time. A file that doesn't match the release exactly is never installed.",
-    "Deck options",
-    "An FSRS section, as in Anki.** FSRS, desired retention, the preset's parameters (default or optimized), the optimizer's search, rescheduling on change and the health check now sit together in their own section.",
-    "Optimize on the console.** **Optimize parameters** fits FSRS to your own reviews, with progress and Cancel. When it finds better parameters, it shows how well the current and the optimized ones predict your reviews, and you choose which to keep.",
-    "Readable notes.** The notes under options are no longer partly covered by the highlight of the row above them.",
+    "AnkiNX now runs on Anki 26.11.",
+    "Anki 26.11",
+    "Lower memory in full syncs.** Uploading or downloading the whole collection needs less memory, which helps with large collections.",
+    "Typed answers ignoring case.** Cards with `{{type:ci:Field}}` compare your answer without regard to upper and lower case, as in Anki.",
+    "Numeric field searches.** The browser understands Anki 26.11's searches that compare a field's number, such as `Frequency<500`.",
+    "Filtered decks.** Rebuilding a filtered deck works again when FSRS is off.",
     "How to update",
-    "In AnkiNX, open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one. From this version on, AnkiNX updates itself."
+    "AnkiNX 0.12.9 downloads this version by itself and installs it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one."
   ],
-  "downloadedAt": "2026-12-13T17:38:26.480Z",
+  "downloadedAt": "2026-12-14T19:11:56.887Z",
   "updated": "13/12/2026",
-  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.9/AnkiNX.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.9.zip",
-  "size": 39252633,
-  "extractedSize": 92382658,
+  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.10/AnkiNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.10.zip",
+  "size": 39584649,
+  "extractedSize": 93345218,
   "installFiles": [
     "switch/AnkiNX/AnkiNX.nro"
   ],
@@ -27,6 +25,6 @@
   ],
   "finalized": true,
   "buildKey": "9e3322e085dcff0c59e67b6f80fa99fc1b8be156544e00a6615b75023e302835",
-  "md5": "1ba784da8e081e9af499014bf6a634c5",
-  "sha256": "dfcc975d391b62a30700f94725556507bb349eed79fc69e6886eebe20a8e13c4"
+  "md5": "6fbe1acd9be2b8403bfc49bcebab2c70",
+  "sha256": "91de172ace31974458dd184320fafcda1971f9fdc5c40a9cfba54162dad47f87"
 }
