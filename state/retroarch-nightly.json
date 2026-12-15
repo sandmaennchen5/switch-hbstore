@@ -259,16 +259,14 @@
     "--- 17.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON: features_cpu.c and net_compat.c take retro_posix_source.h first, so a core that builds under a strict feature profile (mame2003-plus: -D_XOPEN_SOURCE=500) still sees clock_nanosleep and getaddrinfo instead of an implicit declaration, an error with GCC 14",
     "--- 17.11.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON: retro_atomic.h declares its inline helpers with its own RETRO_ATOMIC_INLINE instead of INLINE, so a core that defines INLINE itself (FBNeo, as \"__inline static\") compiles again in C++: since VFS v6 every file that includes file_stream.h reaches retro_atomic.h through vfs.h",
-    "--- 17.11.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON: From the parallel-xbox core's copy: retro_spsc pair writes, two-span borrowed reads and reservations; retro_mpsc, an intrusive multi-producer queue; retro_eventcount_init_lock_free; xxh3_64_pair; and RETRO_DISABLE_HOST_CLOCK with fixed spin counts for builds that must not read the host's clock"
+    "+ Hinzugefügt: LIBRETRO-COMMON: retro_atomic.h declares its inline helpers with its own RETRO_ATOMIC_INLINE instead of INLINE, so a core that defines INLINE itself (FBNeo, as \"__inline static\") compiles again in C++: since VFS v6 every file that includes file_stream.h reaches retro_atomic.h through vfs.h"
   ],
-  "downloadedAt": "2026-12-04T04:19:36.695Z",
+  "downloadedAt": "2026-12-15T23:04:12.779Z",
   "updated": "04/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
   "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-04.zip",
-  "size": 199333130,
-  "extractedSize": 469701198,
+  "size": 199401691,
+  "extractedSize": 469862739,
   "installFiles": [
     "retroarch.jpg",
     "switch/retroarch_switch.nro",
@@ -4092,6 +4090,7 @@
     "retroarch/info/ffmpeg_libretro.info",
     "retroarch/info/fixgb_libretro.info",
     "retroarch/info/fixnes_libretro.info",
+    "retroarch/info/flashem_libretro.info",
     "retroarch/info/flycast_gles2_libretro.info",
     "retroarch/info/flycast_libretro.info",
     "retroarch/info/fmsx_libretro.info",
@@ -11458,6 +11457,7 @@
     "U: retroarch/info/ffmpeg_libretro.info",
     "U: retroarch/info/fixgb_libretro.info",
     "U: retroarch/info/fixnes_libretro.info",
+    "U: retroarch/info/flashem_libretro.info",
     "U: retroarch/info/flycast_gles2_libretro.info",
     "U: retroarch/info/flycast_libretro.info",
     "U: retroarch/info/fmsx_libretro.info",
@@ -15003,6 +15003,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "e0a5d253aeeb66184862f31a55c5d450",
-  "sha256": "5ba259f5d38b5e88925b4e0429bd77edc54e0e0c5bb9ce4e88db586ef23afff0"
+  "md5": "7d6cef2090b62c28acc0b4a950fb5af5",
+  "sha256": "bde962f7cb5b2f4266159a9de721799cf960b41085089ffdbd670e60c43d042a"
 }
