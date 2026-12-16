@@ -1,16 +1,19 @@
 {
   "id": "SEHubSaveEditor",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "changelog": [
-    "• Bản đầu tiên: xem, tải và cập nhật các app SE sửa save (BotW, TotK, D2R...)",
-    "• First release: browse, install and update the SE save editors"
+    "SE Hub 1.0.1",
+    "Tải app qua SE Hub: kiểm đủ từng byte rồi mới thay app, tải lỗi không làm hỏng app đang cài",
+    "Tự cập nhật SE Hub: kiểm cỡ file, lỗi thì giữ bản cũ",
+    "Duyệt nhiều app không còn mất ảnh (bộ nhớ ảnh tự dọn ảnh cũ)",
+    "Danh sách app không còn mất khi tắt máy giữa chừng; không sập khi đồng hồ máy lỗi"
   ],
-  "downloadedAt": "2026-12-07T23:47:15.362Z",
-  "updated": "03/12/2026",
-  "sourceUrl": "https://github.com/lehoaian/se-hub/releases/download/v1.0.0/se-hub.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SEHubSaveEditor/SEHubSaveEditor-v1.0.0.zip",
-  "size": 4135296,
-  "extractedSize": 9848077,
+  "downloadedAt": "2026-12-16T14:22:16.258Z",
+  "updated": "16/12/2026",
+  "sourceUrl": "https://github.com/lehoaian/se-hub/releases/download/v1.0.1/se-hub.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/SEHubSaveEditor/SEHubSaveEditor-v1.0.1.zip",
+  "size": 4137646,
+  "extractedSize": 9852173,
   "installFiles": [
     "switch/SEHubSaveEditor/se-hub.nro"
   ],
@@ -19,6 +22,6 @@
   ],
   "finalized": true,
   "buildKey": "3f48832d15a58d93860df54c167d65c1d8b598e42a805da950765eb39e749e50",
-  "md5": "c0920bf88733b0f2659821107f32d1c2",
-  "sha256": "16eaae064829879a730619c1c7071c61f6402eefcec372f8a3bc110d575e1ae1"
+  "md5": "e6c151489f7d68a9e389dac1fd889a92",
+  "sha256": "d0461e3b7d8636075f92e9bb1baaa2425c570654eb4bf651451b0190467dd5ee"
 }
