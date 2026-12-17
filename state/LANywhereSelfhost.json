@@ -1,18 +1,18 @@
 {
   "id": "LANywhereSelfhost",
-  "version": "v0.9.20",
+  "version": "v0.9.21",
   "changelog": [
-    "Deliver game messages to the intended connection when the lobby and quest share a port.",
-    "Keep receiving game packets while a control message is still arriving.",
-    "Fix missed reads when the game opens or binds a port during a map change.",
-    "Update RoomCircuit on both consoles and restart Atmosphère."
+    "Fix a startup crash that prevented HOME from loading on HOS 23.6.0 with Atmosphère 1.12.3.",
+    "Keep the app available for updates when newer firmware requires RoomCircuit to pause networking.",
+    "Prevent interrupted updates from restoring an incompatible startup module.",
+    "If HOME won’t load, power off the Switch and extract [the full SD ZIP](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.21/switch-online-0.9.21-sd.zip) to the SD card root. Merge the folders and replace matching files. Otherwise, update in RoomCircuit and restart Atmosphère."
   ],
-  "downloadedAt": "2026-12-07T23:45:59.291Z",
-  "updated": "07/12/2026",
-  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.20/switch-online-0.9.20-sd.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.20.zip",
-  "size": 2517175,
-  "extractedSize": 4992114,
+  "downloadedAt": "2026-12-17T09:48:18.219Z",
+  "updated": "17/12/2026",
+  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.21/switch-online-0.9.21-sd.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.21.zip",
+  "size": 2519931,
+  "extractedSize": 4996642,
   "installFiles": [
     "GAMES.txt",
     "README.txt",
@@ -69,6 +69,6 @@
   ],
   "finalized": true,
   "buildKey": "39ed091683d5122b4385b9459238579d181969c30076cd2c4925468f6f5f2a61",
-  "md5": "01bf8a1e83f9b1ca205593a6be42d5d4",
-  "sha256": "3dc229c31e4a788aa293fd6b8077cc7b337c1b70c7b6bda96eddf0f4a6b85c91"
+  "md5": "7bfebee7c48b29ebc5cfbacf94f641fa",
+  "sha256": "d649d877b39daa1d46895e41ee39a9b52f5788177b8e1d49f7a40bca0e180c04"
 }
