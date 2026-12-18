@@ -1,6 +1,6 @@
 {
   "id": "3DSCLI",
-  "version": "5.3.2",
+  "version": "5.3.3",
   "changelog": [
     "Install",
     "1. Download `3ds_cli.zip` below and extract it.",
@@ -19,12 +19,12 @@
     "That's it. The other zips below are for the Homebrew App Store",
     "to install from, not for copying by hand."
   ],
-  "downloadedAt": "2026-12-07T23:44:22.232Z",
-  "updated": "22/11/2026",
-  "sourceUrl": "https://github.com/cmdada/3DS-CLI/releases/download/5.3.2/hbas-switch-3ds-cli.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/3DSCLI/3DSCLI-5.3.2.zip",
-  "size": 56199837,
-  "extractedSize": 60538295,
+  "downloadedAt": "2026-12-18T09:35:14.848Z",
+  "updated": "17/12/2026",
+  "sourceUrl": "https://github.com/cmdada/3DS-CLI/releases/download/5.3.3/hbas-switch-3ds-cli.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/3DSCLI/3DSCLI-5.3.3.zip",
+  "size": 56197680,
+  "extractedSize": 60538796,
   "installFiles": [
     "Image",
     "switch/3ds-cli.nro"
@@ -35,6 +35,6 @@
   ],
   "finalized": true,
   "buildKey": "e692a3bd74f21d7f3565e8c19344ca05a323ee1c0029cca8772966c284a61564",
-  "md5": "1646c359eab50fa92e40e8ba4fb1664b",
-  "sha256": "dc4fab7dca7e5ed59610979872292f5eb91cf9b8a3b8cb8a5e3ad494dd03cc0c"
+  "md5": "10809a94c93a8f701d526b24a1b97a89",
+  "sha256": "22158318396e04aae254684c865adeeac07f317e0147fd27bb8d7a9fe594d562"
 }

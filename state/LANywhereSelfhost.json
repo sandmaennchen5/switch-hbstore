@@ -1,18 +1,24 @@
 {
   "id": "LANywhereSelfhost",
-  "version": "v0.9.21",
+  "version": "v0.9.24",
   "changelog": [
-    "Fix a startup crash that prevented HOME from loading on HOS 23.6.0 with Atmosphère 1.12.3.",
-    "Keep the app available for updates when newer firmware requires RoomCircuit to pause networking.",
-    "Prevent interrupted updates from restoring an incompatible startup module.",
-    "If HOME won’t load, power off the Switch and extract [the full SD ZIP](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.21/switch-online-0.9.21-sd.zip) to the SD card root. Merge the folders and replace matching files. Otherwise, update in RoomCircuit and restart Atmosphère."
+    "Fix stale rooms when switching between hosting and searching in games such as Pokémon.",
+    "Include paired Pokémon editions in room searches and session reminders.",
+    "Stop full or restricted rooms from showing a successful join.",
+    "Free seats after timeouts or disconnects and keep delayed join requests from reclaiming them.",
+    "Fix an occasional connection failure after finding a LAN Play room.",
+    "Fix missed messages in multiplayer rooms and on LAN Play nodes.",
+    "Restore connections when players leave and rejoin across Switch and emulator clients.",
+    "Close the game, select **Update** in RoomCircuit, then restart Atmosphère. For best results, everyone in the group should update.",
+    "For Pokémon Link Trade, choose the same node on both consoles, then search in the game’s local mode with the same link code.",
+    "If you run a separate [LAN Play TUN gateway](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/tree/v0.9.24/tools/lanplay-tun), update its script and restart the gateway."
   ],
-  "downloadedAt": "2026-12-17T09:48:18.219Z",
-  "updated": "17/12/2026",
-  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.21/switch-online-0.9.21-sd.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.21.zip",
-  "size": 2519931,
-  "extractedSize": 4996642,
+  "downloadedAt": "2026-12-18T09:35:30.805Z",
+  "updated": "18/12/2026",
+  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.24/switch-online-0.9.24-sd.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.24.zip",
+  "size": 2528051,
+  "extractedSize": 5009697,
   "installFiles": [
     "GAMES.txt",
     "README.txt",
@@ -69,6 +75,6 @@
   ],
   "finalized": true,
   "buildKey": "39ed091683d5122b4385b9459238579d181969c30076cd2c4925468f6f5f2a61",
-  "md5": "7bfebee7c48b29ebc5cfbacf94f641fa",
-  "sha256": "d649d877b39daa1d46895e41ee39a9b52f5788177b8e1d49f7a40bca0e180c04"
+  "md5": "2db84cddbb63ac54cf03762bc7173dff",
+  "sha256": "a3ff564cf2627b55c13d07ce7ed9c7a54860775b1af8afeb83936d99ec2f3839"
 }
