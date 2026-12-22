@@ -1,22 +1,21 @@
 {
   "id": "AnkiNX",
-  "version": "v0.12.10",
+  "version": "v0.12.11",
   "changelog": [
-    "AnkiNX now runs on Anki 26.11.",
-    "Anki 26.11",
-    "Lower memory in full syncs.** Uploading or downloading the whole collection needs less memory, which helps with large collections.",
-    "Typed answers ignoring case.** Cards with `{{type:ci:Field}}` compare your answer without regard to upper and lower case, as in Anki.",
-    "Numeric field searches.** The browser understands Anki 26.11's searches that compare a field's number, such as `Frequency<500`.",
-    "Filtered decks.** Rebuilding a filtered deck works again when FSRS is off.",
+    "New scenery for the forest, and study heatmaps that match it.",
+    "Forest",
+    "New scenery: Chalkboard.** The forest in coloured chalk on a green blackboard, by a sandy bay, from Memory Forest 1.9. Pick it in **Settings › Background**.",
+    "Frozen river market stays until December 31**, instead of the 25th.",
+    "Heatmap tiles that match the scenery.** The study heatmap has each scenery's own tiles: brushstrokes in Starry night, ice in Frozen river market, chalk in Chalkboard and more. They were plain squares.",
     "How to update",
-    "AnkiNX 0.12.9 downloads this version by itself and installs it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one."
+    "AnkiNX 0.12.9 and later download this version by themselves and install it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one."
   ],
-  "downloadedAt": "2026-12-14T19:11:56.887Z",
-  "updated": "13/12/2026",
-  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.10/AnkiNX.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.10.zip",
-  "size": 39584649,
-  "extractedSize": 93345218,
+  "downloadedAt": "2026-12-22T10:12:10.436Z",
+  "updated": "22/12/2026",
+  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.11/AnkiNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.11.zip",
+  "size": 39605225,
+  "extractedSize": 93431138,
   "installFiles": [
     "switch/AnkiNX/AnkiNX.nro"
   ],
@@ -25,6 +24,6 @@
   ],
   "finalized": true,
   "buildKey": "9e3322e085dcff0c59e67b6f80fa99fc1b8be156544e00a6615b75023e302835",
-  "md5": "6fbe1acd9be2b8403bfc49bcebab2c70",
-  "sha256": "91de172ace31974458dd184320fafcda1971f9fdc5c40a9cfba54162dad47f87"
+  "md5": "8cf03a34e8994509ff81174bc8d7a55a",
+  "sha256": "6e716595d62c7255b09ec8d0ebdf354ef02e2f59a358a86c723c78348549af8f"
 }

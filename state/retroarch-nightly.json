@@ -3,6 +3,7 @@
   "version": "2026-12-04",
   "changelog": [
     "=== Future ===",
+    "LIBRETRO: Version 2 of the camera and microphone interfaces, with no ABI break. RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE_V2 (a new call, which an older frontend refuses so the core can fall back) gives the v1 interface plus get_status and get_frame_info (each frame's time and sequence number); the microphone interface's version 2, asked for with RETRO_MICROPHONE_INTERFACE_VERSION_2, adds get_mic_status and is given even when the frontend will not capture. Both report a shared retro_capture_status: active, stopped, denied (camera access or the microphone turned off), no device, or failed, so a core can tell the player why its camera or microphone gives nothing. A version 1 microphone request is answered as before and nothing past the version 1 struct is written. samples/capture_v2 checks both through a built RetroArch",
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
     "LIBRETRO-COMMON: rjpeg_encode_blocks, the JPEG encoder taking its samples a block at a time from the caller, so a picture in any layout (RGB, packed YUV) is encoded where it lies with no planes made of it; it also writes greyscale as one component and restart markers. rjpeg_encode writes the same bytes as before, through the same coder (for the parallel-ps4 core's libSceJpegEnc)",
     "LIBRETRO-COMMON: utf8_conv_utf16, UTF-8 into a caller's UTF-16 buffer with a character past U+FFFF as a surrogate pair, never past the input's size or the room given, and never half a pair: the counterpart of utf16_conv_utf8, for a core that hands UTF-16 text to the system it emulates (the parallel-ps4 core's on-screen keyboard)",
@@ -243,6 +244,8 @@
     "VIDEO/SWITCHRES: Game overrides",
     "VIDEO/VULKAN: Add VK_EXT_full_screen_exclusive extension support for Windows",
     "=== Änderungsverlauf (GitHub) ===",
+    "--- 21.12.2026 ---",
+    "+ Hinzugefügt: LIBRETRO: Version 2 of the camera and microphone interfaces, with no ABI break. RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE_V2 (a new call, which an older frontend refuses so the core can fall back) gives the v1 interface plus get_status and get_frame_info (each frame's time and sequence number); the microphone interface's version 2, asked for with RETRO_MICROPHONE_INTERFACE_VERSION_2, adds get_mic_status and is given even when the frontend will not capture. Both report a shared retro_capture_status: active, stopped, denied (camera access or the microphone turned off), no device, or failed, so a core can tell the player why its camera or microphone gives nothing. A version 1 microphone request is answered as before and nothing past the version 1 struct is written. samples/capture_v2 checks both through a built RetroArch",
     "--- 1.12.2026 ---",
     "+ Hinzugefügt: NETWORK: MCP server: GET_PLAYLIST takes a search, giving only the entries whose label holds it, so a game is found in one short reply rather than by reading a playlist 200 entries at a time; LIST_PLAYLISTS and GET_PLAYLIST give the history and the favourites as well",
     "+ Hinzugefügt: NETWORK: MCP server: STATE rewind <seconds> goes back through the rewind buffer in one request (REWIND_SECONDS on the line interfaces), and OPTION set volume <decibels> sets the volume outright",
@@ -261,11 +264,11 @@
     "--- 17.11.2026 ---",
     "+ Hinzugefügt: LIBRETRO-COMMON: retro_atomic.h declares its inline helpers with its own RETRO_ATOMIC_INLINE instead of INLINE, so a core that defines INLINE itself (FBNeo, as \"__inline static\") compiles again in C++: since VFS v6 every file that includes file_stream.h reaches retro_atomic.h through vfs.h"
   ],
-  "downloadedAt": "2026-12-15T23:04:12.779Z",
+  "downloadedAt": "2026-12-22T10:15:28.956Z",
   "updated": "04/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
   "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-04.zip",
-  "size": 199401691,
+  "size": 199401999,
   "extractedSize": 469862739,
   "installFiles": [
     "retroarch.jpg",
@@ -15003,6 +15006,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "7d6cef2090b62c28acc0b4a950fb5af5",
-  "sha256": "bde962f7cb5b2f4266159a9de721799cf960b41085089ffdbd670e60c43d042a"
+  "md5": "28d61494794d603bd64ff3b3645f4cb7",
+  "sha256": "fff183e5ff7bb4bfa1e5fc1d148d9c0140773d4f97b082d23e2669edfbbddcc9"
 }

@@ -2,6 +2,7 @@
   "id": "retroarch-cores-nightly",
   "version": "2026-12-04",
   "changelog": [
+    "LIBRETRO: Version 2 of the camera and microphone interfaces, with no ABI break. RETRO_ENVIRONMENT_GET_CAMERA_INTERFACE_V2 (a new call, which an older frontend refuses so the core can fall back) gives the v1 interface plus get_status and get_frame_info (each frame's time and sequence number); the microphone interface's version 2, asked for with RETRO_MICROPHONE_INTERFACE_VERSION_2, adds get_mic_status and is given even when the frontend will not capture. Both report a shared retro_capture_status: active, stopped, denied (camera access or the microphone turned off), no device, or failed, so a core can tell the player why its camera or microphone gives nothing. A version 1 microphone request is answered as before and nothing past the version 1 struct is written. samples/capture_v2 checks both through a built RetroArch",
     "LIBRETRO-COMMON: time/rtime.h gains the proleptic Gregorian calendar, inline and pure: rtime_days_from_civil, rtime_civil_from_days, rtime_is_leap_year, rtime_days_in_month and rtime_weekday. rtime.c, crypto/x509.c and net/net_krb5.c each kept a copy of Howard Hinnant's algorithms and now use these, with the same results (checked against the copies on 246 million dates). For the parallel-ps4 core's libSceRtc",
     "LIBRETRO-COMMON: rjpeg_encode_blocks, the JPEG encoder taking its samples a block at a time from the caller, so a picture in any layout (RGB, packed YUV) is encoded where it lies with no planes made of it; it also writes greyscale as one component and restart markers. rjpeg_encode writes the same bytes as before, through the same coder (for the parallel-ps4 core's libSceJpegEnc)",
     "LIBRETRO-COMMON: utf8_conv_utf16, UTF-8 into a caller's UTF-16 buffer with a character past U+FFFF as a surrogate pair, never past the input's size or the room given, and never half a pair: the counterpart of utf16_conv_utf8, for a core that hands UTF-16 text to the system it emulates (the parallel-ps4 core's on-screen keyboard)",
@@ -151,12 +152,12 @@
     "VIDEO/VULKAN: VK_EXT_full_screen_exclusive is now optional",
     "VFS: Add Samba share browse and load content (Windows file shares)"
   ],
-  "downloadedAt": "2026-12-04T04:19:00.078Z",
+  "downloadedAt": "2026-12-22T10:14:50.497Z",
   "updated": "04/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
   "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-cores-nightly/retroarch-cores-nightly-2026-12-04.zip",
-  "size": 1259620708,
-  "extractedSize": 3365121191,
+  "size": 1260978283,
+  "extractedSize": 3368588204,
   "installFiles": [
     "retroarch/info/00_example_libretro.info",
     "retroarch/info/2048_libretro.info",
@@ -254,6 +255,7 @@
     "retroarch/info/ffmpeg_libretro.info",
     "retroarch/info/fixgb_libretro.info",
     "retroarch/info/fixnes_libretro.info",
+    "retroarch/info/flashem_libretro.info",
     "retroarch/info/flycast_gles2_libretro.info",
     "retroarch/info/flycast_libretro.info",
     "retroarch/info/fmsx_libretro.info",
@@ -760,6 +762,7 @@
     "U: retroarch/info/ffmpeg_libretro.info",
     "U: retroarch/info/fixgb_libretro.info",
     "U: retroarch/info/fixnes_libretro.info",
+    "U: retroarch/info/flashem_libretro.info",
     "U: retroarch/info/flycast_gles2_libretro.info",
     "U: retroarch/info/flycast_libretro.info",
     "U: retroarch/info/fmsx_libretro.info",
@@ -1171,6 +1174,6 @@
   ],
   "finalized": true,
   "buildKey": "215c8c4b0d6666ac92dcfb3b5b1f55de9a554ea3e301fd75fb541ad7d8593e97",
-  "md5": "cc0087fd753d0dc9aca657f56ea9caa4",
-  "sha256": "01591a9f3fb0d61ee180abc480e1575f5431e1a5091b1427a2a53590d4c927d6"
+  "md5": "375aedf86159a1014bbb8bc5cbfdab99",
+  "sha256": "e63b1687fe066c471e165bdb7ab4173acffef0b8c02a81a8c399e34ff8da9334"
 }
