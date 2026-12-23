@@ -1,21 +1,32 @@
 {
   "id": "AnkiNX",
-  "version": "v0.12.11",
+  "version": "v0.12.12",
   "changelog": [
-    "New scenery for the forest, and study heatmaps that match it.",
-    "Forest",
-    "New scenery: Chalkboard.** The forest in coloured chalk on a green blackboard, by a sandy bay, from Memory Forest 1.9. Pick it in **Settings › Background**.",
-    "Frozen river market stays until December 31**, instead of the 25th.",
-    "Heatmap tiles that match the scenery.** The study heatmap has each scenery's own tiles: brushstrokes in Starry night, ice in Frozen river market, chalk in Chalkboard and more. They were plain squares.",
+    "Deck options, redone for the controller: everything in sections, help on X, and no typing for numbers and steps.",
+    "Deck options",
+    "Sections.** The options are grouped on the left, as in Settings, so there is no long list to scroll through. The scheduler comes first, with the settings that depend on it right below.",
+    "Help on X.** Press **X** on an option to read what it does, in Anki's own words, and in your language where Anki has a translation.",
+    "Numbers without the keyboard.** Left and right change a number, up and down change it faster, and it stays within the allowed range. **Y** types it. Custom study has this too.",
+    "Learning steps without the keyboard.** Choose a step with left and right, change it with up and down, and add or remove steps with **+** and **X**.",
+    "Daily limits for one deck or for today.** Set new cards and maximum reviews for the preset, for this deck, or for today only, as in Anki. \"New cards ignore review limit\" and \"Limits start from top\" are here too.",
+    "Which decks a change affects.** Several decks can share a preset. The top of the screen now says how many decks a change affects. The first time you change a shared preset, AnkiNX asks whether to change all its decks or only this one, which then gets its own copy.",
+    "Easy Days at a glance.** The seven days are side by side.",
+    "Easier to read",
+    "Clearer names.** \"Don't play audio automatically\" is now \"Play audio automatically\" (your choice is kept), and card scripts are called \"Interactive cards\".",
+    "Profiles.** Each profile's account is next to its name.",
+    "Values that are off** are easier to see in the dark theme.",
+    "Fixes",
+    "Old \"Today only\" limits stay off.** Changing a deck option could bring back a limit set for an earlier day, for example in Anki desktop.",
+    "One press, one row.** In long lists, a single press could skip a row partly hidden at the edge of the screen.",
     "How to update",
     "AnkiNX 0.12.9 and later download this version by themselves and install it when you exit. You can also open **Settings › About › Updates**, or copy `AnkiNX.nro` to `/switch/` on the SD card, replacing the previous one."
   ],
-  "downloadedAt": "2026-12-22T10:12:10.436Z",
-  "updated": "22/12/2026",
-  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.11/AnkiNX.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.11.zip",
-  "size": 39605225,
-  "extractedSize": 93431138,
+  "downloadedAt": "2026-12-23T09:58:15.340Z",
+  "updated": "23/12/2026",
+  "sourceUrl": "https://github.com/lukasheber/AnkiNX/releases/download/v0.12.12/AnkiNX.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnkiNX/AnkiNX-v0.12.12.zip",
+  "size": 39642930,
+  "extractedSize": 93529378,
   "installFiles": [
     "switch/AnkiNX/AnkiNX.nro"
   ],
@@ -24,6 +35,6 @@
   ],
   "finalized": true,
   "buildKey": "9e3322e085dcff0c59e67b6f80fa99fc1b8be156544e00a6615b75023e302835",
-  "md5": "8cf03a34e8994509ff81174bc8d7a55a",
-  "sha256": "6e716595d62c7255b09ec8d0ebdf354ef02e2f59a358a86c723c78348549af8f"
+  "md5": "3f4df9e98de4ab63eaafee774cbb696b",
+  "sha256": "3452fcc5d409c42b6d4399ff3438d2481f7381dba8e1250125fa12de33685565"
 }
