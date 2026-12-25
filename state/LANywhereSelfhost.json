@@ -1,24 +1,22 @@
 {
   "id": "LANywhereSelfhost",
-  "version": "v0.9.24",
+  "version": "v0.9.25",
   "changelog": [
-    "Fix stale rooms when switching between hosting and searching in games such as Pokémon.",
-    "Include paired Pokémon editions in room searches and session reminders.",
-    "Stop full or restricted rooms from showing a successful join.",
-    "Free seats after timeouts or disconnects and keep delayed join requests from reclaiming them.",
-    "Fix an occasional connection failure after finding a LAN Play room.",
-    "Fix missed messages in multiplayer rooms and on LAN Play nodes.",
-    "Restore connections when players leave and rejoin across Switch and emulator clients.",
-    "Close the game, select **Update** in RoomCircuit, then restart Atmosphère. For best results, everyone in the group should update.",
-    "For Pokémon Link Trade, choose the same node on both consoles, then search in the game’s local mode with the same link code.",
-    "If you run a separate [LAN Play TUN gateway](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/tree/v0.9.24/tools/lanplay-tun), update its script and restart the gateway."
+    "Changes",
+    "Fixed a Local Wireless join that could report success before the visiting console appeared in the host's room roster.",
+    "Added optional join diagnostics for unconfirmed guest admission and the connection result.",
+    "The Animal Crossing: New Horizons date-change report still needs a two-console retest.",
+    "Install or update",
+    "For a first or manual install, use the full SD ZIP: merge its `atmosphere` and `switch` folders (and `config` if present) into the SD root, keep settings, then restart into the same compatible Atmosphère mode.",
+    "Existing users of supported RoomCircuit builds can install from Update when 0.9.25 is offered, or use the full SD ZIP. Close the game before updating and restart Atmosphère when prompted.",
+    "For packs and stores, use [the stable integration ZIP](https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/latest/download/switch-online-integration.zip)."
   ],
-  "downloadedAt": "2026-12-18T09:35:30.805Z",
-  "updated": "18/12/2026",
-  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.24/switch-online-0.9.24-sd.zip",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.24.zip",
-  "size": 2528051,
-  "extractedSize": 5009697,
+  "downloadedAt": "2026-12-25T10:30:27.265Z",
+  "updated": "25/12/2026",
+  "sourceUrl": "https://github.com/SEc-123/Roomcircuit_lanywhere-selfhost/releases/download/v0.9.25/switch-online-0.9.25-sd.zip",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/LANywhereSelfhost/LANywhereSelfhost-v0.9.25.zip",
+  "size": 2528473,
+  "extractedSize": 5010322,
   "installFiles": [
     "GAMES.txt",
     "README.txt",
@@ -75,6 +73,6 @@
   ],
   "finalized": true,
   "buildKey": "39ed091683d5122b4385b9459238579d181969c30076cd2c4925468f6f5f2a61",
-  "md5": "2db84cddbb63ac54cf03762bc7173dff",
-  "sha256": "a3ff564cf2627b55c13d07ce7ed9c7a54860775b1af8afeb83936d99ec2f3839"
+  "md5": "38d46e7d17c10dcde5f06d554ac5eb0b",
+  "sha256": "759ad0f01f6db40cf088200d9bc341c2f105e8b8bffdde4fdd0ce5d4f83dd39d"
 }

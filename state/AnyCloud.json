@@ -1,21 +1,32 @@
 {
   "id": "AnyCloud",
-  "version": "2.6.15",
+  "version": "2.6.21",
   "changelog": [
-    "2.6.15",
-    "这一版修 4K 片源播放到一半崩溃的问题（系统报错 `2168-0002`），并让「继续观看」真的从上次的位置接着播。",
+    "2.6.21",
+    "这一版把 4K 的帧率找回来：上一版为了让 4K 不崩，改成软件解码，结果太卡。现在 4K 仍走硬件（copy-back）。真机日志把崩溃链完整拼出来了：坏帧 → 解码器被整个重建 → 旧帧的输入映射在 NVDEC 还在读的时候被 free → 堆被踩坏。这一版按业内（NVDEC SDK / VPL / PC 版 mpv）的做法把这条链拆开。",
     "修复",
-    "修复 4K HEVC 播放几分钟后崩溃：这台机器上 4K 建不出直出设备，只能走 `nvtegra-copy`（硬件解码 + 每帧把 GPU 内存拷回系统内存），堆的压力比其它片源大一截；播放中遇到坏帧还会触发 ffmpeg 重建解码器，已提交的旧帧带着上一代的硬件状态继续跑，把堆元数据踩坏，之后任何一次内存分配都会崩。现在 4K 片源在 copy-back 之后改走软件解码，不建硬件帧池，堆的压力回到与其它片源同级",
-    "修复解码器重建后的旧帧仍会触碰失效状态：`ff_nvtegra_wait_decode` 里「等硬件 + 读状态 + 更新频率」整体包进有效性判断，硬件通道已关闭就整帧跳过；`start_frame` 按代序号校验，属于上一代的帧不再提交",
-    "修复从「继续观看」进入 4K 片时从头播放：自动切换解码方式会重新加载一次流，第一次的续播位置被消费掉。现在每次加载完成都校验实际播放位置，没到位就再跳一次",
-    "Switch 版 ffmpeg 改由项目自行重编（仍然带 mbedTLS，在线 HTTPS 播放不受影响），构建脚本优先使用镜像内自带的这份",
-    "安装：解压后把 `cloud.nro` 放到 SD 卡 `switch/` 目录，从 hbmenu 启动。"
+    "修复「坏帧导致解码器重建、重建导致崩溃」的连锁：cmdbuf 里开着 `ERR_CONCEAL_ON`，坏帧本来就由硬件填补出画面，但 `wait_decode` 看到 `mbs_in_error` 就返回硬错误，mpv 于是认定硬解失败、把整个解码器重建，重建瞬间旧帧的输入映射被释放而 NVDEC 还在读 —— 堆的空闲链表就是被这种「写已释放内存」踩坏的（真机上任意线程随后死在 malloc）。现在坏帧只打 `AV_FRAME_FLAG_CORRUPT` 交给上层，解码器全局状态不动，这正是 NVDEC SDK 与 PC 版 ffmpeg/nvdec 的做法",
+    "修复帧释放时的等待依赖已释放的解码器上下文：`FFNVTegraDecodeFrame` 现在自己存下提交时的同步点 id 与全局重建计数；`nvtegra_fdd_priv_free` 只用帧里的 id 等待硬件，不再从 `tf->ctx`（可能已 free）取通道 —— 等错同步点等于没等",
+    "解码器重建计数改为全局递增（`g_nvtegra_epoch`）：旧实现每代解码器从 0 开始计数，重建后旧帧拿到的「当前代序号」其实是新实例的 0，比对形同虚设",
+    "修复 `nvtegra_pool_alloc` 里 `frame` 分配失败时误判 `map`（OOM 时空指针）与失败路径漏销毁 map",
+    "保留 2.6.18 起的各项：性能浮层不再遍历堆；4K 的 nvtegra 码流缓冲 4MiB；`vd-lavc-dr` 开启；4K demuxer 缓冲 32MiB；解码线程 2",
+    "诊断",
+    "保留堆哨兵：开播时放 4KB 已知内容，每 5 秒校验一次，被踩坏就把字节位置与播放进度写进错误日志",
+    "2.6.16 – 2.6.20 期间的修复（本版一并包含）",
+    "4K HEVC 恢复硬件解码：软件解码在 3840×1440 上帧率不够（太卡），copy-back 才是能看的那条路",
+    "修复 4K 播放一两分钟后崩溃：代序号对不上时跳过同步点等待导致 NVDEC 写进已 free 的帧池内存，踩坏 malloc 空闲链表",
+    "修复解码器重建漏释放空闲缓冲链；修复 hevc_nvtegra find_slot() 越界（槽位夹在 0..15）",
+    "修复拖动进度条后崩溃：性能浮层 mallinfo() 不加锁遍历空闲链表，改为只读堆顶指针",
+    "4K 码流缓冲 4MiB、demuxer 缓冲 32MiB、vd-lavc-dr 开启、解码线程降到 2",
+    "修复「继续观看」进入 4K 片时从头播放：每次加载完成校验实际播放位置，没到位就再跳一次",
+    "Switch 版 ffmpeg 改由项目自行重编（仍带 mbedTLS，在线 HTTPS 播放不受影响）",
+    "安装：把 `cloud.nro` 放到 SD 卡的 `switch/` 目录，从 hbmenu 启动。"
   ],
-  "downloadedAt": "2026-12-24T10:22:15.623Z",
+  "downloadedAt": "2026-12-25T10:30:23.090Z",
   "updated": "24/12/2026",
-  "sourceUrl": "https://github.com/xbw12138/AnyCloud/releases/download/2.6.15/cloud.nro",
-  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnyCloud/AnyCloud-2.6.15.zip",
-  "size": 25063918,
+  "sourceUrl": "https://github.com/xbw12138/AnyCloud/releases/download/2.6.21/cloud.nro",
+  "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/AnyCloud/AnyCloud-2.6.21.zip",
+  "size": 25064929,
   "extractedSize": 53037567,
   "installFiles": [
     "switch/AnyCloud/cloud.nro"
@@ -25,6 +36,6 @@
   ],
   "finalized": true,
   "buildKey": "19588fc47e08a92f37e13279b3621daefd4f6d6b624b90175373c17412957e57",
-  "md5": "7834de8ad2df883edd90c769d776aa66",
-  "sha256": "289d46711bb1b634304174b023b8f3dd7e2cca46cc42e01fbb0fad0f67a1de98"
+  "md5": "d7b4da73f9fe144439229ced9386f8c0",
+  "sha256": "5cd42f5634fa49a988960707316a3c09c1cade4da511a537dddf36bf76ed15de"
 }
