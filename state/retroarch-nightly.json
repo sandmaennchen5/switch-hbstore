@@ -3,6 +3,8 @@
   "version": "2026-12-04",
   "changelog": [
     "=== Future ===",
+    "LIBRETRO-COMMON: retro_waitaddr: a wait with a time limit no longer spins for a few microseconds before it sleeps where the last such wait on the word ran out; one that was woken keeps the spin, so quick handoffs stay quick",
+    "AUDIO: With the threaded pipeline, Rate Control and Audio Sync off, the sound no longer starts to crackle after some minutes for good. Frames the core lost for good could set the correction for the two clocks (Bias on the statistics) to several thousand parts per million, and past two thousand it was never looked at again: the queue filled up and every frame after lost a sample or two, which no counter shows. A wrong correction is now found and taken back within a minute, what a full queue refuses counts in it, and the Src rate shown is the core's own",
     "NETPLAY: Link Cable (Settings > Network): netplay joins the players' consoles with a link cable, for any core that uses the libretro link interface, instead of all playing on one console. Each player runs a console of their own with their own saves. Up to 16 can be on it, and players can join and leave as they like; a console that stops answering is let go after ten seconds. Protocols of whole packets (the PlayStation 2's i.LINK) are given a longer cable to match the network, so consoles seldom wait for it; ones that clock bits (Game Boy, PlayStation) keep the cable's own timing and slow down with the network's latency instead. Off by default, as a core with netplay of its own (netpackets) does not have it while this is on",
     "SWITCH 2/DEKO3D: The GL, Vulkan and software drivers can start after the deko3d driver has run, as they must for a core that asks for OpenGL: drako3d, which keeps the GPU until the program exits, is made to let go of it first",
     "SWITCH/DEKO3D: The device a hardware core is lent has its origin at the upper left on the Switch too, as on the Switch 2, whose drako3d cannot show an image flipped; libretro_deko3d.h says so. A core that draws y-up has its top row first on both (bottom_left_origin false). Cores built before this draw upside down on the Switch",
@@ -256,6 +258,10 @@
     "VIDEO/SWITCHRES: Game overrides",
     "VIDEO/VULKAN: Add VK_EXT_full_screen_exclusive extension support for Windows",
     "=== Änderungsverlauf (GitHub) ===",
+    "--- 26.12.2026 ---",
+    "+ Hinzugefügt: LIBRETRO-COMMON: retro_waitaddr: a wait with a time limit no longer spins for a few microseconds before it sleeps where the last such wait on the word ran out; one that was woken keeps the spin, so quick handoffs stay quick",
+    "--- 26.12.2026 ---",
+    "+ Hinzugefügt: AUDIO: With the threaded pipeline, Rate Control and Audio Sync off, the sound no longer starts to crackle after some minutes for good. Frames the core lost for good could set the correction for the two clocks (Bias on the statistics) to several thousand parts per million, and past two thousand it was never looked at again: the queue filled up and every frame after lost a sample or two, which no counter shows. A wrong correction is now found and taken back within a minute, what a full queue refuses counts in it, and the Src rate shown is the core's own",
     "--- 25.12.2026 ---",
     "+ Hinzugefügt: NETPLAY: Link Cable (Settings > Network): netplay joins the players' consoles with a link cable, for any core that uses the libretro link interface, instead of all playing on one console. Each player runs a console of their own with their own saves. Up to 16 can be on it, and players can join and leave as they like; a console that stops answering is let go after ten seconds. Protocols of whole packets (the PlayStation 2's i.LINK) are given a longer cable to match the network, so consoles seldom wait for it; ones that clock bits (Game Boy, PlayStation) keep the cable's own timing and slow down with the network's latency instead. Off by default, as a core with netplay of its own (netpackets) does not have it while this is on",
     "--- 24.12.2026 ---",
@@ -264,23 +270,13 @@
     "+ Hinzugefügt: SWITCH/DEKO3D: The device a hardware core is lent has its origin at the upper left on the Switch too, as on the Switch 2, whose drako3d cannot show an image flipped; libretro_deko3d.h says so. A core that draws y-up has its top row first on both (bottom_left_origin false). Cores built before this draw upside down on the Switch",
     "+ Hinzugefügt: SWITCH 2/DEKO3D: Cores find drako3d in RetroArch, which is linked with it statically: all of the library is linked and its functions are exported. They were told there was none. The Switch's build links all of deko3d as well, compute included, which a core's weak references do not pull in",
     "--- 24.12.2026 ---",
-    "+ Hinzugefügt: SWITCH/DEKO3D: Without threaded video, the image of a hardware core that is on screen is no longer handed back to the core to draw into while it is repeated (paused, or a core running below the refresh rate). The core's sync index moves on with its images instead of with every frame",
-    "--- 24.12.2026 ---",
-    "+ Hinzugefügt: SWITCH/DEKO3D: Cores that ask which hardware context is preferred are told deko3d when it is the video driver. An image a core has withdrawn is no longer shown by a repeated frame, and the driver waits for its frames in flight before a hardware core tears down its context: in both cases it read memory the core frees",
-    "--- 24.12.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON: matrix_4x4_lookat and matrix_4x4_projection give the matrix that matrix_4x4_multiply, _ortho and _translate work with; they gave its transpose since 2016. vec3_normalize takes the length once instead of again after each element it has scaled, and matrix_4x4_translate no longer adds z to y. Nothing in RetroArch uses these four; a core that made up for the transpose itself has to stop when it syncs. samples/math/matrix_4x4 checks them",
-    "--- 23.12.2026 ---",
-    "+ Hinzugefügt: RUN-AHEAD/SESSION: Run-ahead works in a multi-console session (--session): every console and the link cable between them run ahead together, for software, OpenGL and Vulkan cores; Preemptive Frames, asked for in a session, runs ahead too. It was silently off. Sessions linked by netpackets stay without, as they do without rewind",
-    "--- 23.12.2026 ---",
-    "+ Hinzugefügt: RUN-AHEAD: Preemptive Frames is no longer turned off for good when a core refuses the states from before a change it cannot go back across, such as a map it has loaded since; they are dropped and it carries on from the frame at hand",
-    "--- 23.12.2026 ---",
-    "+ Hinzugefügt: LIBRETRO-COMMON/ZAR: zar_lend, for a caller that has the archive in memory (a mapping): a compressed block is decoded from where it lies instead of being copied out of the mapping first; zar_feed is unchanged"
+    "+ Hinzugefügt: SWITCH/DEKO3D: Without threaded video, the image of a hardware core that is on screen is no longer handed back to the core to draw into while it is repeated (paused, or a core running below the refresh rate). The core's sync index moves on with its images instead of with every frame"
   ],
-  "downloadedAt": "2026-12-25T10:33:06.940Z",
+  "downloadedAt": "2026-12-26T10:01:35.343Z",
   "updated": "04/12/2026",
   "sourceUrl": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/RetroArch.7z",
   "archiveFile": "/home/runner/work/switch-hbstore/switch-hbstore/.cache/retroarch-nightly/retroarch-nightly-2026-12-04.zip",
-  "size": 199403488,
+  "size": 199403768,
   "extractedSize": 469862739,
   "installFiles": [
     "retroarch.jpg",
@@ -15018,6 +15014,6 @@
   ],
   "finalized": true,
   "buildKey": "6e5fdc98d719765552e543ff0268bf284d22db3e20108cd38a9499a92d6b6a0e",
-  "md5": "08a60566064d7a4a28242b9c7c540f22",
-  "sha256": "d75e26d6244f7189a81fc55a2ca159846161a3c4da1bc0a32946611cd9c02050"
+  "md5": "e28d55e3d2ef06f1ac639db7eb23a3fc",
+  "sha256": "f443eb8a18c2346d63b4d9f59610f4a34cfcc0a34c853f4dbc7c3acfb9312930"
 }
